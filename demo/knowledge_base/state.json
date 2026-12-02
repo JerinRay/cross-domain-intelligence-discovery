@@ -1,0 +1,983 @@
+{
+  "version": 2,
+  "datasets": {
+    "loan_eligibility_prediction": {
+      "path": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/datasets/processed/new_domain/loan_eligibility_prediction.parquet",
+      "domain": "new_domain",
+      "rows": 614,
+      "columns": 13,
+      "version": 1,
+      "added": "2026-11-26T16:13:37.291900+00:00",
+      "profile": [
+        {
+          "column": "Customer_ID",
+          "dtype": "int64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 614
+        },
+        {
+          "column": "Gender",
+          "dtype": "str",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 2
+        },
+        {
+          "column": "Married",
+          "dtype": "str",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 2
+        },
+        {
+          "column": "Dependents",
+          "dtype": "int64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 4
+        },
+        {
+          "column": "Education",
+          "dtype": "str",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 2
+        },
+        {
+          "column": "Self_Employed",
+          "dtype": "str",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 2
+        },
+        {
+          "column": "Applicant_Income",
+          "dtype": "int64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 505
+        },
+        {
+          "column": "Coapplicant_Income",
+          "dtype": "float64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 287
+        },
+        {
+          "column": "Loan_Amount",
+          "dtype": "int64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 208
+        },
+        {
+          "column": "Loan_Amount_Term",
+          "dtype": "int64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 10
+        },
+        {
+          "column": "Credit_History",
+          "dtype": "int64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 2
+        },
+        {
+          "column": "Property_Area",
+          "dtype": "str",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 3
+        },
+        {
+          "column": "Loan_Status",
+          "dtype": "str",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 2
+        }
+      ],
+      "quality": "CLEAN"
+    },
+    "external_factors": {
+      "path": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/datasets/processed/new_domain/external_factors.parquet",
+      "domain": "new_domain",
+      "rows": 50,
+      "columns": 9,
+      "version": 2,
+      "added": "2026-11-26T16:22:25.682369+00:00",
+      "profile": [
+        {
+          "column": "match_id",
+          "dtype": "str",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 50
+        },
+        {
+          "column": "weather_condition",
+          "dtype": "str",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 4
+        },
+        {
+          "column": "temperature",
+          "dtype": "float64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 38
+        },
+        {
+          "column": "travel_distance_km",
+          "dtype": "int64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 49
+        },
+        {
+          "column": "social_sentiment_home",
+          "dtype": "float64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 40
+        },
+        {
+          "column": "social_sentiment_away",
+          "dtype": "float64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 41
+        },
+        {
+          "column": "betting_odds_home",
+          "dtype": "float64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 45
+        },
+        {
+          "column": "referee_strictness",
+          "dtype": "float64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 21
+        },
+        {
+          "column": "fatigue_diff",
+          "dtype": "float64",
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 47
+        }
+      ],
+      "quality": "CLEAN"
+    }
+  },
+  "candidates": [
+    {
+      "id": "0bdb25a9",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Customer_ID",
+      "dataset_b": "customers",
+      "column_b": "customer_id",
+      "relationship_type": "ONE_TO_ONE",
+      "overlap": 1.0,
+      "name_similarity": 1.0,
+      "confidence": "HIGH",
+      "score": 1.0,
+      "learned_boost": false,
+      "status": "accepted",
+      "created": "2026-11-26T16:13:36.168556+00:00",
+      "evidence": "value overlap 100%, name similarity 100%, ONE_TO_ONE",
+      "decided": "2026-11-26T16:21:48.256028+00:00"
+    },
+    {
+      "id": "5eac4421",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Customer_ID",
+      "dataset_b": "olist_order_items_dataset",
+      "column_b": "order_item_id",
+      "relationship_type": "ONE_TO_MANY",
+      "overlap": 1.0,
+      "name_similarity": 0.476,
+      "confidence": "MEDIUM",
+      "score": 0.843,
+      "learned_boost": false,
+      "status": "accepted",
+      "created": "2026-11-26T16:13:30.405610+00:00",
+      "evidence": "value overlap 100%, name similarity 48%, ONE_TO_MANY",
+      "decided": "2026-11-26T16:21:58.391444+00:00"
+    },
+    {
+      "id": "2bd3ceb5",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Customer_ID",
+      "dataset_b": "olist_order_reviews_dataset",
+      "column_b": "review_score",
+      "relationship_type": "ONE_TO_MANY",
+      "overlap": 1.0,
+      "name_similarity": 0.286,
+      "confidence": "MEDIUM",
+      "score": 0.786,
+      "learned_boost": false,
+      "status": "accepted",
+      "created": "2026-11-26T16:13:31.488093+00:00",
+      "evidence": "value overlap 100%, name similarity 29%, ONE_TO_MANY",
+      "decided": "2026-11-26T16:23:08.195673+00:00"
+    },
+    {
+      "id": "f23db733",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Customer_ID",
+      "dataset_b": "olist_order_payments_dataset",
+      "column_b": "payment_installments",
+      "relationship_type": "ONE_TO_MANY",
+      "overlap": 1.0,
+      "name_similarity": 0.276,
+      "confidence": "LOW",
+      "score": 0.0653,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:34.237714+00:00",
+      "evidence": "value overlap 100%, name similarity 28%, ONE_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 1.0,
+        "name_score": 0.2759,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 0.0,
+        "row_number": 1.0,
+        "measure": 1.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0653
+      },
+      "kinds": {
+        "kind_a": "row_number",
+        "kind_b": "measure",
+        "containment_a_in_b": 0.0375,
+        "containment_b_in_a": 0.9583,
+        "token_similarity": 0.0,
+        "distinct_a": 614,
+        "distinct_b": 24
+      },
+      "prior": 0.0653,
+      "ml_score": null,
+      "reasons": [
+        "row numbers (1, 2, 3\u2026) match any numbered table",
+        "amounts/sizes are measurements, not join keys"
+      ]
+    },
+    {
+      "id": "6286d615",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Customer_ID",
+      "dataset_b": "olist_order_payments_dataset",
+      "column_b": "payment_sequential",
+      "relationship_type": "ONE_TO_MANY",
+      "overlap": 1.0,
+      "name_similarity": 0.222,
+      "confidence": "LOW",
+      "score": 0.0637,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:34.237745+00:00",
+      "evidence": "value overlap 100%, name similarity 22%, ONE_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 1.0,
+        "name_score": 0.2222,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 0.0,
+        "row_number": 1.0,
+        "measure": 1.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0637
+      },
+      "kinds": {
+        "kind_a": "row_number",
+        "kind_b": "measure",
+        "containment_a_in_b": 0.0472,
+        "containment_b_in_a": 1.0,
+        "token_similarity": 0.0,
+        "distinct_a": 614,
+        "distinct_b": 29
+      },
+      "prior": 0.0637,
+      "ml_score": null,
+      "reasons": [
+        "row numbers (1, 2, 3\u2026) match any numbered table",
+        "amounts/sizes are measurements, not join keys"
+      ]
+    },
+    {
+      "id": "62579f51",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Customer_ID",
+      "dataset_b": "customers",
+      "column_b": "age",
+      "relationship_type": "ONE_TO_ONE",
+      "overlap": 1.0,
+      "name_similarity": 0.154,
+      "confidence": "LOW",
+      "score": 0.0993,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:36.168582+00:00",
+      "evidence": "value overlap 100%, name similarity 15%, ONE_TO_ONE",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 1.0,
+        "name_score": 0.1538,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 1.0,
+        "row_number": 1.0,
+        "measure": 0.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 1.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0993
+      },
+      "kinds": {
+        "kind_a": "row_number",
+        "kind_b": "small_set",
+        "containment_a_in_b": 0.0049,
+        "containment_b_in_a": 1.0,
+        "token_similarity": 0.0,
+        "distinct_a": 614,
+        "distinct_b": 3
+      },
+      "prior": 0.0993,
+      "ml_score": null,
+      "reasons": [
+        "row numbers (1, 2, 3\u2026) match any numbered table",
+        "only a few distinct values (\u226412) and different names: likely chance",
+        "looks like a foreign key \u2192 primary key"
+      ]
+    },
+    {
+      "id": "dd88ba6a",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Dependents",
+      "dataset_b": "olist_order_payments_dataset",
+      "column_b": "payment_installments",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 1.0,
+      "name_similarity": 0.483,
+      "confidence": "LOW",
+      "score": 0.0409,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:34.237766+00:00",
+      "evidence": "value overlap 75%, name similarity 48%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 1.0,
+        "name_score": 0.4828,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 1.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0409
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "measure",
+        "containment_a_in_b": 1.0,
+        "containment_b_in_a": 0.1667,
+        "token_similarity": 0.0,
+        "distinct_a": 4,
+        "distinct_b": 24
+      },
+      "prior": 0.0409,
+      "ml_score": null,
+      "reasons": [
+        "amounts/sizes are measurements, not join keys",
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "ca292348",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Dependents",
+      "dataset_b": "olist_order_items_dataset",
+      "column_b": "order_item_id",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 0.75,
+      "name_similarity": 0.381,
+      "confidence": "LOW",
+      "score": 0.0461,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:30.405645+00:00",
+      "evidence": "value overlap 75%, name similarity 38%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.75,
+        "name_score": 0.381,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 0.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0461
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "int_id",
+        "containment_a_in_b": 0.75,
+        "containment_b_in_a": 0.1429,
+        "token_similarity": 0.0,
+        "distinct_a": 4,
+        "distinct_b": 21
+      },
+      "prior": 0.0461,
+      "ml_score": null,
+      "reasons": [
+        "only a few distinct values (\u226412) and different names: likely chance",
+        "different kinds of data (small_set vs int_id)"
+      ]
+    },
+    {
+      "id": "2a51df5b",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Dependents",
+      "dataset_b": "olist_order_payments_dataset",
+      "column_b": "payment_sequential",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 0.75,
+      "name_similarity": 0.37,
+      "confidence": "LOW",
+      "score": 0.0327,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:34.237785+00:00",
+      "evidence": "value overlap 75%, name similarity 37%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.75,
+        "name_score": 0.3704,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 1.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0327
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "measure",
+        "containment_a_in_b": 0.75,
+        "containment_b_in_a": 0.1034,
+        "token_similarity": 0.0,
+        "distinct_a": 4,
+        "distinct_b": 29
+      },
+      "prior": 0.0327,
+      "ml_score": null,
+      "reasons": [
+        "amounts/sizes are measurements, not join keys",
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "50d81f10",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Dependents",
+      "dataset_b": "olist_order_reviews_dataset",
+      "column_b": "review_score",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 0.75,
+      "name_similarity": 0.286,
+      "confidence": "LOW",
+      "score": 0.125,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:31.488126+00:00",
+      "evidence": "value overlap 75%, name similarity 29%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.75,
+        "name_score": 0.2857,
+        "pattern_match": 1.0,
+        "kind_compatible": 1.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 0.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.125
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "small_set",
+        "containment_a_in_b": 0.75,
+        "containment_b_in_a": 0.6,
+        "token_similarity": 0.0,
+        "distinct_a": 4,
+        "distinct_b": 5
+      },
+      "prior": 0.125,
+      "ml_score": null,
+      "reasons": [
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "19c041ac",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Loan_Amount",
+      "dataset_b": "customers",
+      "column_b": "age",
+      "relationship_type": "MANY_TO_ONE",
+      "overlap": 0.6667,
+      "name_similarity": 0.154,
+      "confidence": "LOW",
+      "score": 0.0269,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:36.168598+00:00",
+      "evidence": "value overlap 67%, name similarity 15%, MANY_TO_ONE",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.6667,
+        "name_score": 0.1538,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 1.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0269
+      },
+      "kinds": {
+        "kind_a": "measure",
+        "kind_b": "small_set",
+        "containment_a_in_b": 0.0096,
+        "containment_b_in_a": 0.6667,
+        "token_similarity": 0.0,
+        "distinct_a": 208,
+        "distinct_b": 3
+      },
+      "prior": 0.0269,
+      "ml_score": null,
+      "reasons": [
+        "amounts/sizes are measurements, not join keys",
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "18dc729d",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Credit_History",
+      "dataset_b": "olist_order_reviews_dataset",
+      "column_b": "review_score",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 0.5,
+      "name_similarity": 0.5,
+      "confidence": "LOW",
+      "score": 0.115,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:31.488147+00:00",
+      "evidence": "value overlap 50%, name similarity 50%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.5,
+        "name_score": 0.5,
+        "pattern_match": 1.0,
+        "kind_compatible": 1.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 0.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.115
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "small_set",
+        "containment_a_in_b": 0.5,
+        "containment_b_in_a": 0.2,
+        "token_similarity": 0.0,
+        "distinct_a": 2,
+        "distinct_b": 5
+      },
+      "prior": 0.115,
+      "ml_score": null,
+      "reasons": [
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "daac978e",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Dependents",
+      "dataset_b": "customers",
+      "column_b": "customer_id",
+      "relationship_type": "MANY_TO_ONE",
+      "overlap": 0.6667,
+      "name_similarity": 0.1,
+      "confidence": "LOW",
+      "score": 0.1037,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:36.168614+00:00",
+      "evidence": "value overlap 67%, name similarity 10%, MANY_TO_ONE",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.6667,
+        "name_score": 0.1,
+        "pattern_match": 1.0,
+        "kind_compatible": 1.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 0.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.1037
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "small_set",
+        "containment_a_in_b": 0.5,
+        "containment_b_in_a": 0.6667,
+        "token_similarity": 0.0,
+        "distinct_a": 4,
+        "distinct_b": 3
+      },
+      "prior": 0.1037,
+      "ml_score": null,
+      "reasons": [
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "187f174c",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Credit_History",
+      "dataset_b": "customers",
+      "column_b": "customer_id",
+      "relationship_type": "MANY_TO_ONE",
+      "overlap": 0.5,
+      "name_similarity": 0.435,
+      "confidence": "LOW",
+      "score": 0.1104,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:36.168630+00:00",
+      "evidence": "value overlap 50%, name similarity 44%, MANY_TO_ONE",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.5,
+        "name_score": 0.4348,
+        "pattern_match": 1.0,
+        "kind_compatible": 1.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 0.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.1104
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "small_set",
+        "containment_a_in_b": 0.5,
+        "containment_b_in_a": 0.3333,
+        "token_similarity": 0.0,
+        "distinct_a": 2,
+        "distinct_b": 3
+      },
+      "prior": 0.1104,
+      "ml_score": null,
+      "reasons": [
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "4ee042f5",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Credit_History",
+      "dataset_b": "olist_order_items_dataset",
+      "column_b": "order_item_id",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 0.5,
+      "name_similarity": 0.417,
+      "confidence": "LOW",
+      "score": 0.0382,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:30.405667+00:00",
+      "evidence": "value overlap 50%, name similarity 42%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.5,
+        "name_score": 0.4167,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 0.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0382
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "int_id",
+        "containment_a_in_b": 0.5,
+        "containment_b_in_a": 0.0476,
+        "token_similarity": 0.0,
+        "distinct_a": 2,
+        "distinct_b": 21
+      },
+      "prior": 0.0382,
+      "ml_score": null,
+      "reasons": [
+        "only a few distinct values (\u226412) and different names: likely chance",
+        "different kinds of data (small_set vs int_id)"
+      ]
+    },
+    {
+      "id": "7e0be9da",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Credit_History",
+      "dataset_b": "olist_order_payments_dataset",
+      "column_b": "payment_installments",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 1.0,
+      "name_similarity": 0.25,
+      "confidence": "LOW",
+      "score": 0.0369,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:34.237803+00:00",
+      "evidence": "value overlap 50%, name similarity 25%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 1.0,
+        "name_score": 0.25,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 1.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0369
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "measure",
+        "containment_a_in_b": 1.0,
+        "containment_b_in_a": 0.0833,
+        "token_similarity": 0.0,
+        "distinct_a": 2,
+        "distinct_b": 24
+      },
+      "prior": 0.0369,
+      "ml_score": null,
+      "reasons": [
+        "amounts/sizes are measurements, not join keys",
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "2e8cabb8",
+      "dataset_a": "loan_eligibility_prediction",
+      "column_a": "Credit_History",
+      "dataset_b": "olist_order_payments_dataset",
+      "column_b": "payment_sequential",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 0.5,
+      "name_similarity": 0.133,
+      "confidence": "LOW",
+      "score": 0.0223,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:13:34.237821+00:00",
+      "evidence": "value overlap 50%, name similarity 13%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 0.5,
+        "name_score": 0.1333,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 1.0,
+        "row_number": 0.0,
+        "measure": 1.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.0223
+      },
+      "kinds": {
+        "kind_a": "small_set",
+        "kind_b": "measure",
+        "containment_a_in_b": 0.5,
+        "containment_b_in_a": 0.0345,
+        "token_similarity": 0.0,
+        "distinct_a": 2,
+        "distinct_b": 29
+      },
+      "prior": 0.0223,
+      "ml_score": null,
+      "reasons": [
+        "amounts/sizes are measurements, not join keys",
+        "only a few distinct values (\u226412) and different names: likely chance"
+      ]
+    },
+    {
+      "id": "be24bd4b",
+      "dataset_a": "external_factors",
+      "column_a": "temperature",
+      "dataset_b": "olist_order_items_dataset",
+      "column_b": "freight_value",
+      "relationship_type": "MANY_TO_MANY",
+      "overlap": 1.0,
+      "name_similarity": 0.174,
+      "confidence": "LOW",
+      "score": 0.1777,
+      "learned_boost": false,
+      "status": "hidden",
+      "created": "2026-11-26T16:22:20.313745+00:00",
+      "evidence": "value overlap 53%, name similarity 17%, MANY_TO_MANY",
+      "engine_confidence": "MEDIUM",
+      "features": {
+        "value_score": 1.0,
+        "name_score": 0.1739,
+        "pattern_match": 1.0,
+        "kind_compatible": 0.0,
+        "small_domain": 0.0,
+        "row_number": 0.0,
+        "measure": 1.0,
+        "free_text": 0.0,
+        "low_overlap": 0.0,
+        "key_like": 0.0,
+        "prev_accepted": 0.0,
+        "prev_rejected": 0.0,
+        "prior": 0.1777
+      },
+      "kinds": {
+        "kind_a": "measure",
+        "kind_b": "measure",
+        "containment_a_in_b": 1.0,
+        "containment_b_in_a": 0.0054,
+        "token_similarity": 0.0,
+        "distinct_a": 38,
+        "distinct_b": 6999
+      },
+      "prior": 0.1777,
+      "ml_score": null,
+      "reasons": [
+        "amounts/sizes are measurements, not join keys"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": 1,
+      "time": "2026-11-26T16:13:37.291926+00:00",
+      "event": "DATASET_ADDED",
+      "dataset": "loan_eligibility_prediction",
+      "candidates": 17,
+      "evolution": {
+        "total_changes": 27,
+        "operation_counts": {
+          "ADD_ENTITY": 14,
+          "ADD_RELATIONSHIP": 13
+        }
+      }
+    },
+    {
+      "version": 1,
+      "time": "2026-11-26T16:21:48.258732+00:00",
+      "event": "LINK_ACCEPTED",
+      "candidate": "0bdb25a9"
+    },
+    {
+      "version": 1,
+      "time": "2026-11-26T16:21:58.393273+00:00",
+      "event": "LINK_ACCEPTED",
+      "candidate": "5eac4421"
+    },
+    {
+      "version": 2,
+      "time": "2026-11-26T16:22:25.682385+00:00",
+      "event": "DATASET_ADDED",
+      "dataset": "external_factors",
+      "candidates": 1,
+      "evolution": {
+        "total_changes": 19,
+        "operation_counts": {
+          "ADD_ENTITY": 10,
+          "ADD_RELATIONSHIP": 9
+        }
+      }
+    },
+    {
+      "version": 2,
+      "time": "2026-11-26T16:23:08.197925+00:00",
+      "event": "LINK_ACCEPTED",
+      "candidate": "2bd3ceb5"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+    "pipeline": "Cross-Domain Intelligence Discovery",
+    "started_at": "2026-11-27T05:26:38.032987+00:00",
+    "stages": {
+        "INGESTION": {
+            "status": "SUCCESS",
+            "result": {
+                "result": [
+                    {
+                        "dataset": "customers",
+                        "status": "SUCCESS",
+                        "quality_status": "CLEAN"
+                    },
+                    {
+                        "dataset": "olist__olist_customers_dataset",
+                        "status": "SUCCESS",
+                        "quality_status": "CLEAN"
+                    },
+                    {
+                        "dataset": "olist__olist_geolocation_dataset",
+                        "status": "SUCCESS",
+                        "quality_status": "WARNING"
+                    },
+                    {
+                        "dataset": "olist__olist_order_items_dataset",
+                        "status": "SUCCESS",
+                        "quality_status": "CLEAN"
+                    },
+                    {
+                        "dataset": "olist__olist_order_payments_dataset",
+                        "status": "SUCCESS",
+                        "quality_status": "CLEAN"
+                    },
+                    {
+                        "dataset": "olist__olist_order_reviews_dataset",
+                        "status": "SUCCESS",
+                        "quality_status": "WARNING"
+                    },
+                    {
+                        "dataset": "olist__olist_orders_dataset",
+                        "status": "SUCCESS",
+                        "quality_status": "WARNING"
+                    },
+                    {
+                        "dataset": "olist__olist_products_dataset",
+                        "status": "SUCCESS",
+                        "quality_status": "WARNING"
+                    },
+                    {
+                        "dataset": "olist__olist_sellers_dataset",
+                        "status": "SUCCESS",
+                        "quality_status": "CLEAN"
+                    },
+                    {
+                        "dataset": "olist__product_category_name_translation",
+                        "status": "SUCCESS",
+                        "quality_status": "CLEAN"
+                    },
+                    {
+                        "dataset": "uploads__Loan_Eligibility_Prediction",
+                        "status": "SUCCESS",
+                        "quality_status": "CLEAN"
+                    },
+                    {
+                        "dataset": "uploads__external_factors",
+                        "status": "SUCCESS",
+                        "quality_status": "CLEAN"
+                    }
+                ]
+            }
+        },
+        "DATA_UNDERSTANDING": {
+            "status": "SUCCESS",
+            "result": {
+                "dataset": "olist_orders",
+                "rows": 99441,
+                "columns": 8,
+                "analysis_status": "SUCCESS",
+                "analyzers_completed": [
+                    "profiling",
+                    "column_analysis",
+                    "correlation_analysis",
+                    "outlier_analysis",
+                    "distribution_analysis"
+                ],
+                "report_path": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/logs/pipeline/data_understanding/olist_orders_20261127_105642.json"
+            }
+        },
+        "DATA_DISCOVERY": {
+            "status": "SUCCESS",
+            "result": {
+                "datasets": [
+                    "olist_orders",
+                    "olist_order_items"
+                ],
+                "orders_rows": 99441,
+                "order_items_rows": 112650,
+                "discovery_status": "SUCCESS",
+                "report_path": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/logs/pipeline/data_discovery/discovery_report_20261127_105645.json",
+                "cross_domain_dataset_pairs": 21,
+                "cross_domain_connected_pairs": 10,
+                "cross_domain_hypotheses": 24,
+                "cross_domain_report_path": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/logs/cross_domain/cross_domain_report_20261127_105654.json"
+            }
+        },
+        "ANOMALY_DETECTION": {
+            "status": "SUCCESS",
+            "result": {
+                "dataset": "olist_orders",
+                "total_records": 99441,
+                "features": [
+                    "purchase_hour",
+                    "approval_delay_hours",
+                    "delivery_duration_days",
+                    "delivery_delay_days"
+                ],
+                "anomaly_count": 1989,
+                "investigated_records": 1989,
+                "normal_count": 97452,
+                "method": "Isolation Forest",
+                "interpretation": "Potential anomalies identified by Isolation Forest. Lower decision scores indicate more unusual observations. These are not confirmed errors or fraud.",
+                "output": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/logs/pipeline/olist_anomaly_investigation.csv"
+            }
+        },
+        "NLP_PROCESSING": {
+            "status": "SUCCESS",
+            "result": {
+                "total_reviews": 99224,
+                "reviews_with_text": 42687,
+                "reviews_without_text": 56537,
+                "reviews_with_processed_text": 42568,
+                "output": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/logs/pipeline/processed_reviews.parquet"
+            }
+        },
+        "KNOWLEDGE_GRAPH": {
+            "status": "SUCCESS",
+            "result": {
+                "graph_summary": {
+                    "total_entities": 550688,
+                    "total_relationships": 640501,
+                    "entity_types": [
+                        "Customer",
+                        "Seller",
+                        "Review",
+                        "Product",
+                        "Payment",
+                        "OrderItem",
+                        "Order"
+                    ]
+                },
+                "validation": {
+                    "is_valid": true,
+                    "total_nodes": 550688,
+                    "total_edges": 640501,
+                    "entity_type_counts": {
+                        "Customer": 99441,
+                        "Order": 99441,
+                        "Product": 32951,
+                        "Seller": 3095,
+                        "OrderItem": 112650,
+                        "Payment": 103886,
+                        "Review": 99224
+                    },
+                    "relationship_type_counts": {
+                        "PLACED": 99441,
+                        "CONTAINS": 112650,
+                        "HAS_PAYMENT": 103886,
+                        "HAS_REVIEW": 99224,
+                        "REFERENCES": 112650,
+                        "SOLD_BY": 112650
+                    },
+                    "missing_entity_types": 0,
+                    "isolated_nodes": 0
+                },
+                "graph_export_path": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/logs/olist_knowledge_graph_day11.json",
+                "search_index": {
+                    "database_path": "/Users/jerinray/Documents/project/An Autonomous Cross-Domain Intelligence Discovery and Self-Evolving Knowledge Graph Framework/logs/knowledge_graph_search.sqlite",
+                    "entities_indexed": 550688,
+                    "relationships_indexed": 640501
+                }
+            }
+        }
+    },
+    "completed_at": "2026-11-27T05:27:56.617353+00:00",
+    "summary": {
+        "total_stages": 6,
+        "successful_stages": 6,
+        "failed_stages": 0,
+        "overall_status": "SUCCESS"
+    }
+}

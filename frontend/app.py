@@ -45,6 +45,28 @@ except ImportError as _chat_error:  # the dashboard still works without the chat
         return None
 
 try:
+    from components.anomaly_explain import render_anomaly_explanations
+except ImportError as _ax_error:  # the Intelligence page still works without the explanations panel
+    _ax_error_text = str(_ax_error)
+
+    def render_anomaly_explanations(root, glass_panel, panel_header):
+        st.info(f"Anomaly explanations could not be loaded: {_ax_error_text}")
+
+try:
+    from components.graph_intel import render_graph_intelligence
+except ImportError as _gi_error:  # the Knowledge Graph page still works without these panels
+    _gi_error_text = str(_gi_error)
+
+    def render_graph_intelligence(root, glass_panel, panel_header):
+        st.info(f"Graph intelligence could not be loaded: {_gi_error_text}")
+
+try:
+    from components.demo_data import ensure_demo_data
+    IS_DEMO = ensure_demo_data(ROOT)   # hosted copy without pipeline results: load demo/ snapshot
+except Exception:
+    IS_DEMO = False
+
+try:
     from components.haptics import enable_haptics
 except ImportError:  # haptics are optional; the dashboard works without them
     def enable_haptics(enabled=True):
@@ -1030,11 +1052,14 @@ def iso_ago(value):
 def evolution_text(event):
     kind = event.get("event")
     if kind == "DATASET_ADDED":
-        return f"v{event.get('version', '?')} · {event.get('dataset', 'dataset')} added, {event.get('candidates', 0)} link candidates"
+        hidden = event.get("hidden")
+        extra = f", {hidden} hidden as coincidences" if hidden else ""
+        return (f"v{event.get('version', '?')} · {event.get('dataset', 'dataset')} added, "
+                f"{event.get('candidates', 0)} links suggested{extra}")
     if kind == "LINK_ACCEPTED":
-        return "Link accepted and added to the graph"
+        return "Link accepted, added to the graph; the link model learned from it"
     if kind == "LINK_REJECTED":
-        return "Link rejected, it will not be suggested again"
+        return "Link rejected; the link model learned from it"
     if kind == "DATASET_ROLLED_BACK":
         return f"{event.get('dataset', 'Dataset')} rolled back"
     return str(kind or "Change")
@@ -1472,6 +1497,15 @@ def run_cross_domain_scan():
     report_ = engine.analyze(load_scan_frames(PROCESSED, max_rows=5000))
     return engine.save_report(report_, output_dir=str(LOG / "cross_domain"))
 EVOLUTION_STATE = read_json(ROOT / "knowledge_base" / "state.json")
+# Links saved before the semantic link scorer existed have no features: score them once.
+if any(c.get("status") in ("pending", "hidden") and not c.get("features")
+       for c in (EVOLUTION_STATE or {}).get("candidates", [])):
+    try:
+        from src.evolution.incremental_updater import IncrementalUpdater
+        IncrementalUpdater(str(ROOT)).upgrade_candidates()
+        EVOLUTION_STATE = read_json(ROOT / "knowledge_base" / "state.json")
+    except Exception as _upgrade_error:          # never block the dashboard on this
+        print("[dashboard] could not re-score old link candidates:", _upgrade_error, flush=True)
 _comm = read_json(LOG / "community_report.json")
 communities_text = f"{_comm['total_communities']:,}" if isinstance(_comm.get("total_communities"), int) else "—"
 
@@ -1834,6 +1868,8 @@ def _file_line(path, label):
 def _search_index_line():
     db = LOG / "knowledge_graph_search.sqlite"
     if not db.exists():
+        if IS_DEMO:                       # skipped by the snapshot when it is over GitHub's file limit
+            return ("info", "Search index is not part of the demo snapshot")
         return ("bad", "Search index missing")
     try:
         con = sqlite3.connect(f"file:{db.resolve()}?mode=ro", uri=True, timeout=2)
@@ -1862,8 +1898,11 @@ def run_health_checks():
         return _stage_line(name, label, stages)
 
     found = sum(locate(f) is not None for f in FILES.values())
-    ingest = [_stage_line_("INGESTION", "Ingestion"),
-              ("ok" if found == len(FILES) else "bad", f"{found}/{len(FILES)} Olist tables on disk")]
+    if IS_DEMO and found < len(FILES):    # hosted demo: raw CSVs are deliberately not shipped
+        table_line = ("info", "Raw Olist tables are not part of the demo snapshot")
+    else:
+        table_line = ("ok" if found == len(FILES) else "bad", f"{found}/{len(FILES)} Olist tables on disk")
+    ingest = [_stage_line_("INGESTION", "Ingestion"), table_line]
     files_ = (stages.get("INGESTION", {}).get("result") or {}).get("result")
     if isinstance(files_, list):
         warned = sum(str(f.get("quality_status", "")).upper() == "WARNING" for f in files_ if isinstance(f, dict))
@@ -1879,10 +1918,11 @@ def run_health_checks():
     else:
         process.append(("warn", "No cross-domain scan yet"))
 
-    graph = [_stage_line_("KNOWLEDGE_GRAPH", "Graph"),
-             _file_line(graph_result.get("graph_export_path") or LOG / "olist_knowledge_graph_day11.json",
-                        "Graph export"),
-             _search_index_line()]
+    export_line = _file_line(graph_result.get("graph_export_path") or LOG / "olist_knowledge_graph_day11.json",
+                             "Graph export")
+    if IS_DEMO and export_line[0] != "ok":   # the full graph export is too large for the demo snapshot
+        export_line = ("info", "Full graph export is not part of the demo snapshot")
+    graph = [_stage_line_("KNOWLEDGE_GRAPH", "Graph"), export_line, _search_index_line()]
 
     model = [_stage_line_("ANOMALY_DETECTION", "Anomaly"), _file_line(ANOMALY_CSV, "Anomaly results")]
     a_n = anomaly.get("anomaly_count") or 0
@@ -2019,7 +2059,7 @@ with nav_col:
                 st.rerun()
 
         _health_panel()
-        html('<div class="version">v1.1.0</div>')
+        html('<div class="version">v1.1.0' + (' · demo snapshot' if IS_DEMO else '') + '</div>')
         st.toggle("Smooth mode (faster)", value=True, key="smooth_mode",
                   help="Turns off blur, glow and most animations. Best for laptops.")
         st.selectbox("Colour theme", list(THEMES), key="theme")
@@ -2967,6 +3007,7 @@ with main_col:
                 st.dataframe(pd.DataFrame([{"Relationship": k, "Count": v} for k, v in relationship_counts.items()]),
                              hide_index=True, width="stretch")
         st.info("The complete graph is large. The dashboard displays aggregate statistics to keep the browser responsive.")
+        render_graph_intelligence(ROOT, glass_panel, panel_header)
 
     # ====================== INTELLIGENCE ====================
     elif page == "Intelligence":
@@ -2988,11 +3029,34 @@ with main_col:
                     st.dataframe(frame.head(100), width="stretch")
                     st.download_button("Download anomaly results", ANOMALY_CSV.read_bytes(),
                                        file_name=ANOMALY_CSV.name, mime="text/csv")
+        render_anomaly_explanations(ROOT, glass_panel, panel_header)
 
     # =================== AI ASSISTANT ====================
     # ========================= REPORTS ======================
     elif page == "Reports":
         page_header("Reports & Audit", "Saved outputs from the backend pipeline.")
+        with glass_panel("p_pdf"):
+            panel_header("✦", "Project report (PDF)",
+                         subtitle="A complete report of the project: executive summary, pipeline and datasets, "
+                                  "anomalies with reasons, knowledge graph and graph intelligence, discovery and "
+                                  "the link-discovery evaluation. Built from the latest pipeline outputs.")
+            c1, c2 = st.columns([2, 1], vertical_alignment="bottom")
+            author = c1.text_input("Name on the cover (optional)", key="pdf_author", placeholder="e.g. your name")
+            if c2.button("Generate PDF report", type="primary", key="pdf_build", width="stretch"):
+                try:
+                    from src.reporting.project_report import build_report
+                    with st.spinner("Building the report…"):
+                        st.session_state.pdf_bytes = build_report(ROOT, LOG / "reports" / "project_report.pdf",
+                                                                  author=author.strip() or None)
+                        st.session_state.pdf_time = datetime.now().strftime("%H:%M")
+                except Exception as exc:
+                    st.error(f"The report could not be built: {type(exc).__name__}: {exc}")
+            if st.session_state.get("pdf_bytes"):
+                st.download_button("⬇ Download project report", st.session_state.pdf_bytes,
+                                   file_name=f"cross_domain_intelligence_report_{datetime.now():%Y%m%d}.pdf",
+                                   mime="application/pdf", key="pdf_dl", type="primary")
+                st.caption(f"Built at {st.session_state.get('pdf_time', '')} · "
+                           f"{len(st.session_state.pdf_bytes) / 1024:.0f} KB · also saved to logs/reports/")
         with glass_panel("p14"):
             panel_header("▤", "Pipeline report")
             if PIPELINE_PATH.exists():

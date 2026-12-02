@@ -1,0 +1,49 @@
+{
+    "metadata": {
+        "dataset_name": "olist__olist_order_reviews_dataset",
+        "row_count": 99224,
+        "column_count": 7,
+        "columns": [
+            "review_id",
+            "order_id",
+            "review_score",
+            "review_comment_title",
+            "review_comment_message",
+            "review_creation_date",
+            "review_answer_timestamp"
+        ],
+        "data_types": {
+            "review_id": "str",
+            "order_id": "str",
+            "review_score": "int64",
+            "review_comment_title": "str",
+            "review_comment_message": "str",
+            "review_creation_date": "str",
+            "review_answer_timestamp": "str"
+        },
+        "missing_values": {
+            "review_id": 0,
+            "order_id": 0,
+            "review_score": 0,
+            "review_comment_title": 87656,
+            "review_comment_message": 58247,
+            "review_creation_date": 0,
+            "review_answer_timestamp": 0
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 18709117
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "WARNING",
+        "errors": [],
+        "warnings": [
+            "review_comment_title contains 87656 missing values.",
+            "review_comment_message contains 58247 missing values."
+        ],
+        "info": [
+            "Dataset contains 99224 rows and 7 columns.",
+            "Total missing values: 145903"
+        ]
+    }
+}

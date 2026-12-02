@@ -1,0 +1,40 @@
+{
+    "metadata": {
+        "dataset_name": "olist__olist_order_payments_dataset",
+        "row_count": 103886,
+        "column_count": 5,
+        "columns": [
+            "order_id",
+            "payment_sequential",
+            "payment_type",
+            "payment_installments",
+            "payment_value"
+        ],
+        "data_types": {
+            "order_id": "str",
+            "payment_sequential": "int64",
+            "payment_type": "str",
+            "payment_installments": "int64",
+            "payment_value": "float64"
+        },
+        "missing_values": {
+            "order_id": 0,
+            "payment_sequential": 0,
+            "payment_type": 0,
+            "payment_installments": 0,
+            "payment_value": 0
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 8499121
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "CLEAN",
+        "errors": [],
+        "warnings": [],
+        "info": [
+            "Dataset contains 103886 rows and 5 columns.",
+            "Total missing values: 0"
+        ]
+    }
+}

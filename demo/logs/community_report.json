@@ -1,0 +1,4971 @@
+{
+  "status": "success",
+  "message": "Connected sample community detection completed.",
+  "analysis_scope": "connected_customer_order_sample",
+  "total_entities": 550688,
+  "total_relationships": 640501,
+  "sampled_customers": 300,
+  "analyzed_nodes": 2083,
+  "analyzed_edges": 1941,
+  "connected_components": 219,
+  "total_communities": 219,
+  "resolution": 1.0,
+  "seed": 42,
+  "communities": [
+    {
+      "community_id": 0,
+      "size": 54,
+      "entity_types": {
+        "Order": 9,
+        "Customer": 9,
+        "Product": 8,
+        "OrderItem": 9,
+        "Payment": 9,
+        "Review": 9,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order:ccf572d63a735cf61e606a64d665fe95",
+        "customer:603d1bd1f37caeb4169f53c033dd8f08",
+        "product:14bc0f89b7126bb00dfa6432d85340de",
+        "customer:7ec1ad452ada8f78aaf18022c32ee61a",
+        "order_item:f18f555bdd4c33bcebaa68a9d6c91980:1",
+        "payment:3dd3af0c0ea3929f82a3851cfb25f0a3:1",
+        "payment:471a20066d4855e0de2359824437be13:1",
+        "customer:febbd4e6ae909a20c180224056434c39",
+        "customer:6c36aec745bb066c2624b515689d9a76",
+        "review:d743a5fbbc67e6f77299d8ad9ed4bdf8:f90e3dbda8d123ab2f100a1538f5a43c"
+      ]
+    },
+    {
+      "community_id": 1,
+      "size": 39,
+      "entity_types": {
+        "Order": 6,
+        "Product": 5,
+        "Payment": 7,
+        "OrderItem": 8,
+        "Customer": 6,
+        "Review": 6,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order:25b6ae31ba1a3067f78230921e80422d",
+        "product:bb42f37fc3d9130e4a4339d24a47dd7c",
+        "payment:0deee4ae3b101c015077d7fe2c36587e:1",
+        "payment:142721e620ef263e3d3ffa99e7c0e096:1",
+        "order_item:b0aa40cb4d3896dc362952db107dd27a:1",
+        "customer:c963a11c36f0bc769bcf6ae11d514fb6",
+        "payment:fce05609044e53ac3adaa8ecc88301e0:1",
+        "order:baa7b830de0ad8d2e0b18ebe21372cf6",
+        "product:0fa81e7123fd0ebe03adbbe99d912827",
+        "review:909d528441ba3533275860a47f39ee63:baa7b830de0ad8d2e0b18ebe21372cf6"
+      ]
+    },
+    {
+      "community_id": 2,
+      "size": 37,
+      "entity_types": {
+        "Payment": 6,
+        "Product": 6,
+        "OrderItem": 9,
+        "Customer": 5,
+        "Seller": 1,
+        "Review": 5,
+        "Order": 5
+      },
+      "sample_entities": [
+        "payment:1f6ff1cb25a63092474cd3c83cfd9776:1",
+        "product:14887e028cbb3d23280fe0aedf6631a3",
+        "order_item:945edc9b56f1a08b87560bf946945f20:1",
+        "order_item:628c4dc07e38c6a4309d58e8a42e2f27:2",
+        "customer:203023c74ac69573e302e77c48e5c19f",
+        "seller:1025f0e2d44d7041d6cf58b6550e0bfa",
+        "payment:628c4dc07e38c6a4309d58e8a42e2f27:1",
+        "review:d2219cfa0e839574f59d6fd3c9a64170:1f6ff1cb25a63092474cd3c83cfd9776",
+        "review:c91a9ba98a902b90f45b10390d29ed0e:628c4dc07e38c6a4309d58e8a42e2f27",
+        "product:a5e130225bfc3dde1f8ec32d8c37b66d"
+      ]
+    },
+    {
+      "community_id": 3,
+      "size": 34,
+      "entity_types": {
+        "Payment": 7,
+        "Product": 5,
+        "Review": 5,
+        "OrderItem": 6,
+        "Customer": 5,
+        "Seller": 1,
+        "Order": 5
+      },
+      "sample_entities": [
+        "payment:0b50495c5cfeda8c9d7abfe80aea74e4:2",
+        "product:97373049bc86f3b3245c07a56795b2d7",
+        "payment:4ede14dc839603196ec790137877bf71:1",
+        "payment:48e86fac091ccf24da8a7ebc63ec3111:1",
+        "product:4c1e109ecdf58453de365d217cefa64c",
+        "payment:987430b7ddb6c5c4a9a83505e40a5f4c:1",
+        "review:4cce24865bbfa1156064b605a9abe906:4ede14dc839603196ec790137877bf71",
+        "review:a2208b44b3946e362dbe9e68d65ce076:48e86fac091ccf24da8a7ebc63ec3111",
+        "order_item:0b50495c5cfeda8c9d7abfe80aea74e4:1",
+        "customer:f96fcb934eb3b01321a00d5a271215cd"
+      ]
+    },
+    {
+      "community_id": 4,
+      "size": 33,
+      "entity_types": {
+        "Order": 5,
+        "Review": 5,
+        "Customer": 5,
+        "Payment": 5,
+        "OrderItem": 9,
+        "Seller": 1,
+        "Product": 3
+      },
+      "sample_entities": [
+        "order:19546679faff011a366725587c0d944d",
+        "review:565b8641f802dbb70acb3678d5c389b7:19546679faff011a366725587c0d944d",
+        "review:f65154411d0a872078a7f7a338f33d5f:e246ff67b33eec076f3bd915835fb531",
+        "customer:7fad9e9ffba367c8aac8602606c9153c",
+        "payment:8eadc079bd4cf0c38f40bf74468c47c7:1",
+        "order_item:19546679faff011a366725587c0d944d:1",
+        "payment:e246ff67b33eec076f3bd915835fb531:1",
+        "order_item:e246ff67b33eec076f3bd915835fb531:2",
+        "seller:955fee9216a65b617aa5c0531780ce60",
+        "order_item:e246ff67b33eec076f3bd915835fb531:1"
+      ]
+    },
+    {
+      "community_id": 5,
+      "size": 31,
+      "entity_types": {
+        "Payment": 5,
+        "Review": 5,
+        "Customer": 5,
+        "Order": 5,
+        "Seller": 1,
+        "OrderItem": 5,
+        "Product": 5
+      },
+      "sample_entities": [
+        "payment:2ee09d85df9aae765e175f897b5fb99b:1",
+        "review:af83666c79d0482187a840c83a89262e:265858f2ac3e966d6f2e63e5f7a51092",
+        "customer:b01a719a8ded8e727b7f6ab38e0df273",
+        "customer:63f8ee2920f8fc95277d251b1f0783a1",
+        "order:721ee49ca54fe5b73b1871b5e4cb1f57",
+        "payment:265858f2ac3e966d6f2e63e5f7a51092:1",
+        "review:a799d72ec7e93dfc39f8b82e425c8753:4c7278311a8fd4a51374e5577ef92e27",
+        "seller:6560211a19b47992c3666cc44a7e94c0",
+        "order_item:4c7278311a8fd4a51374e5577ef92e27:1",
+        "order_item:2ee09d85df9aae765e175f897b5fb99b:1"
+      ]
+    },
+    {
+      "community_id": 6,
+      "size": 30,
+      "entity_types": {
+        "OrderItem": 5,
+        "Review": 5,
+        "Payment": 5,
+        "Customer": 5,
+        "Order": 5,
+        "Product": 4,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:c4ee04fd6b5632ac5b0b3c6834a9f3cd:1",
+        "review:127743d269c5dd03b7925503a589edb1:17d98bdb9b550bc6b435062e09aee717",
+        "payment:7530b513e10d1b7a2b03962be180f627:1",
+        "review:1723918c735b9827dffd899feb91eb0d:7530b513e10d1b7a2b03962be180f627",
+        "customer:eb6e86744bdbcb48c0f9129bc8cfb9c5",
+        "order:17d98bdb9b550bc6b435062e09aee717",
+        "customer:15240b74823a3c800622437091896fef",
+        "product:72172e982e8b92155069e4201c92c0bb",
+        "payment:b9968318b0149a5239e1b401ffb54ace:1",
+        "order_item:17d98bdb9b550bc6b435062e09aee717:1"
+      ]
+    },
+    {
+      "community_id": 7,
+      "size": 25,
+      "entity_types": {
+        "OrderItem": 4,
+        "Order": 4,
+        "Review": 4,
+        "Customer": 4,
+        "Product": 4,
+        "Seller": 1,
+        "Payment": 4
+      },
+      "sample_entities": [
+        "order_item:6f0623ab7d14898da15e456013f185e9:1",
+        "order:f842cb7e4c6dee42ebdaf6c2a81904b6",
+        "review:0ac7f1f2100105d163e95e188df6dad8:3baaa5448af22fe09f43c61e6f2591bb",
+        "review:e898b86be542e3237780da9107f48b98:b22050106236d9b58750e8bc6418298b",
+        "customer:b1515deb528ef23f16e1be76ac7ac53c",
+        "review:93ce0d4ddd6527dc7210d6e98cfdbc5b:6f0623ab7d14898da15e456013f185e9",
+        "product:bcd58b852a3b0152b6b384c4e4474ba2",
+        "order:6f0623ab7d14898da15e456013f185e9",
+        "order:3baaa5448af22fe09f43c61e6f2591bb",
+        "seller:8b321bb669392f5163d04c59e235e066"
+      ]
+    },
+    {
+      "community_id": 8,
+      "size": 25,
+      "entity_types": {
+        "Order": 4,
+        "Payment": 4,
+        "Review": 4,
+        "Product": 4,
+        "Customer": 4,
+        "OrderItem": 4,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order:21ab5b80c7c152432a699cde9af9a04c",
+        "payment:4e274937e70553f7fa77357b814afd77:1",
+        "review:4000ccc06b1f8beb3e90fbbbc14d103f:21ab5b80c7c152432a699cde9af9a04c",
+        "payment:0dbfe0ba49bde79404577f3b85d0058e:1",
+        "product:99a4788cb24856965c36a24e339b6058",
+        "product:c3adcd846a294794059da678fb939220",
+        "payment:21ab5b80c7c152432a699cde9af9a04c:1",
+        "review:859521f4deb6cdc72b88d65551d75f5a:4e274937e70553f7fa77357b814afd77",
+        "customer:b8f26e9e2db5ca6ecf0223a40994e02b",
+        "order:45999efb9bc85af2a2a2716e46c92e49"
+      ]
+    },
+    {
+      "community_id": 9,
+      "size": 23,
+      "entity_types": {
+        "Customer": 3,
+        "Seller": 1,
+        "Product": 5,
+        "Payment": 3,
+        "OrderItem": 5,
+        "Review": 3,
+        "Order": 3
+      },
+      "sample_entities": [
+        "customer:d2916272dda3cfb2e305349c2b106213",
+        "seller:d2374cbcbb3ca4ab1086534108cc3ab7",
+        "product:867dda95bbba37fe56fa288449fa122f",
+        "customer:e731ba7b6903d44433f7cc1161d2f1cb",
+        "payment:7ff1a09b20dab40c3d68630eb3b56a22:1",
+        "customer:ae630adbbd01f043a5460ef9910931e7",
+        "product:0be487faac01dd57fd7ed17cfbdf2dee",
+        "order_item:1a0977847a5ddeebdf419ddd4a94402c:1",
+        "product:4d272fe20c57c64dc74b3db191fc31ef",
+        "order_item:7ff1a09b20dab40c3d68630eb3b56a22:3"
+      ]
+    },
+    {
+      "community_id": 10,
+      "size": 22,
+      "entity_types": {
+        "Product": 5,
+        "OrderItem": 5,
+        "Payment": 3,
+        "Order": 3,
+        "Customer": 3,
+        "Review": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "product:741a31499a578979be85db7f80139e62",
+        "order_item:4888d985060eb4760da7373673343df2:1",
+        "payment:eadd7dba4c87a895126c2cc2f33b30aa:1",
+        "payment:4888d985060eb4760da7373673343df2:1",
+        "product:b9cdd87d963a750d114ff2b6971e9290",
+        "product:5920a5f8a50972ae043bc4fdff2c7173",
+        "order_item:2dc5ca4f77839266648dbc98c8c13142:1",
+        "order:eadd7dba4c87a895126c2cc2f33b30aa",
+        "order_item:eadd7dba4c87a895126c2cc2f33b30aa:2",
+        "order:4888d985060eb4760da7373673343df2"
+      ]
+    },
+    {
+      "community_id": 11,
+      "size": 20,
+      "entity_types": {
+        "Product": 3,
+        "Review": 3,
+        "Order": 3,
+        "OrderItem": 3,
+        "Payment": 4,
+        "Customer": 3,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "product:1df9ea4c24394047de1837c6f00673b3",
+        "review:49acd0d942a2e5784b7e19cfe3f80b3b:1b68a09aef174135ac2b4a138c3a1eda",
+        "product:3adf46dbf0aa2bcca9d6fc85e4e7c339",
+        "order:1b68a09aef174135ac2b4a138c3a1eda",
+        "order_item:7f57cfd0b88f36f8d013446482df54ff:1",
+        "product:b2e7c39bb137bb4b3651862c6b611468",
+        "payment:7f57cfd0b88f36f8d013446482df54ff:1",
+        "order_item:1b68a09aef174135ac2b4a138c3a1eda:1",
+        "review:9ac672847758eb265ca92f53400ce5d1:e3b1bcfd93628bc74d612d85e00b3f1e",
+        "customer:31125ec2baa1d5281a8d38c35c0f3e7b"
+      ]
+    },
+    {
+      "community_id": 12,
+      "size": 19,
+      "entity_types": {
+        "Product": 3,
+        "Order": 3,
+        "Seller": 1,
+        "Payment": 3,
+        "Review": 3,
+        "Customer": 3,
+        "OrderItem": 3
+      },
+      "sample_entities": [
+        "product:e68ede48908dfec1ba4abbcdb86b420f",
+        "order:cf2b932d25c7f902faa52f469b89c1c2",
+        "order:add4f182072426430ee6c993eab97efe",
+        "seller:fa1c13f2614d7b5c4749cbc52fecda94",
+        "payment:add4f182072426430ee6c993eab97efe:1",
+        "review:b299ab9836097a0c9969e95db654b42a:cf2b932d25c7f902faa52f469b89c1c2",
+        "customer:df65599cd5fdaba371377ec2b8d533ce",
+        "payment:c05a69ea679c56b6437490f5d8eb7a77:1",
+        "payment:cf2b932d25c7f902faa52f469b89c1c2:1",
+        "order_item:add4f182072426430ee6c993eab97efe:1"
+      ]
+    },
+    {
+      "community_id": 13,
+      "size": 19,
+      "entity_types": {
+        "Payment": 3,
+        "Review": 3,
+        "Customer": 3,
+        "Product": 3,
+        "Order": 3,
+        "OrderItem": 3,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "payment:68eb31d36231dd3fc97baf5cb6f73103:1",
+        "review:0ca5613fc9613f0193cefb67d05461ea:67a0536ff5532b7d6ed0c62f8a3a5ccd",
+        "customer:c7ddfdbcbdfbbbd617f4001c7fc222ec",
+        "product:16dad26c65775eab24c647539df6cc53",
+        "payment:67a0536ff5532b7d6ed0c62f8a3a5ccd:1",
+        "product:95e25af33821b9d231e06f1e7cd34d4e",
+        "payment:7b1edd49bf0406b3335b52cade098b1c:1",
+        "order:67a0536ff5532b7d6ed0c62f8a3a5ccd",
+        "product:da5220901a7753c4ebfd78f339e051c9",
+        "order_item:67a0536ff5532b7d6ed0c62f8a3a5ccd:1"
+      ]
+    },
+    {
+      "community_id": 14,
+      "size": 19,
+      "entity_types": {
+        "Review": 3,
+        "Product": 3,
+        "OrderItem": 3,
+        "Payment": 3,
+        "Customer": 3,
+        "Order": 3,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "review:589e939b1e934d840ec2ab3402f61c0a:1b62de526ac8804be889b4b51c7dbef5",
+        "product:29427de7f8a9ee983d9dbc51cec569b4",
+        "order_item:b250f7cdd416f74eabbcd4036c479be4:1",
+        "payment:b250f7cdd416f74eabbcd4036c479be4:1",
+        "customer:f2967db72dab04cdb80d1553ad75a7ad",
+        "order_item:8c39f8c248ad24b41345fbdc827861d1:1",
+        "review:b1074ab1f43e306b4f04b1334c16d554:8c39f8c248ad24b41345fbdc827861d1",
+        "order:1b62de526ac8804be889b4b51c7dbef5",
+        "customer:9a66793cc8c7f92c20121dd985f47739",
+        "review:62496bee2a0a92a62fdefa43385c51eb:b250f7cdd416f74eabbcd4036c479be4"
+      ]
+    },
+    {
+      "community_id": 15,
+      "size": 19,
+      "entity_types": {
+        "Order": 3,
+        "Product": 3,
+        "OrderItem": 3,
+        "Payment": 3,
+        "Customer": 3,
+        "Review": 3,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order:b21fc2238d717cbd15c833da30d48c26",
+        "product:583f23b0484747654c01a98021608a89",
+        "order_item:b21fc2238d717cbd15c833da30d48c26:1",
+        "payment:f802f0454d62d229a457b29f0dc41173:1",
+        "order:9794a238ab3d4acf86002d2f0ddb2890",
+        "customer:40e1fd06f8240034b332958a45840b60",
+        "product:9a21c7ce9df5c19b94d2ea715a23a90c",
+        "order:f802f0454d62d229a457b29f0dc41173",
+        "order_item:f802f0454d62d229a457b29f0dc41173:1",
+        "customer:058d7abec446a0205f278373001457a8"
+      ]
+    },
+    {
+      "community_id": 16,
+      "size": 19,
+      "entity_types": {
+        "Product": 3,
+        "OrderItem": 3,
+        "Payment": 3,
+        "Order": 3,
+        "Customer": 3,
+        "Review": 3,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "product:154e7e31ebfa092203795c972e5804a6",
+        "order_item:b9c81c6e3a026f6e424398767c51e4c2:1",
+        "payment:b9c81c6e3a026f6e424398767c51e4c2:1",
+        "order:e544af259c17461504ff139fd5783179",
+        "customer:4560c6d8bfdd3e61555dca85d900e1e6",
+        "review:85f39636cbfae6ac4bd4d00824a9c14b:715d1b25b622ce303939e77c3aaa03f1",
+        "order:b9c81c6e3a026f6e424398767c51e4c2",
+        "order:715d1b25b622ce303939e77c3aaa03f1",
+        "order_item:e544af259c17461504ff139fd5783179:1",
+        "product:2b4609f8948be18874494203496bc318"
+      ]
+    },
+    {
+      "community_id": 17,
+      "size": 19,
+      "entity_types": {
+        "Payment": 3,
+        "Product": 3,
+        "Order": 3,
+        "Customer": 3,
+        "OrderItem": 3,
+        "Review": 3,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "payment:309a6726656b1ace9925bb760fc46b81:1",
+        "payment:b4089e5d326faccf865d5ab5463a22ce:1",
+        "product:0efb0a47500c44e05a5930cae12307d4",
+        "order:309a6726656b1ace9925bb760fc46b81",
+        "product:a3e4a417e7dab3de222f227781c2c291",
+        "customer:ca3530e7983aef2c60f0a48394c81b65",
+        "order_item:b4089e5d326faccf865d5ab5463a22ce:1",
+        "order_item:f07401e4337f90835db57d8bacabd310:1",
+        "order:f07401e4337f90835db57d8bacabd310",
+        "review:f79e1ee49a80d9d132e33d0b3a498111:b4089e5d326faccf865d5ab5463a22ce"
+      ]
+    },
+    {
+      "community_id": 18,
+      "size": 19,
+      "entity_types": {
+        "OrderItem": 2,
+        "Payment": 12,
+        "Product": 1,
+        "Order": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:c6492b842ac190db807c15aff21a7dd6:1",
+        "payment:c6492b842ac190db807c15aff21a7dd6:3",
+        "product:0449db5eede617c5fd413071d582f038",
+        "payment:c6492b842ac190db807c15aff21a7dd6:7",
+        "payment:c6492b842ac190db807c15aff21a7dd6:11",
+        "order:c6492b842ac190db807c15aff21a7dd6",
+        "payment:c6492b842ac190db807c15aff21a7dd6:9",
+        "payment:c6492b842ac190db807c15aff21a7dd6:10",
+        "payment:c6492b842ac190db807c15aff21a7dd6:2",
+        "payment:c6492b842ac190db807c15aff21a7dd6:4"
+      ]
+    },
+    {
+      "community_id": 19,
+      "size": 17,
+      "entity_types": {
+        "Product": 2,
+        "OrderItem": 5,
+        "Review": 2,
+        "Order": 2,
+        "Seller": 1,
+        "Customer": 2,
+        "Payment": 3
+      },
+      "sample_entities": [
+        "product:368aefcea6b2454dff5ce8156ea6766b",
+        "order_item:08bdbdeaf1626720051193300f93806e:4",
+        "review:08531aa0b3844944e7aeef53530f8598:b1fdceb28f70830d69114860d8b1175a",
+        "order:b1fdceb28f70830d69114860d8b1175a",
+        "seller:c3cfdc648177fdbbbb35635a37472c53",
+        "product:ecbe1ef7e2903ff8b1d704ba78fa264d",
+        "order_item:08bdbdeaf1626720051193300f93806e:2",
+        "customer:6dfd7ae0f88a0a5b78d2da711aef42fc",
+        "order_item:08bdbdeaf1626720051193300f93806e:1",
+        "payment:08bdbdeaf1626720051193300f93806e:2"
+      ]
+    },
+    {
+      "community_id": 20,
+      "size": 16,
+      "entity_types": {
+        "Seller": 2,
+        "OrderItem": 3,
+        "Payment": 2,
+        "Product": 3,
+        "Order": 2,
+        "Review": 2,
+        "Customer": 2
+      },
+      "sample_entities": [
+        "seller:1554a68530182680ad5c8b042c3ab563",
+        "order_item:e78777ae8bbd5574ac03f4fd12e5daed:1",
+        "payment:e78777ae8bbd5574ac03f4fd12e5daed:1",
+        "payment:c6e387c037a56bdb072d10c85f3f9fef:1",
+        "product:d5140e1d258c83a340419c6522c7da22",
+        "order:e78777ae8bbd5574ac03f4fd12e5daed",
+        "product:77c85114b82935ec7619f75cdf072a48",
+        "review:18922026f653eec8720baf3b49dd5c8b:c6e387c037a56bdb072d10c85f3f9fef",
+        "seller:c5f7feb04a6a1fb3596322bfc3cf1917",
+        "order_item:c6e387c037a56bdb072d10c85f3f9fef:1"
+      ]
+    },
+    {
+      "community_id": 21,
+      "size": 15,
+      "entity_types": {
+        "OrderItem": 4,
+        "Review": 2,
+        "Customer": 2,
+        "Seller": 1,
+        "Product": 2,
+        "Payment": 2,
+        "Order": 2
+      },
+      "sample_entities": [
+        "order_item:538e58df1e2da6715870a4cbb42a1b4e:1",
+        "review:7a4ad8893bc37038742e032af69c1aa8:538e58df1e2da6715870a4cbb42a1b4e",
+        "customer:333b7d62978a1cdcc338e2545aeea45f",
+        "order_item:538e58df1e2da6715870a4cbb42a1b4e:3",
+        "customer:26997b17345ddc68675c19aad4a883eb",
+        "review:4b675d3d69f085afc359032a9d36f688:ace32c3a7cdce2ac7c62d0ca6c39b0bb",
+        "seller:3361277dc30b7cccdb0c286b24219756",
+        "product:349dcde76e42ad7a08253c7e825af897",
+        "payment:ace32c3a7cdce2ac7c62d0ca6c39b0bb:1",
+        "product:dac245c10d9ccd0f3dd3b14f4b7c4b7f"
+      ]
+    },
+    {
+      "community_id": 22,
+      "size": 14,
+      "entity_types": {
+        "Payment": 2,
+        "Customer": 2,
+        "Review": 2,
+        "Seller": 1,
+        "OrderItem": 3,
+        "Product": 2,
+        "Order": 2
+      },
+      "sample_entities": [
+        "payment:3865b07872da3d5435a63e1a895cf82d:1",
+        "customer:7d6ebf7407b23a718bfd5b4e3833d428",
+        "payment:d314311fb805546efac408edd66415e4:1",
+        "review:939d72bbd716740f47d8ddd6074f8ff2:3865b07872da3d5435a63e1a895cf82d",
+        "seller:87142160b41353c4e5fca2360caf6f92",
+        "order_item:d314311fb805546efac408edd66415e4:1",
+        "customer:97d489c217105f10af366a8e67bf4dae",
+        "product:27d969fb4a1dd28cee64babd02493e39",
+        "product:6d6c510f2222e168bf3b6b67e24c9535",
+        "order_item:3865b07872da3d5435a63e1a895cf82d:1"
+      ]
+    },
+    {
+      "community_id": 23,
+      "size": 13,
+      "entity_types": {
+        "Customer": 2,
+        "Review": 2,
+        "Product": 2,
+        "Order": 2,
+        "OrderItem": 2,
+        "Payment": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "customer:8326dc987e109ccc766ec060e311ab93",
+        "review:cd9024db094fdf3ec53cea6405691382:7e05645577366863a93350aac5cc7de5",
+        "product:3efe696e322f9139e3d2b894cb1f7a09",
+        "order:d7108e3ddf254c6b56ec41b3a4e0567e",
+        "order_item:7e05645577366863a93350aac5cc7de5:1",
+        "payment:7e05645577366863a93350aac5cc7de5:1",
+        "seller:062ce95fa2ad4dfaedfc79260130565f",
+        "product:fd55ab8af788f6bba621cd37a8701889",
+        "customer:21809d6b8acb4ca628358610aea9435c",
+        "review:4d482fdd3daec036656387082f22786a:d7108e3ddf254c6b56ec41b3a4e0567e"
+      ]
+    },
+    {
+      "community_id": 24,
+      "size": 13,
+      "entity_types": {
+        "Seller": 1,
+        "OrderItem": 2,
+        "Review": 2,
+        "Customer": 2,
+        "Payment": 2,
+        "Order": 2,
+        "Product": 2
+      },
+      "sample_entities": [
+        "seller:de23c3b98a88888289c6f5cc1209054a",
+        "order_item:def90fc6c7d21d34a14af3d6e4d866b6:1",
+        "review:16ceeadc40615804284e29f344a88903:44558a1547e448b41c48c4087fe32ddd",
+        "review:ce50fe817db66b6b6d9de227ef067ae9:def90fc6c7d21d34a14af3d6e4d866b6",
+        "customer:c8830d8a8312a8b3b74370c4e61202ec",
+        "payment:def90fc6c7d21d34a14af3d6e4d866b6:1",
+        "order:44558a1547e448b41c48c4087fe32ddd",
+        "customer:40e2a5bab2a362999505842bbfb0d590",
+        "order_item:44558a1547e448b41c48c4087fe32ddd:1",
+        "product:7ac6cda1ec564b21b2daa9dc0973c1df"
+      ]
+    },
+    {
+      "community_id": 25,
+      "size": 13,
+      "entity_types": {
+        "OrderItem": 2,
+        "Payment": 2,
+        "Review": 2,
+        "Product": 2,
+        "Order": 2,
+        "Seller": 1,
+        "Customer": 2
+      },
+      "sample_entities": [
+        "order_item:d4e413e096efb5d9b209b28ac79c62b7:1",
+        "payment:ac5505acc449a5a79dce26cfa549dc5b:1",
+        "review:74f2fedfa5f3455f8c01d391e3095ca6:ac5505acc449a5a79dce26cfa549dc5b",
+        "order_item:ac5505acc449a5a79dce26cfa549dc5b:1",
+        "product:9ee8c8a931dd4d34148aa31f54ee93c1",
+        "order:ac5505acc449a5a79dce26cfa549dc5b",
+        "seller:f8db351d8c4c4c22c6835c19a46f01b0",
+        "payment:d4e413e096efb5d9b209b28ac79c62b7:1",
+        "customer:18f711d8d5d66c0a2d470f4b851e8038",
+        "product:be837f2e0152a208d4386f4126d5bd7c"
+      ]
+    },
+    {
+      "community_id": 26,
+      "size": 13,
+      "entity_types": {
+        "Customer": 2,
+        "Order": 2,
+        "Product": 2,
+        "Payment": 2,
+        "Review": 2,
+        "OrderItem": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "customer:0bc0e9e36ef7cc3a227078978ea75d43",
+        "order:4385f30f644c4a6964dfef0a175611c3",
+        "product:54af11c815f92135fb554bd9c97dd418",
+        "payment:4385f30f644c4a6964dfef0a175611c3:1",
+        "review:0f7fb8922bbddb9e5612e7240cc8d44e:79628bec05987a8b38465bfb42775c11",
+        "review:bc8447008129ac031c535f5f9e871cab:4385f30f644c4a6964dfef0a175611c3",
+        "payment:79628bec05987a8b38465bfb42775c11:1",
+        "order_item:79628bec05987a8b38465bfb42775c11:1",
+        "order_item:4385f30f644c4a6964dfef0a175611c3:1",
+        "customer:fd731dc437433b51a53811eefe992e99"
+      ]
+    },
+    {
+      "community_id": 27,
+      "size": 13,
+      "entity_types": {
+        "Product": 2,
+        "Order": 2,
+        "Payment": 2,
+        "Customer": 2,
+        "Review": 2,
+        "Seller": 1,
+        "OrderItem": 2
+      },
+      "sample_entities": [
+        "product:7ac0d3f8ac5b60c13d74b02b8cbb4623",
+        "order:bc250fb00c3c49af75ff964a4d987d6f",
+        "product:86133a2151bd98a3ed2ad758709e6d1b",
+        "payment:b7a126656513ca4a59462228783ea29f:1",
+        "customer:e7d86daf277ff8cbd05acaf2de72df59",
+        "payment:bc250fb00c3c49af75ff964a4d987d6f:1",
+        "review:33da129492f37be2389835daecba5ac6:b7a126656513ca4a59462228783ea29f",
+        "seller:f27e33c6d29b5138fa9967bcd445b6d5",
+        "customer:6c2f01dd689a62bd11bad852d758ae0b",
+        "order_item:bc250fb00c3c49af75ff964a4d987d6f:1"
+      ]
+    },
+    {
+      "community_id": 28,
+      "size": 13,
+      "entity_types": {
+        "Payment": 2,
+        "Customer": 2,
+        "Product": 2,
+        "Seller": 1,
+        "OrderItem": 2,
+        "Order": 2,
+        "Review": 2
+      },
+      "sample_entities": [
+        "payment:506d2f43503ac1882d80adfd1f523fd5:1",
+        "customer:d327143ecb01da9e729c822d3152f285",
+        "product:b756577e274d3a4793fc27209d7072db",
+        "product:a1ac36693a5e8d933e05f9df9180c9af",
+        "seller:11bfa66332777660bd0640ee84d47006",
+        "order_item:ccfed873cb913a60c9603cfe245060ff:1",
+        "customer:649699452d03a53049e711ecf08fc0f3",
+        "order:506d2f43503ac1882d80adfd1f523fd5",
+        "order:ccfed873cb913a60c9603cfe245060ff",
+        "order_item:506d2f43503ac1882d80adfd1f523fd5:1"
+      ]
+    },
+    {
+      "community_id": 29,
+      "size": 13,
+      "entity_types": {
+        "OrderItem": 2,
+        "Payment": 2,
+        "Review": 2,
+        "Order": 2,
+        "Customer": 2,
+        "Product": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:3568ebea6d5338487cf9c64e9f59abfe:1",
+        "payment:3568ebea6d5338487cf9c64e9f59abfe:1",
+        "review:3a94769a1069d3cbb3df95d7147481c5:ef2926195d9d46ab02a86647edb201ee",
+        "payment:ef2926195d9d46ab02a86647edb201ee:1",
+        "order:3568ebea6d5338487cf9c64e9f59abfe",
+        "customer:4577619d76b693fe937e457ac8e482f6",
+        "product:6a8745913f4b7d91d9c9bffc4e592025",
+        "seller:522620dcb18a6b31cd7bdf73665113a9",
+        "review:6831c52a8625e94f8b8fc553dbac12df:3568ebea6d5338487cf9c64e9f59abfe",
+        "order:ef2926195d9d46ab02a86647edb201ee"
+      ]
+    },
+    {
+      "community_id": 30,
+      "size": 13,
+      "entity_types": {
+        "Product": 2,
+        "Review": 2,
+        "Order": 2,
+        "OrderItem": 2,
+        "Seller": 1,
+        "Payment": 2,
+        "Customer": 2
+      },
+      "sample_entities": [
+        "product:89321f94e35fc6d7903d36f74e351d40",
+        "review:0a865a136173e0a09aad61b71d489bd8:0eb4cf49eff3cd15badb759ac543cd2a",
+        "order:0eb4cf49eff3cd15badb759ac543cd2a",
+        "review:5f182ecd1992b23986f3b208bcbb4093:fc66f65bd879bd459e1cb14324335727",
+        "order_item:fc66f65bd879bd459e1cb14324335727:1",
+        "order:fc66f65bd879bd459e1cb14324335727",
+        "order_item:0eb4cf49eff3cd15badb759ac543cd2a:1",
+        "seller:16090f2ca825584b5a147ab24aa30c86",
+        "product:6a29caa68d4bc5536b4447c25de4c937",
+        "payment:fc66f65bd879bd459e1cb14324335727:1"
+      ]
+    },
+    {
+      "community_id": 31,
+      "size": 13,
+      "entity_types": {
+        "Product": 2,
+        "OrderItem": 2,
+        "Customer": 2,
+        "Payment": 2,
+        "Review": 2,
+        "Order": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "product:b0961721fd839e9982420e807758a2a6",
+        "order_item:645a389e60ffe5af0bdc4800a14c36e2:1",
+        "customer:dfa2fabfd09898113c191770dd4c9c96",
+        "payment:645a389e60ffe5af0bdc4800a14c36e2:1",
+        "customer:c3283d189ce91fe3a6a69c7d6aa3a5e5",
+        "review:98de158ccddf5ac3cb81fbfc8c43478a:645a389e60ffe5af0bdc4800a14c36e2",
+        "order:645a389e60ffe5af0bdc4800a14c36e2",
+        "order:3ac9f29f627096a68b91ec5db427f94c",
+        "payment:3ac9f29f627096a68b91ec5db427f94c:1",
+        "order_item:3ac9f29f627096a68b91ec5db427f94c:1"
+      ]
+    },
+    {
+      "community_id": 32,
+      "size": 13,
+      "entity_types": {
+        "OrderItem": 2,
+        "Review": 2,
+        "Seller": 1,
+        "Product": 2,
+        "Customer": 2,
+        "Order": 2,
+        "Payment": 2
+      },
+      "sample_entities": [
+        "order_item:2ddda59cefbe161601082d0beee3cf01:1",
+        "review:0fde80d36ea564aaaa671104072c0380:3d93d8068cdb0206fc87b5d539a45f6b",
+        "seller:ea8482cd71df3c1969d7b9473ff13abc",
+        "product:7d3297b1d734f63d40632fcf8e1a2cec",
+        "customer:50fe74772bbe79551d435c4a6437775d",
+        "product:854f1672c41eaa84b3e3a79e06146f63",
+        "order:3d93d8068cdb0206fc87b5d539a45f6b",
+        "payment:3d93d8068cdb0206fc87b5d539a45f6b:1",
+        "customer:020b0645ceac44c1ae2de1ed2bc02b54",
+        "order_item:3d93d8068cdb0206fc87b5d539a45f6b:1"
+      ]
+    },
+    {
+      "community_id": 33,
+      "size": 13,
+      "entity_types": {
+        "OrderItem": 2,
+        "Product": 2,
+        "Payment": 2,
+        "Customer": 2,
+        "Review": 2,
+        "Order": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:c359ea677d56a4dc741b767e413a23f8:1",
+        "product:913580fde3e72c3b3e4ce0b79963bee6",
+        "order_item:5919d6d984a8708f94ec241fe4805df0:1",
+        "payment:c359ea677d56a4dc741b767e413a23f8:1",
+        "product:4633dfeb3a2588bdb52af32d504b44eb",
+        "customer:c112cbf7b38f4c1df8d307ac2f71c07e",
+        "review:d5ead88bb2ac32808ab0c1196a58de43:5919d6d984a8708f94ec241fe4805df0",
+        "order:5919d6d984a8708f94ec241fe4805df0",
+        "seller:b76dba6c951ab00dc4edf0a1aa88037e",
+        "payment:5919d6d984a8708f94ec241fe4805df0:1"
+      ]
+    },
+    {
+      "community_id": 34,
+      "size": 13,
+      "entity_types": {
+        "OrderItem": 2,
+        "Seller": 1,
+        "Review": 2,
+        "Payment": 2,
+        "Product": 2,
+        "Customer": 2,
+        "Order": 2
+      },
+      "sample_entities": [
+        "order_item:77e30dea9bbb161e9d91918418f4aafa:1",
+        "seller:669ae81880e08f269a64487cfb287169",
+        "review:2f7a94c9b1a0ae1ad24233743ccc6790:77e30dea9bbb161e9d91918418f4aafa",
+        "payment:77e30dea9bbb161e9d91918418f4aafa:1",
+        "product:cb81df0e3ccece253557f2a07df4727e",
+        "payment:7b88910a9e8c55290806a85af1b796a6:1",
+        "review:8b529a2fc71821ba0c413fa9ffb55229:7b88910a9e8c55290806a85af1b796a6",
+        "customer:4d7709e05925f067a311701de16c59b6",
+        "product:11875b30b49585209e608f40e8082e65",
+        "order:7b88910a9e8c55290806a85af1b796a6"
+      ]
+    },
+    {
+      "community_id": 35,
+      "size": 13,
+      "entity_types": {
+        "Payment": 2,
+        "Order": 2,
+        "Review": 2,
+        "Product": 2,
+        "Seller": 1,
+        "OrderItem": 2,
+        "Customer": 2
+      },
+      "sample_entities": [
+        "payment:95d2dcc6b6e2bf808404646e04b9748f:1",
+        "order:95d2dcc6b6e2bf808404646e04b9748f",
+        "review:aed720775e673c202ee970b07757838d:dbc3ca1d6537663640e36dc83a097a68",
+        "payment:dbc3ca1d6537663640e36dc83a097a68:1",
+        "product:70d17ed46123e5b68dff23e113415d5a",
+        "seller:3d871de0142ce09b7081e2b9d1733cb1",
+        "review:0bfb69ef8787b78e1de7104398ee7ac7:95d2dcc6b6e2bf808404646e04b9748f",
+        "order_item:95d2dcc6b6e2bf808404646e04b9748f:1",
+        "order_item:dbc3ca1d6537663640e36dc83a097a68:1",
+        "customer:37d273154d2b2213fb174d4ac3ba3afb"
+      ]
+    },
+    {
+      "community_id": 36,
+      "size": 13,
+      "entity_types": {
+        "Review": 2,
+        "Product": 2,
+        "Customer": 2,
+        "Seller": 1,
+        "OrderItem": 2,
+        "Payment": 2,
+        "Order": 2
+      },
+      "sample_entities": [
+        "review:b82140b507a274935cacd94152d2d414:ae60b17185a7a0d74929448e21803329",
+        "product:f40876e0ef3cd5f9132b1f16b04b1346",
+        "customer:d75ec94339dfd4d525dac0f255ffa695",
+        "seller:620c87c171fb2a6dd6e8bb4dec959fc6",
+        "order_item:b71bafc912a84d7b1e013e39a1eb30d0:1",
+        "payment:ae60b17185a7a0d74929448e21803329:1",
+        "payment:b71bafc912a84d7b1e013e39a1eb30d0:1",
+        "review:0fe4f815f668c0ee0d422f72b5ae1a84:b71bafc912a84d7b1e013e39a1eb30d0",
+        "order:ae60b17185a7a0d74929448e21803329",
+        "product:fe75529a267b76ac6e96f0c322a899a4"
+      ]
+    },
+    {
+      "community_id": 37,
+      "size": 13,
+      "entity_types": {
+        "Customer": 2,
+        "Payment": 2,
+        "Review": 2,
+        "Product": 2,
+        "Order": 2,
+        "OrderItem": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "customer:7b131e878811275a3d853de519c82787",
+        "payment:c9db7e953006c9303b92dea9d91878bc:1",
+        "review:4248b545694442d41ebceefb65b9bcc8:f060d1eeb07c0294f897df1ff19d4b99",
+        "product:e94df75b2e9a8b056be0c144a731f55c",
+        "customer:68ebcac94ae12019a0d4412660f8f1d9",
+        "order:f060d1eeb07c0294f897df1ff19d4b99",
+        "order_item:f060d1eeb07c0294f897df1ff19d4b99:1",
+        "payment:f060d1eeb07c0294f897df1ff19d4b99:1",
+        "order:c9db7e953006c9303b92dea9d91878bc",
+        "product:acfc0fd945c522a0d2266d45bcdd91c6"
+      ]
+    },
+    {
+      "community_id": 38,
+      "size": 13,
+      "entity_types": {
+        "OrderItem": 2,
+        "Customer": 2,
+        "Review": 2,
+        "Order": 2,
+        "Payment": 2,
+        "Product": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:ce8f27da5f6a86e0fc4f1846c0740a29:1",
+        "customer:c88e8ae3b763b03bf513884d712dbae3",
+        "customer:94ae1db4210886b1959b7a4852d08670",
+        "review:799bc2d16207dfdd0c635b4c3992b312:dd04e5bf2ed0f48d340eb1b2820dcb7b",
+        "order:dd04e5bf2ed0f48d340eb1b2820dcb7b",
+        "payment:ce8f27da5f6a86e0fc4f1846c0740a29:1",
+        "product:fe9dfbe7f974621789683b7b78be2a16",
+        "order_item:dd04e5bf2ed0f48d340eb1b2820dcb7b:1",
+        "seller:900ba814c251a692506d7834c1218441",
+        "review:ebd019617e595e00ab7b331a01dbf694:ce8f27da5f6a86e0fc4f1846c0740a29"
+      ]
+    },
+    {
+      "community_id": 39,
+      "size": 13,
+      "entity_types": {
+        "Order": 2,
+        "Review": 2,
+        "Payment": 2,
+        "Product": 2,
+        "Seller": 1,
+        "Customer": 2,
+        "OrderItem": 2
+      },
+      "sample_entities": [
+        "order:e09138cfa9999701ae2e856b3a5eea54",
+        "review:8d4820d6c1952382a090963ea418a324:e09138cfa9999701ae2e856b3a5eea54",
+        "payment:e09138cfa9999701ae2e856b3a5eea54:1",
+        "product:f71050e65776861c8c3ec7a2d2b0194c",
+        "payment:6135f38f4bb6d100bd3b064ccaddf7b8:1",
+        "product:fad824f446c61e0e6e1e8644c17a9f59",
+        "review:bc859f5f5ba72e1e0273e4ef1d297a3b:6135f38f4bb6d100bd3b064ccaddf7b8",
+        "seller:53e4c6e0f4312d4d2107a8c9cddf45cd",
+        "customer:2a061f412d40c0707dbfe200f491693f",
+        "order_item:6135f38f4bb6d100bd3b064ccaddf7b8:1"
+      ]
+    },
+    {
+      "community_id": 40,
+      "size": 12,
+      "entity_types": {
+        "Review": 2,
+        "Customer": 2,
+        "Payment": 2,
+        "Seller": 1,
+        "OrderItem": 2,
+        "Order": 2,
+        "Product": 1
+      },
+      "sample_entities": [
+        "review:01807c8e1ba496f66f53b872ab866b1b:cd302f435cdd4b5fa4775e9f6243c74f",
+        "customer:b766b0ced4645c929816d37756f353bf",
+        "payment:cd302f435cdd4b5fa4775e9f6243c74f:1",
+        "review:48143641c97f072c863f36d67b89d60b:61d158e103c596593eb48b325c8fe035",
+        "seller:afe0067131b73e40875c9b6c10bd2e21",
+        "payment:61d158e103c596593eb48b325c8fe035:1",
+        "order_item:61d158e103c596593eb48b325c8fe035:1",
+        "order_item:cd302f435cdd4b5fa4775e9f6243c74f:1",
+        "order:61d158e103c596593eb48b325c8fe035",
+        "order:cd302f435cdd4b5fa4775e9f6243c74f"
+      ]
+    },
+    {
+      "community_id": 41,
+      "size": 12,
+      "entity_types": {
+        "OrderItem": 3,
+        "Review": 1,
+        "Payment": 2,
+        "Product": 3,
+        "Seller": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "order_item:c1784d1cbbff59b5a789abe080cfaaee:1",
+        "review:4ff24cdfa322b98a096d88f072404013:c1784d1cbbff59b5a789abe080cfaaee",
+        "payment:c1784d1cbbff59b5a789abe080cfaaee:1",
+        "product:96b4ceeea5f4e3997ac6543f49a4f138",
+        "product:2efe8f5e5c3b7327473c75cf2f11bb02",
+        "seller:0c7533c71df861ec58ad7ff999ed0e8d",
+        "order_item:c1784d1cbbff59b5a789abe080cfaaee:2",
+        "product:01ff1ff8aa5dec93e9938b989393a4ca",
+        "customer:09d9f8180c32474c99e6d50b0400687b",
+        "order_item:c1784d1cbbff59b5a789abe080cfaaee:3"
+      ]
+    },
+    {
+      "community_id": 42,
+      "size": 12,
+      "entity_types": {
+        "Review": 1,
+        "Payment": 1,
+        "OrderItem": 3,
+        "Product": 3,
+        "Seller": 2,
+        "Order": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "review:c0f03a089195f0baac2cdc1d33eeffc9:4830473362441527781ef6c1860cac4c",
+        "payment:4830473362441527781ef6c1860cac4c:1",
+        "order_item:4830473362441527781ef6c1860cac4c:3",
+        "product:a7d2c99f1d0e7ddfbce06d48f12b61a2",
+        "product:7052c556fc966a2321d570f3c5a8790f",
+        "seller:c5e60e39c0f42b8e827daa13cff74afa",
+        "seller:99a54764c341d5dc80b4a8fac4eba3fb",
+        "order:4830473362441527781ef6c1860cac4c",
+        "order_item:4830473362441527781ef6c1860cac4c:2",
+        "customer:72a366446dd3abfc90c598896714d85c"
+      ]
+    },
+    {
+      "community_id": 43,
+      "size": 12,
+      "entity_types": {
+        "Customer": 2,
+        "Review": 2,
+        "OrderItem": 2,
+        "Payment": 2,
+        "Product": 1,
+        "Order": 2,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "customer:137377880399a56956ffa7264abc42f9",
+        "review:e4d0b3e15b3052d7fee6caf62af3f832:cef25f5315693af88f725bab86cd3835",
+        "order_item:cef25f5315693af88f725bab86cd3835:1",
+        "payment:4c65a418483996868f2e6a6fde9538b2:1",
+        "payment:cef25f5315693af88f725bab86cd3835:1",
+        "order_item:4c65a418483996868f2e6a6fde9538b2:1",
+        "product:4413a608a42bd21bbf9d5abbd58c249a",
+        "review:11eb8c0418995119e608de53a639800a:4c65a418483996868f2e6a6fde9538b2",
+        "order:cef25f5315693af88f725bab86cd3835",
+        "order:4c65a418483996868f2e6a6fde9538b2"
+      ]
+    },
+    {
+      "community_id": 44,
+      "size": 12,
+      "entity_types": {
+        "Seller": 1,
+        "Order": 2,
+        "Review": 2,
+        "OrderItem": 2,
+        "Product": 1,
+        "Customer": 2,
+        "Payment": 2
+      },
+      "sample_entities": [
+        "seller:8e8a7ce9f2f970dc00e2acf6f6e199f6",
+        "order:5d3f222240daf1828555fdd6fe03acc7",
+        "review:bf9e4a41d10cd78aeaa59270395d5353:5d3f222240daf1828555fdd6fe03acc7",
+        "order_item:5d3f222240daf1828555fdd6fe03acc7:1",
+        "order:b9d8b4ec472a40d54e329cc366627cba",
+        "product:08a58dc963320d6073623382b9ceb920",
+        "customer:4d8cc2879f5397191606002e0a23d373",
+        "order_item:b9d8b4ec472a40d54e329cc366627cba:1",
+        "payment:b9d8b4ec472a40d54e329cc366627cba:1",
+        "review:6d3ecb00c4e3d0ae9a1afc0e194c858c:b9d8b4ec472a40d54e329cc366627cba"
+      ]
+    },
+    {
+      "community_id": 45,
+      "size": 11,
+      "entity_types": {
+        "Product": 3,
+        "Seller": 1,
+        "OrderItem": 3,
+        "Review": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "product:ce497a3d92ec305f5d9ef0c4b6980a95",
+        "seller:4a1f694197d05fe70026b016a7316b41",
+        "order_item:9e22fb4a47d29059ef9689ca8b26d8b3:3",
+        "product:1fa419f430caa58899132fe77917b7b6",
+        "order_item:9e22fb4a47d29059ef9689ca8b26d8b3:2",
+        "order_item:9e22fb4a47d29059ef9689ca8b26d8b3:1",
+        "review:52253d03bc735c24886219025dbaaba6:9e22fb4a47d29059ef9689ca8b26d8b3",
+        "payment:9e22fb4a47d29059ef9689ca8b26d8b3:1",
+        "customer:dc7dc47999d1b3c4c2f6a085a1a76eef",
+        "product:6e41ce53043104a92912099c90215f1e"
+      ]
+    },
+    {
+      "community_id": 46,
+      "size": 11,
+      "entity_types": {
+        "OrderItem": 3,
+        "Review": 1,
+        "Seller": 2,
+        "Product": 2,
+        "Payment": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "order_item:28f0558838bcded1adf9bd48f1bdc457:3",
+        "order_item:28f0558838bcded1adf9bd48f1bdc457:1",
+        "review:b954a18927e2719aed379e5d88474525:28f0558838bcded1adf9bd48f1bdc457",
+        "seller:35ef5aa32949680f627efec3c23e705c",
+        "product:f7c7bd3105bd26ce0de4072af7159f84",
+        "seller:d66c305afaec317ebee552073a674429",
+        "payment:28f0558838bcded1adf9bd48f1bdc457:1",
+        "product:aa8d767a6316127a012fc3d16b84dc7f",
+        "order_item:28f0558838bcded1adf9bd48f1bdc457:2",
+        "customer:a5d427408fc3114f56e5b528b65fcb35"
+      ]
+    },
+    {
+      "community_id": 47,
+      "size": 10,
+      "entity_types": {
+        "Seller": 2,
+        "Customer": 1,
+        "Order": 1,
+        "Product": 2,
+        "OrderItem": 2,
+        "Review": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "seller:de722cd6dad950a92b7d4f82673f8833",
+        "customer:be2e37dca4d90f0bfd4f57e676377191",
+        "order:cc8778d76e567b45082b7f52bce23095",
+        "product:a1a97164f38cfb98511eb68e6b40ad94",
+        "seller:1c68394e931a64f90ea236c5ea590300",
+        "order_item:cc8778d76e567b45082b7f52bce23095:2",
+        "order_item:cc8778d76e567b45082b7f52bce23095:1",
+        "review:0c68a92bf807709ad44d2f7dce4bbdab:cc8778d76e567b45082b7f52bce23095",
+        "payment:cc8778d76e567b45082b7f52bce23095:1",
+        "product:909b87db6cb3a7ab26bd03cc59860136"
+      ]
+    },
+    {
+      "community_id": 48,
+      "size": 9,
+      "entity_types": {
+        "Product": 1,
+        "Customer": 1,
+        "Payment": 3,
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "product:fb8ec7f3124032e812713f60633e6167",
+        "customer:71e0544719fa3df92e71213e2e83fb4b",
+        "payment:84cedab09d15fbd3bb87956434d61573:2",
+        "order:84cedab09d15fbd3bb87956434d61573",
+        "seller:8a432f4e5b471f8da497d7dc517666e2",
+        "order_item:84cedab09d15fbd3bb87956434d61573:1",
+        "review:47abace8a250961781d96ef68a01d6c5:84cedab09d15fbd3bb87956434d61573",
+        "payment:84cedab09d15fbd3bb87956434d61573:3",
+        "payment:84cedab09d15fbd3bb87956434d61573:1"
+      ]
+    },
+    {
+      "community_id": 49,
+      "size": 9,
+      "entity_types": {
+        "Product": 2,
+        "Payment": 1,
+        "OrderItem": 2,
+        "Seller": 1,
+        "Review": 1,
+        "Order": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "product:f28fd17099749b33b6e5081515b2e797",
+        "payment:38878bafc676263af50211706ab39e7c:1",
+        "order_item:38878bafc676263af50211706ab39e7c:1",
+        "product:1f58ebdc810e1d5c7cead7f763c27a94",
+        "seller:c7fdb77fdbff3c41981bc52f787e959e",
+        "review:b2352c2f691ac17ef875f5fa7d7d64d4:38878bafc676263af50211706ab39e7c",
+        "order_item:38878bafc676263af50211706ab39e7c:2",
+        "order:38878bafc676263af50211706ab39e7c",
+        "customer:f665e06d0376b22d2ac11e29e369d6b1"
+      ]
+    },
+    {
+      "community_id": 50,
+      "size": 9,
+      "entity_types": {
+        "Seller": 1,
+        "OrderItem": 3,
+        "Review": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "seller:4e17c65a516f69d023a2ae78b84f28d6",
+        "order_item:08b54ba8454bed7d08802bc62e33fbc4:2",
+        "review:a49b895a288f4ac63b617bd77844c338:08b54ba8454bed7d08802bc62e33fbc4",
+        "order_item:08b54ba8454bed7d08802bc62e33fbc4:1",
+        "order_item:08b54ba8454bed7d08802bc62e33fbc4:3",
+        "order:08b54ba8454bed7d08802bc62e33fbc4",
+        "payment:08b54ba8454bed7d08802bc62e33fbc4:1",
+        "product:802c5db7d7c05d87d41f83f6b0f19e34",
+        "customer:68eec3e6a739288fb08b5948faca1f5c"
+      ]
+    },
+    {
+      "community_id": 51,
+      "size": 8,
+      "entity_types": {
+        "Payment": 2,
+        "Order": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Product": 1,
+        "Seller": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "payment:807baffb5f8bb605f1218ead428cd8e4:2",
+        "payment:807baffb5f8bb605f1218ead428cd8e4:1",
+        "order:807baffb5f8bb605f1218ead428cd8e4",
+        "customer:76dd2e33346ff360e5cf6da8211027fd",
+        "review:bf1b8c13f7ebba59ba984e634c4c7cc8:807baffb5f8bb605f1218ead428cd8e4",
+        "product:ddc1d8513943b57455b160acf77e6507",
+        "seller:33ac3e28642ab8bda860a2f693000e78",
+        "order_item:807baffb5f8bb605f1218ead428cd8e4:1"
+      ]
+    },
+    {
+      "community_id": 52,
+      "size": 8,
+      "entity_types": {
+        "Seller": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "OrderItem": 2,
+        "Order": 1,
+        "Review": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "seller:3076499bbc033a927bf4a8a41bcf7fd4",
+        "payment:bcdc0a3ff14ce03999d56620cb4e1a01:1",
+        "customer:69bf47236b3b6d2da24ec0a6df47e9f9",
+        "order_item:bcdc0a3ff14ce03999d56620cb4e1a01:2",
+        "order:bcdc0a3ff14ce03999d56620cb4e1a01",
+        "review:9495324b1c1bd3a684db38ce2fc270a8:bcdc0a3ff14ce03999d56620cb4e1a01",
+        "product:7c90b282a16b3b71b9d66913c649beb0",
+        "order_item:bcdc0a3ff14ce03999d56620cb4e1a01:1"
+      ]
+    },
+    {
+      "community_id": 53,
+      "size": 8,
+      "entity_types": {
+        "Customer": 1,
+        "OrderItem": 2,
+        "Seller": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "customer:e706c3c8520aea8295103ab2f84878f3",
+        "order_item:bb7c6d87a72c89ffafb1bef12c4e23d4:1",
+        "seller:07bf9669d84d1f11be443a9dd938f698",
+        "order_item:bb7c6d87a72c89ffafb1bef12c4e23d4:2",
+        "order:bb7c6d87a72c89ffafb1bef12c4e23d4",
+        "payment:bb7c6d87a72c89ffafb1bef12c4e23d4:1",
+        "review:e13128391a71b69596a2d644a2ad0948:bb7c6d87a72c89ffafb1bef12c4e23d4",
+        "product:6c9d52dc769177180599b837030b2ff2"
+      ]
+    },
+    {
+      "community_id": 54,
+      "size": 8,
+      "entity_types": {
+        "OrderItem": 2,
+        "Product": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order_item:bfca565035711cdb02880c530c383872:1",
+        "product:88de5a4c9a8190df7f9b4a5b4f3f68cd",
+        "payment:bfca565035711cdb02880c530c383872:1",
+        "seller:e067ad2c1c0b48758eb1b5228bcf7a68",
+        "order:bfca565035711cdb02880c530c383872",
+        "customer:f6bf07a73ad7c17791a5fd4c33c9b8f9",
+        "order_item:bfca565035711cdb02880c530c383872:2",
+        "review:30b2611a1421826d5cae279226c73738:bfca565035711cdb02880c530c383872"
+      ]
+    },
+    {
+      "community_id": 55,
+      "size": 8,
+      "entity_types": {
+        "OrderItem": 2,
+        "Review": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "order_item:8e031bfad27930ae71c54bd0ee2c0cc9:1",
+        "review:5c7c905269239efe682adb5761086e54:8e031bfad27930ae71c54bd0ee2c0cc9",
+        "seller:4d6d651bd7684af3fffabd5f08d12e5a",
+        "product:cec09725da5ed01471d9a505e7389d37",
+        "payment:8e031bfad27930ae71c54bd0ee2c0cc9:1",
+        "order:8e031bfad27930ae71c54bd0ee2c0cc9",
+        "customer:04eab1d81968c50de538547eaa7ce532",
+        "order_item:8e031bfad27930ae71c54bd0ee2c0cc9:2"
+      ]
+    },
+    {
+      "community_id": 56,
+      "size": 8,
+      "entity_types": {
+        "Review": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Order": 1,
+        "OrderItem": 2,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "review:876d7582cefbc6008e2bfc32848cb33f:3fce76a41d913dedb8f211a38fa0a8b8",
+        "product:2c14b8fb1b0888410324f12fc6748772",
+        "seller:73a63f72308aa20a46f4b1632018f196",
+        "payment:3fce76a41d913dedb8f211a38fa0a8b8:1",
+        "order:3fce76a41d913dedb8f211a38fa0a8b8",
+        "order_item:3fce76a41d913dedb8f211a38fa0a8b8:1",
+        "customer:c8ecf49c62e0943b4a44bad2af3f0e5f",
+        "order_item:3fce76a41d913dedb8f211a38fa0a8b8:2"
+      ]
+    },
+    {
+      "community_id": 57,
+      "size": 8,
+      "entity_types": {
+        "Product": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Order": 1,
+        "OrderItem": 2,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "product:50f5f13adab483598dfb6a40afaf70b6",
+        "seller:e21a1e8be4715b0fcfd5385643bc49c4",
+        "customer:c9cf95d995585ecb83fe4a2cce42db5d",
+        "order:e4a53fe147c7b6b2fbd68ebf30c48226",
+        "order_item:e4a53fe147c7b6b2fbd68ebf30c48226:2",
+        "payment:e4a53fe147c7b6b2fbd68ebf30c48226:1",
+        "order_item:e4a53fe147c7b6b2fbd68ebf30c48226:1",
+        "review:bf1f10162874cf3e182581a615701273:e4a53fe147c7b6b2fbd68ebf30c48226"
+      ]
+    },
+    {
+      "community_id": 58,
+      "size": 8,
+      "entity_types": {
+        "Seller": 1,
+        "Product": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 2,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "seller:17a053fcb14bd219540cbde0df490be0",
+        "product:5145cef9f9e1293cf8cba2c924eb94e9",
+        "customer:f36d397e361b66b7220f849320541fd8",
+        "review:5cb28f32822bc26a35c533fa5d00ea9b:598cd40a798aa27cded050fe918ffbe7",
+        "order:598cd40a798aa27cded050fe918ffbe7",
+        "order_item:598cd40a798aa27cded050fe918ffbe7:1",
+        "payment:598cd40a798aa27cded050fe918ffbe7:1",
+        "order_item:598cd40a798aa27cded050fe918ffbe7:2"
+      ]
+    },
+    {
+      "community_id": 59,
+      "size": 8,
+      "entity_types": {
+        "OrderItem": 2,
+        "Seller": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order_item:1b767ee7dada9fcf77567007fb90c2a8:1",
+        "seller:8b2492b7ff4468839593fafeed55bad9",
+        "payment:1b767ee7dada9fcf77567007fb90c2a8:1",
+        "product:e3d080fd5b3ce383ec62cf67d4cb8238",
+        "customer:e3f80f0f73a4b146a20671cbb8291ee6",
+        "order:1b767ee7dada9fcf77567007fb90c2a8",
+        "order_item:1b767ee7dada9fcf77567007fb90c2a8:2",
+        "review:dabedf74a139f06fb110d1d47f01db03:1b767ee7dada9fcf77567007fb90c2a8"
+      ]
+    },
+    {
+      "community_id": 60,
+      "size": 8,
+      "entity_types": {
+        "OrderItem": 2,
+        "Order": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "order_item:792759a41151d6118cddc7b809c9da2d:2",
+        "order:792759a41151d6118cddc7b809c9da2d",
+        "seller:fcb5ace8bcc92f75707dc0f01a27d269",
+        "payment:792759a41151d6118cddc7b809c9da2d:1",
+        "customer:2d4e3b6221f4fd93c9381338421e6236",
+        "review:d0fa2d85db289333ef4b09581977a793:792759a41151d6118cddc7b809c9da2d",
+        "order_item:792759a41151d6118cddc7b809c9da2d:1",
+        "product:47376be1404bbe927766e8a9011714cb"
+      ]
+    },
+    {
+      "community_id": 61,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order_item:f422fc9079ad77e0ec5a6ef2fbfc51cb:1",
+        "payment:f422fc9079ad77e0ec5a6ef2fbfc51cb:1",
+        "order:f422fc9079ad77e0ec5a6ef2fbfc51cb",
+        "seller:dd2bdf855a9172734fbc3744021ae9b9",
+        "customer:f7b2dd42915166febfae34a4925e2733",
+        "product:eebf94b514dfad1c44c4f066a94fb732",
+        "review:0cbd7f8419f1b82f0a8e1a2fd32a7f70:f422fc9079ad77e0ec5a6ef2fbfc51cb"
+      ]
+    },
+    {
+      "community_id": 62,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "product:4a16a14bc51cda6c35221b3beb01c037",
+        "customer:d728e1d8c703abb8872d83b85532ccb6",
+        "order:d72f653ddc9ff2fd28a70168d20aaf82",
+        "payment:d72f653ddc9ff2fd28a70168d20aaf82:1",
+        "order_item:d72f653ddc9ff2fd28a70168d20aaf82:1",
+        "review:15331ca731030ba8574fb739308b7b70:d72f653ddc9ff2fd28a70168d20aaf82",
+        "seller:7e93a43ef30c4f03f38b393420bc753a"
+      ]
+    },
+    {
+      "community_id": 63,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "review:67a839f495b7eeadfa17b4c80f3ba6df:bfcf79aaae774aa4030a0d2e2046c525",
+        "product:c982dbea53b864f4d27c1d36f14b6053",
+        "payment:bfcf79aaae774aa4030a0d2e2046c525:1",
+        "seller:1caf283236cd69af44cbc09a0a1e7d32",
+        "order_item:bfcf79aaae774aa4030a0d2e2046c525:1",
+        "customer:a27429e671f53ed883053fd2c9e33f1f",
+        "order:bfcf79aaae774aa4030a0d2e2046c525"
+      ]
+    },
+    {
+      "community_id": 64,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order:c1101a911387fc42d24230c28f75f016",
+        "order_item:c1101a911387fc42d24230c28f75f016:1",
+        "product:4a68f101bf6034b9fe2c78dc988c5a74",
+        "customer:c54850e0308f8bdd7d21266938cf544e",
+        "review:1c903c1e01aa443710d5b31858066410:c1101a911387fc42d24230c28f75f016",
+        "seller:99002261c568a84cce14d43fcffb43ea",
+        "payment:c1101a911387fc42d24230c28f75f016:1"
+      ]
+    },
+    {
+      "community_id": 65,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "order_item:298065a5a50cdd8643be2945a421f4bc:1",
+        "order:298065a5a50cdd8643be2945a421f4bc",
+        "payment:298065a5a50cdd8643be2945a421f4bc:1",
+        "product:b59fb744c6f3cd1dc23b10f760848d98",
+        "seller:916748bc99315c2d202898ae58b1617e",
+        "review:7e35de249e4297e698c85efe7d250290:298065a5a50cdd8643be2945a421f4bc",
+        "customer:ff6cd6fda65280fe61323a5ec3d50f5d"
+      ]
+    },
+    {
+      "community_id": 66,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Product": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "review:2f494be1ffcddc24c9a7ed280f82da41:bb6cd225b42f502ec8d67ffa892087f9",
+        "seller:ca3bd7cd9f149df75950150d010fe4a2",
+        "order_item:bb6cd225b42f502ec8d67ffa892087f9:1",
+        "payment:bb6cd225b42f502ec8d67ffa892087f9:1",
+        "order:bb6cd225b42f502ec8d67ffa892087f9",
+        "product:2de5cccebd19a4c9731ebf3a29f8da53",
+        "customer:5b3095e55f991741adb3a487bef844df"
+      ]
+    },
+    {
+      "community_id": 67,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Review": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "seller:a72f15980dc3e9bfd1a49ac9b2f3af65",
+        "customer:18138351c3724e32f1d6e0268f0c7663",
+        "order:8c1d27c10cc60cc369a428813bb71350",
+        "product:9680a78df870a1cb6ae00cb3436fe06a",
+        "payment:8c1d27c10cc60cc369a428813bb71350:1",
+        "review:f67e51de7cb2234e049746605fac5e45:8c1d27c10cc60cc369a428813bb71350",
+        "order_item:8c1d27c10cc60cc369a428813bb71350:1"
+      ]
+    },
+    {
+      "community_id": 68,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "customer:63bab0b2961c9ff106d7d0b0adb18e6c",
+        "review:80354b376abf3ffec0dcbef1fabcc92c:2d582ca9251cf300ff17929c5151438a",
+        "order_item:2d582ca9251cf300ff17929c5151438a:1",
+        "seller:25e6ffe976bd75618accfe16cefcbd0d",
+        "payment:2d582ca9251cf300ff17929c5151438a:1",
+        "order:2d582ca9251cf300ff17929c5151438a",
+        "product:c3e4f757b86c42e1a598380332bc9e88"
+      ]
+    },
+    {
+      "community_id": 69,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Seller": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "order:34763d94ee16ecffb979852f4ee83571",
+        "review:b414de2c57bdc0bfeee10853d8d31fb4:34763d94ee16ecffb979852f4ee83571",
+        "customer:eadc11a901ffc9d8b616ac86cf86e666",
+        "payment:34763d94ee16ecffb979852f4ee83571:1",
+        "product:c69ee3d090e5c25f7e8633b164fc001b",
+        "seller:8581055ce74af1daba164fdbd55a40de",
+        "order_item:34763d94ee16ecffb979852f4ee83571:1"
+      ]
+    },
+    {
+      "community_id": 70,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "payment:7b84c60b417905af7d0237310bd48f0b:1",
+        "customer:e04d99995856fdb1172314dbce6e0fc8",
+        "order_item:7b84c60b417905af7d0237310bd48f0b:1",
+        "order:7b84c60b417905af7d0237310bd48f0b",
+        "product:277acb101c00b04ed2eabf11a7285a7c",
+        "seller:a63bfbaa882c8f4542891b4e2246cc7f",
+        "review:c54032518025e2e98afb4285b680df12:7b84c60b417905af7d0237310bd48f0b"
+      ]
+    },
+    {
+      "community_id": 71,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Order": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "customer:fced842c7dad61e8ce47b49229659718",
+        "order:2ec398158cb686267b1f4b102129098e",
+        "product:15151e8a937f6a4d1a4f0c03c765c6f2",
+        "payment:2ec398158cb686267b1f4b102129098e:1",
+        "review:a185264a12a28a8596f1b7fe3ad474bd:2ec398158cb686267b1f4b102129098e",
+        "order_item:2ec398158cb686267b1f4b102129098e:1",
+        "seller:1444c08e64d55fb3c25f0f09c07ffcf2"
+      ]
+    },
+    {
+      "community_id": 72,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "product:79ef79da14164ed8222e3ac4efe5be84",
+        "review:42b28784610ac147b481a939c0da87cb:b25df6caf94e05493b149caf63473f1a",
+        "payment:b25df6caf94e05493b149caf63473f1a:1",
+        "seller:7142540dd4c91e2237acb7e911c4eba2",
+        "order_item:b25df6caf94e05493b149caf63473f1a:1",
+        "customer:10379b9c45fdd660f505c19bb5bb87d8",
+        "order:b25df6caf94e05493b149caf63473f1a"
+      ]
+    },
+    {
+      "community_id": 73,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Review": 1,
+        "Order": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "customer:95d30ed2ada241476fe5dabe6e4ff4e7",
+        "review:10f5bf5c4aaaaca78d1d23715ca1b0cf:3375c68ecbc81a56191ced194ca3f760",
+        "order:3375c68ecbc81a56191ced194ca3f760",
+        "seller:ec933281fb017b5020d06df29c3f77e8",
+        "product:bcf28e2680bbdb599383f24b32d8d5f2",
+        "payment:3375c68ecbc81a56191ced194ca3f760:1",
+        "order_item:3375c68ecbc81a56191ced194ca3f760:1"
+      ]
+    },
+    {
+      "community_id": 74,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Product": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "payment:2f6d60e301b09631418701136a333a09:1",
+        "seller:0d85bbda9889ce1f7e63778d24f346eb",
+        "order_item:2f6d60e301b09631418701136a333a09:1",
+        "customer:5121d76f3ba68a4dc5c19e92383f73da",
+        "review:05b7abfce94d7f57dc5747571278eec4:2f6d60e301b09631418701136a333a09",
+        "product:d189fbf8b5d79a670cebcaaad68d77b2",
+        "order:2f6d60e301b09631418701136a333a09"
+      ]
+    },
+    {
+      "community_id": 75,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Order": 1,
+        "Product": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "seller:abe42c5d03695b4257b5c6cbf4e6784e",
+        "order_item:4bad08b56f16face64a87351f339d728:1",
+        "payment:4bad08b56f16face64a87351f339d728:1",
+        "review:d71cb0cddaf18b83dd5df044dd181e9c:4bad08b56f16face64a87351f339d728",
+        "order:4bad08b56f16face64a87351f339d728",
+        "product:c260eea96b32c0e9ff49f68a721e0ceb",
+        "customer:da7ffad22e58bcd1a5116f8fb1b661ef"
+      ]
+    },
+    {
+      "community_id": 76,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "customer:3cd3934aefffdfaea7e25af854533526",
+        "seller:70a12e78e608ac31179aea7f8422044b",
+        "payment:e6602e10c88f7439767c3edfac0b00d5:1",
+        "review:4086792794a873c29e207769effcb301:e6602e10c88f7439767c3edfac0b00d5",
+        "order:e6602e10c88f7439767c3edfac0b00d5",
+        "order_item:e6602e10c88f7439767c3edfac0b00d5:1",
+        "product:82da31ba11331ed88419773d888bae7f"
+      ]
+    },
+    {
+      "community_id": 77,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "product:01fc56750f0d3444c4a1746ecf19dee0",
+        "payment:1be2169eef52cc58703803ad5f6da567:1",
+        "order_item:1be2169eef52cc58703803ad5f6da567:1",
+        "seller:6b243f80ed07b10f0e8aa0f21a205f3c",
+        "review:ffaec00559203f211acf01f6ae071684:1be2169eef52cc58703803ad5f6da567",
+        "customer:a8f91889224701a2000ed6e9efe61a88",
+        "order:1be2169eef52cc58703803ad5f6da567"
+      ]
+    },
+    {
+      "community_id": 78,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "customer:71908cc6a4d4a63637df967dfbda39fe",
+        "product:152d9634a0dd1eccbd43fcd7c3512a14",
+        "payment:fbba9a57e45f4bd443598e6548ee329b:1",
+        "order:fbba9a57e45f4bd443598e6548ee329b",
+        "seller:f22a247b79dd22ecd91dc8e3b2a1b07c",
+        "order_item:fbba9a57e45f4bd443598e6548ee329b:1",
+        "review:52ac0fbc063eebd97fa08bc7508de368:fbba9a57e45f4bd443598e6548ee329b"
+      ]
+    },
+    {
+      "community_id": 79,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "review:57ed702dc074745927e013c731628e0c:2fdbce55deb01ac3ebbb397d65d2b9b3",
+        "order:2fdbce55deb01ac3ebbb397d65d2b9b3",
+        "order_item:2fdbce55deb01ac3ebbb397d65d2b9b3:1",
+        "seller:376a891762bbdecbc02b4b6adec3fdda",
+        "customer:073d2959178dec403eb31e95d52d473d",
+        "payment:2fdbce55deb01ac3ebbb397d65d2b9b3:1",
+        "product:cb92637d91f8267856d2143b6fc7bd9e"
+      ]
+    },
+    {
+      "community_id": 80,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order:9a194607b0125b5c6c0e01a53843080f",
+        "order_item:9a194607b0125b5c6c0e01a53843080f:1",
+        "product:24270aa37ba68dcc6be98dfde14da3be",
+        "payment:9a194607b0125b5c6c0e01a53843080f:1",
+        "seller:3f3486b61f45078d4f31ee5e43d8c5bb",
+        "customer:325d0a903a3eb65f0b0c2bb61fd4a6ec",
+        "review:e4e8e7b2e6d74bc4c417b2911a321e47:9a194607b0125b5c6c0e01a53843080f"
+      ]
+    },
+    {
+      "community_id": 81,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "review:66a4346e9ccd652b76279aa5fe1dea42:60320e541a6e9dc0cb5919399543f905",
+        "order:60320e541a6e9dc0cb5919399543f905",
+        "order_item:60320e541a6e9dc0cb5919399543f905:1",
+        "product:5bd6c3f52d2574ceaa8f55cbed201dab",
+        "seller:17ca9b9e9b9ef8fdb529001b49ebb50f",
+        "customer:06d198a416dd7728c452636fd04633a6",
+        "payment:60320e541a6e9dc0cb5919399543f905:1"
+      ]
+    },
+    {
+      "community_id": 82,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Product": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order_item:312182e0c020c06cbe244ddb6d4fe780:1",
+        "product:c9701c7e21b5d653f1154e62ada219d7",
+        "order:312182e0c020c06cbe244ddb6d4fe780",
+        "customer:7d1d607f1a17cb187a4c3e557fd8575d",
+        "seller:2e1c9f22be269ef4643f826c9e650a52",
+        "review:912d33643e20a7db195969fb1e5f3ddb:312182e0c020c06cbe244ddb6d4fe780",
+        "payment:312182e0c020c06cbe244ddb6d4fe780:1"
+      ]
+    },
+    {
+      "community_id": 83,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "review:a60dfbe4f5ccf7fb015fd9e3b33930d1:cd383d7a5f926abfe7b2ee1b80078b45",
+        "order:cd383d7a5f926abfe7b2ee1b80078b45",
+        "order_item:cd383d7a5f926abfe7b2ee1b80078b45:1",
+        "product:c62dee961914cc2e49239963b04258ec",
+        "seller:38874e327ce94d11390b96eb42d61928",
+        "payment:cd383d7a5f926abfe7b2ee1b80078b45:1",
+        "customer:37fccd2d756c8564ce539cef92358880"
+      ]
+    },
+    {
+      "community_id": 84,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "product:49d7eb00f7557973ece1df7ff7ed415b",
+        "order:f546ce650b5e54410e54dcd1cc4ed2c2",
+        "payment:f546ce650b5e54410e54dcd1cc4ed2c2:1",
+        "seller:1b7e5006cb25dd23ce8686691013b121",
+        "order_item:f546ce650b5e54410e54dcd1cc4ed2c2:1",
+        "customer:4f246fcb3387b4ef2d7b9093bdd67c63",
+        "review:04357fbcc13f34747dd935dd6d3527b4:f546ce650b5e54410e54dcd1cc4ed2c2"
+      ]
+    },
+    {
+      "community_id": 85,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order:db0739bf37fcce80c6016745316101dd",
+        "order_item:db0739bf37fcce80c6016745316101dd:1",
+        "payment:db0739bf37fcce80c6016745316101dd:1",
+        "product:12679a5fde22662b441abe4f754345ae",
+        "seller:f76a3b1349b6df1ee875d1f3fa4340f0",
+        "customer:aee15a02ae475d58cc5a2e5bae1be333",
+        "review:c7ddb149b777b4a2431230ad415cca4e:db0739bf37fcce80c6016745316101dd"
+      ]
+    },
+    {
+      "community_id": 86,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Review": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order_item:ad18d4d14b15eb7a3c5270067c1ae24a:1",
+        "review:56ebac5221d329b3bb6d7c9088d821d8:ad18d4d14b15eb7a3c5270067c1ae24a",
+        "product:ae91ef458ab29ff95a0defb53fa030e9",
+        "seller:325f3178fb58e2a9778334621eecdbf9",
+        "customer:89622b9cbcb1818eb3f182e5d7be488a",
+        "order:ad18d4d14b15eb7a3c5270067c1ae24a",
+        "payment:ad18d4d14b15eb7a3c5270067c1ae24a:1"
+      ]
+    },
+    {
+      "community_id": 87,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "payment:1378ae963e03b117d380f928164e9599:1",
+        "order:1378ae963e03b117d380f928164e9599",
+        "customer:0a06694f03b9707bbd095db49e7a70fb",
+        "review:c5fc66ec43feff6bd66a967d4b0899c1:1378ae963e03b117d380f928164e9599",
+        "seller:fa40cc5b934574b62717c68f3d678b6d",
+        "order_item:1378ae963e03b117d380f928164e9599:1",
+        "product:d5b703c271f43f9c588a6f512a00f77e"
+      ]
+    },
+    {
+      "community_id": 88,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Product": 1,
+        "Order": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "payment:e391abb7236a94efed4fc9ac3b2d4b32:1",
+        "order_item:e391abb7236a94efed4fc9ac3b2d4b32:1",
+        "seller:d23019c84ffae2d5ef2270367b8605fc",
+        "review:a13383998f64da079d78590e02fb3ed7:e391abb7236a94efed4fc9ac3b2d4b32",
+        "product:7bdb28a55646012fb3348058d629d9bc",
+        "order:e391abb7236a94efed4fc9ac3b2d4b32",
+        "customer:248f175ac1f88046ad4910e7e3533736"
+      ]
+    },
+    {
+      "community_id": 89,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "review:ce683adcc3d3273e31ca08391301d397:a84a154c67bdaf74f92aa059d7f84025",
+        "order_item:a84a154c67bdaf74f92aa059d7f84025:1",
+        "order:a84a154c67bdaf74f92aa059d7f84025",
+        "seller:85d9eb9ddc5d00ca9336a2219c97bb13",
+        "product:b21f65209a6ce012874c5b0a33d7bc55",
+        "payment:a84a154c67bdaf74f92aa059d7f84025:1",
+        "customer:73c2e0c2c8637773386d8ef6cd938a43"
+      ]
+    },
+    {
+      "community_id": 90,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Order": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "seller:dbc22125167c298ef99da25668e1011f",
+        "customer:d1a0878d67783b124adf8dc580609ce4",
+        "review:e761b2d6192a8b5eaeddcae6d76a8219:8b24829dfa451bddb16a1f79eb144d46",
+        "order:8b24829dfa451bddb16a1f79eb144d46",
+        "payment:8b24829dfa451bddb16a1f79eb144d46:1",
+        "order_item:8b24829dfa451bddb16a1f79eb144d46:1",
+        "product:89e4362d74afa10ac57f8d67210132a6"
+      ]
+    },
+    {
+      "community_id": 91,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Customer": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order:9b573950822247289cc283b3e30f19d8",
+        "customer:b025998376e02b75dae7d887315d5da8",
+        "product:71a8ee0a8b3fe29f6d89c75e6c1d2dba",
+        "order_item:9b573950822247289cc283b3e30f19d8:1",
+        "seller:db4350fd57ae30082dec7acbaacc17f9",
+        "payment:9b573950822247289cc283b3e30f19d8:1",
+        "review:a65a633d540b1c3fd54c79bf3aaec84e:9b573950822247289cc283b3e30f19d8"
+      ]
+    },
+    {
+      "community_id": 92,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "review:85c8cee58904a67833c13b2c2c196c50:470bd7c916de78d36c5ed1f1990f1c5a",
+        "payment:470bd7c916de78d36c5ed1f1990f1c5a:1",
+        "order_item:470bd7c916de78d36c5ed1f1990f1c5a:1",
+        "seller:3c010235b7345c92f125d14ee232a76b",
+        "customer:32158399285b7347046a6ab6d19331ca",
+        "order:470bd7c916de78d36c5ed1f1990f1c5a",
+        "product:4e2fa5131fc9956bb6a6b9e84b39e798"
+      ]
+    },
+    {
+      "community_id": 93,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "review:83592b8219eeb2dd6bcc1475ac606856:12231ecac809d329ff8a11fe2264697a",
+        "product:2d0090282bd77e1ae0f6336ba500facf",
+        "seller:4371b634e0efc0e22b09b52907d9d469",
+        "customer:0edb1a9da9bdabaccde9a0551d8a56b7",
+        "order:12231ecac809d329ff8a11fe2264697a",
+        "order_item:12231ecac809d329ff8a11fe2264697a:1",
+        "payment:12231ecac809d329ff8a11fe2264697a:1"
+      ]
+    },
+    {
+      "community_id": 94,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order:608550deb32171538771afe8f00b2cb8",
+        "seller:b080809eaacb49e5ca07290981472431",
+        "order_item:608550deb32171538771afe8f00b2cb8:1",
+        "product:a2bc332584f4a8cc07f2758b3dd64554",
+        "payment:608550deb32171538771afe8f00b2cb8:1",
+        "customer:9cbe13ffb632f70b6e49d86d0d007cb7",
+        "review:87eccf2e8951c5ae78ccc97a0cb50c9d:608550deb32171538771afe8f00b2cb8"
+      ]
+    },
+    {
+      "community_id": 95,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Customer": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "order:f4929b75acb29f2ae641fdf4848b8ec2",
+        "review:8186d9eb79ac06c1c3e547e03360ec50:f4929b75acb29f2ae641fdf4848b8ec2",
+        "payment:f4929b75acb29f2ae641fdf4848b8ec2:1",
+        "seller:729f06993dac8e860d4f02d7088ca48a",
+        "product:0d5837a2580f92e18e2d1b5f7fa70c2d",
+        "customer:94f4d0765f25acb851c5c0a5452303fd",
+        "order_item:f4929b75acb29f2ae641fdf4848b8ec2:1"
+      ]
+    },
+    {
+      "community_id": 96,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Order": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "payment:1fc1e40116f5b3b7db1ffc31ab5b63a2:1",
+        "order:1fc1e40116f5b3b7db1ffc31ab5b63a2",
+        "review:d281dee91c270f401acb07938aa08d02:1fc1e40116f5b3b7db1ffc31ab5b63a2",
+        "seller:6fc26fe110feebd80a433e1f012a84f9",
+        "product:b25b4536a479f0a0886c6e4fd7b5c756",
+        "order_item:1fc1e40116f5b3b7db1ffc31ab5b63a2:1",
+        "customer:158bf151ca9afed1f0aa1a67c82ce21a"
+      ]
+    },
+    {
+      "community_id": 97,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "seller:1f7dfad2cb384ea4d2d7e1ffbd78c407",
+        "payment:ebb17d52f687e249ea4c82b179752cdd:1",
+        "product:49a13d16446b6cb9a11461835ec34708",
+        "customer:67ed1391de0d2cfba768fc5840d706b8",
+        "order_item:ebb17d52f687e249ea4c82b179752cdd:1",
+        "review:e0a5a80933595452cf818675dd08f12b:ebb17d52f687e249ea4c82b179752cdd",
+        "order:ebb17d52f687e249ea4c82b179752cdd"
+      ]
+    },
+    {
+      "community_id": 98,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "payment:05b45bd050b8c16805abca656246149b:1",
+        "review:d41b2478f69db37fda8bda02df2bebf1:05b45bd050b8c16805abca656246149b",
+        "customer:a973397ec57671787a6826bc9235b2dd",
+        "seller:3be634553519fb6536a03e1358e9fdc7",
+        "order_item:05b45bd050b8c16805abca656246149b:1",
+        "product:d6aa421b9567e3e2a3a0caf8fb846cbc",
+        "order:05b45bd050b8c16805abca656246149b"
+      ]
+    },
+    {
+      "community_id": 99,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "product:4cb6e86e1328e77e20b5f90771683cbe",
+        "payment:cd40bf01af63092e8abbe10a893710be:1",
+        "order_item:cd40bf01af63092e8abbe10a893710be:1",
+        "order:cd40bf01af63092e8abbe10a893710be",
+        "seller:c3867b4666c7d76867627c2f7fb22e21",
+        "customer:c2ba1add3e5b2df51357caedcf3ed04f",
+        "review:afaa45490680fe094419e77e71d56de4:cd40bf01af63092e8abbe10a893710be"
+      ]
+    },
+    {
+      "community_id": 100,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Product": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "review:8b4387b40f26448821a99737d0fbe8c0:2383264270baee6b2965205ced9a1386",
+        "order_item:2383264270baee6b2965205ced9a1386:1",
+        "payment:2383264270baee6b2965205ced9a1386:1",
+        "seller:fe2032dab1a61af8794248c8196565c9",
+        "order:2383264270baee6b2965205ced9a1386",
+        "product:62c89abe1afe3a23c17765d462718a4c",
+        "customer:91f23f53db49aad96963eb74c5b88afe"
+      ]
+    },
+    {
+      "community_id": 101,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "customer:b3d9a7a1e8ad667ffc19133a44b58213",
+        "order_item:128eab471caa0f101433f172ca9041bc:1",
+        "product:62892a47bea324c325a4556b66baef9d",
+        "review:8ccb6f10802a0a4341f9a339cdc7f715:128eab471caa0f101433f172ca9041bc",
+        "seller:7daca0837f033a41a6f3428c18657533",
+        "payment:128eab471caa0f101433f172ca9041bc:1",
+        "order:128eab471caa0f101433f172ca9041bc"
+      ]
+    },
+    {
+      "community_id": 102,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "order_item:469693e7d8d566a64be410892965da82:1",
+        "review:ff93b4bb31907ac89b2fbdd698be4137:469693e7d8d566a64be410892965da82",
+        "seller:0cbcee27c791afa0cdcb08587a2013a8",
+        "product:5d3a28908289035ee6394b67a15a2687",
+        "order:469693e7d8d566a64be410892965da82",
+        "payment:469693e7d8d566a64be410892965da82:1",
+        "customer:13caae43704d2c300744a001d62b04e0"
+      ]
+    },
+    {
+      "community_id": 103,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order:f9e5527003cf8cbd665bfc75e264da16",
+        "review:bab21b273abafd8e8fc06a3ada30fe92:f9e5527003cf8cbd665bfc75e264da16",
+        "order_item:f9e5527003cf8cbd665bfc75e264da16:1",
+        "customer:88a424b8aa5a9c123fe5fac76e7fa1ef",
+        "seller:67883baaae6134ee81b271a542613728",
+        "product:8a494aeffa13ead64254d18d66189a22",
+        "payment:f9e5527003cf8cbd665bfc75e264da16:1"
+      ]
+    },
+    {
+      "community_id": 104,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Product": 1,
+        "Review": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "seller:a416b6a846a11724393025641d4edd5e",
+        "payment:85d42749c9d00c658c40e73f8e4d667b:1",
+        "order_item:85d42749c9d00c658c40e73f8e4d667b:1",
+        "order:85d42749c9d00c658c40e73f8e4d667b",
+        "product:c14d410aea63d378e1934e00f20924cc",
+        "review:a588560a3ca6f7bd1df906e0986ed2e2:85d42749c9d00c658c40e73f8e4d667b",
+        "customer:5a243113bcf3f3cfd3708809dd8ee311"
+      ]
+    },
+    {
+      "community_id": 105,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "product:ee57070aa3b24a06fdd0e02efd2d757d",
+        "customer:2b8a8ed99205231864b4a61ab286e939",
+        "order_item:1c7b6d63329bdc850ffdb1a9ad6d6ded:1",
+        "order:1c7b6d63329bdc850ffdb1a9ad6d6ded",
+        "payment:1c7b6d63329bdc850ffdb1a9ad6d6ded:1",
+        "review:cd8283bde32ad44883579ba439f5ea44:1c7b6d63329bdc850ffdb1a9ad6d6ded",
+        "seller:88460e8ebdecbfecb5f9601833981930"
+      ]
+    },
+    {
+      "community_id": 106,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "seller:18a349e75d307f4b4cc646a691ed4216",
+        "customer:5df3deacf869d5d2099cf1e621df7073",
+        "order_item:72ff1979d455cff2167fc2b48410118b:1",
+        "order:72ff1979d455cff2167fc2b48410118b",
+        "product:28beefcab28e6a3b659bae1bf1cbe453",
+        "payment:72ff1979d455cff2167fc2b48410118b:1",
+        "review:dd29b1d3333fb6328f73478b345c5bcb:72ff1979d455cff2167fc2b48410118b"
+      ]
+    },
+    {
+      "community_id": 107,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order:67416a990d28642694e91be43a750284",
+        "seller:9df5750209b83567ec144eb299d7d634",
+        "customer:ba7e6e22b59e7088657696e5efb7c5a0",
+        "product:f124ac8aa094e07c961869a91b771c27",
+        "order_item:67416a990d28642694e91be43a750284:1",
+        "review:906c846c9e290facb40b968094f33d33:67416a990d28642694e91be43a750284",
+        "payment:67416a990d28642694e91be43a750284:1"
+      ]
+    },
+    {
+      "community_id": 108,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "order:480a3cf22a0de15e7eea10a10ff49f8a",
+        "seller:cac876b37d3abcd6bd76caca30277996",
+        "order_item:480a3cf22a0de15e7eea10a10ff49f8a:1",
+        "product:8e382dedd9ae71943f9a70f6725b748f",
+        "review:9965a1186edec882a9f884f328bc7db8:480a3cf22a0de15e7eea10a10ff49f8a",
+        "payment:480a3cf22a0de15e7eea10a10ff49f8a:1",
+        "customer:8ef0c4ed92f36f086327ceed339112fe"
+      ]
+    },
+    {
+      "community_id": 109,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Order": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "product:d1133fab4bf2da55f3ebdd4de51d8587",
+        "order_item:1f89989c5a2afd61cf38495462b55b16:1",
+        "seller:86ccac0b835037332a596a33b6949ee1",
+        "payment:1f89989c5a2afd61cf38495462b55b16:1",
+        "review:16b462e0901d440e8d6e4e811930df65:1f89989c5a2afd61cf38495462b55b16",
+        "order:1f89989c5a2afd61cf38495462b55b16",
+        "customer:a21b05fbdea952c180d45e5f725856d7"
+      ]
+    },
+    {
+      "community_id": 110,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "review:1c10e03097b4028fd1daa99f353ac213:f1462e755e6dad34d26392c0715bfdab",
+        "order:f1462e755e6dad34d26392c0715bfdab",
+        "order_item:f1462e755e6dad34d26392c0715bfdab:1",
+        "seller:527801b552d0077ffd170872eb49683b",
+        "payment:f1462e755e6dad34d26392c0715bfdab:1",
+        "customer:190a811c6565fb843575352f492144df",
+        "product:ad19bca6e0f1919433d7e21d534ddb50"
+      ]
+    },
+    {
+      "community_id": 111,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "customer:17e8bd2e948117e1412cada1efec067a",
+        "review:bed9fbabd6669ad2c65b7cc5b3b3bcfd:e2ae0065226927a2f9a53f2f05b12c72",
+        "order_item:e2ae0065226927a2f9a53f2f05b12c72:1",
+        "seller:beadbee30901a7f61d031b6b686095ad",
+        "order:e2ae0065226927a2f9a53f2f05b12c72",
+        "payment:e2ae0065226927a2f9a53f2f05b12c72:1",
+        "product:2fea0f2cec6b6324a277d4a61c2ed2c6"
+      ]
+    },
+    {
+      "community_id": 112,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order:c9882bc63e40be5cdc34d7274bf89761",
+        "product:bb4529cc022238658f562c9a7b4b3c93",
+        "order_item:c9882bc63e40be5cdc34d7274bf89761:1",
+        "customer:260182b30490f385e08d9d9a755cee2c",
+        "seller:ce69a8021d18961dd2a40269b7c2c293",
+        "review:cfc17c0ce8ad2c1f7a639a367d1789ab:c9882bc63e40be5cdc34d7274bf89761",
+        "payment:c9882bc63e40be5cdc34d7274bf89761:1"
+      ]
+    },
+    {
+      "community_id": 113,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Product": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "order:c5e73e17659ae3ae19afe4cfabcc26b7",
+        "seller:9f505651f4a6abe901a56cdc21508025",
+        "order_item:c5e73e17659ae3ae19afe4cfabcc26b7:1",
+        "payment:c5e73e17659ae3ae19afe4cfabcc26b7:1",
+        "review:75bf2642018ab0045b63c82313ad7b9c:c5e73e17659ae3ae19afe4cfabcc26b7",
+        "product:163da86e86f0089de089399c28c3fcbb",
+        "customer:a8dcb38cd44dfd905a024b1aa818f9f7"
+      ]
+    },
+    {
+      "community_id": 114,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "seller:56642bcb79900e777d68e91915cb4267",
+        "order_item:7a30c15d4766a1dcd8e9cb869cdb328e:1",
+        "order:7a30c15d4766a1dcd8e9cb869cdb328e",
+        "customer:628c8188fe28ce092be622bf1361acb7",
+        "payment:7a30c15d4766a1dcd8e9cb869cdb328e:1",
+        "review:6423f73f02cb6206d7584a54d9fe5d04:7a30c15d4766a1dcd8e9cb869cdb328e",
+        "product:25a1c5b2e0ccbf703cb7b69ffebfaf38"
+      ]
+    },
+    {
+      "community_id": 115,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "product:ed194a0dca1f25a7f40e0a2992517a3e",
+        "seller:54965bbe3e4f07ae045b90b0b8541f52",
+        "payment:beed527292a9e9a0e10bc602565b510c:1",
+        "order_item:beed527292a9e9a0e10bc602565b510c:1",
+        "customer:75db86952131820b90d0a7d574f23a3b",
+        "review:753bdf7d3d718b75627c309b04aa72ca:beed527292a9e9a0e10bc602565b510c",
+        "order:beed527292a9e9a0e10bc602565b510c"
+      ]
+    },
+    {
+      "community_id": 116,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Order": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "payment:c302cf694cfc7a418d97e46fbf49bebf:1",
+        "seller:5656537e588803a555b8eb41f07a944b",
+        "order_item:c302cf694cfc7a418d97e46fbf49bebf:1",
+        "customer:363c2e47fb53ec36998ad4b232a12952",
+        "product:08c816d9a716567bf436173ef6f5f12e",
+        "order:c302cf694cfc7a418d97e46fbf49bebf",
+        "review:833d741a69224faa77ce2414bdcef78c:c302cf694cfc7a418d97e46fbf49bebf"
+      ]
+    },
+    {
+      "community_id": 117,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order:d77f5a013b0d47e99197422a47b3b139",
+        "seller:3c487ae8f8d7542beff5788e2e0aea83",
+        "product:568c923625669145cc9a644856fccd14",
+        "review:075cc5d4196aa32b678890bc48e79210:d77f5a013b0d47e99197422a47b3b139",
+        "order_item:d77f5a013b0d47e99197422a47b3b139:1",
+        "customer:3c9c8e4e9569fbe4131ac258e9c58e68",
+        "payment:d77f5a013b0d47e99197422a47b3b139:1"
+      ]
+    },
+    {
+      "community_id": 118,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "review:a873dd6cd1fee96d07d697eebb66381d:8849f02bf66502f56ce8c5173bb954df",
+        "order:8849f02bf66502f56ce8c5173bb954df",
+        "payment:8849f02bf66502f56ce8c5173bb954df:1",
+        "seller:d594982fd877af63ace38ea1fca27c76",
+        "product:5ae2f57d379f89f995f9444cdb6d5c60",
+        "order_item:8849f02bf66502f56ce8c5173bb954df:1",
+        "customer:905d0f8557f4baccd218a45692ec9d68"
+      ]
+    },
+    {
+      "community_id": 119,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Review": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "product:78efe838c04bbc568be034082200ac20",
+        "payment:2bba38e2a9893d1126b133f189ee66f3:1",
+        "seller:0241d4d5d36f10f80c644447315af0bd",
+        "customer:1c90d2c27dabbe23f3e469b3776499be",
+        "order:2bba38e2a9893d1126b133f189ee66f3",
+        "review:e6acde707b2ae2f44e09e76d211f76b9:2bba38e2a9893d1126b133f189ee66f3",
+        "order_item:2bba38e2a9893d1126b133f189ee66f3:1"
+      ]
+    },
+    {
+      "community_id": 120,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Order": 1,
+        "Product": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "customer:58e41ee664edb6b56cfa39832d76d01e",
+        "order:e300c76076c4b56031abe6f3ff54817f",
+        "product:9eae1df2c1112be7a7c57d7b09fd9bcd",
+        "seller:0bebbb2cea103a4a020c95d43fd7d754",
+        "order_item:e300c76076c4b56031abe6f3ff54817f:1",
+        "review:b186de4f017163562b6015e68e0c778d:e300c76076c4b56031abe6f3ff54817f",
+        "payment:e300c76076c4b56031abe6f3ff54817f:1"
+      ]
+    },
+    {
+      "community_id": 121,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "product:e343a7fbf868e28cb3f80ef0f6d9300c",
+        "order:d2b7e676fa9c3fde36377fc977f3c91b",
+        "payment:d2b7e676fa9c3fde36377fc977f3c91b:1",
+        "customer:2b3348bd84b2220c0bda4e4c9df8bf14",
+        "order_item:d2b7e676fa9c3fde36377fc977f3c91b:1",
+        "seller:f0837c8d71434931d9e38e7b79234797",
+        "review:a39f3009ea8e4271a97c31d68b55c9df:d2b7e676fa9c3fde36377fc977f3c91b"
+      ]
+    },
+    {
+      "community_id": 122,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "seller:391bbd13b6452244774beff1824006ed",
+        "review:2d72651997c76976fecbcd2b11ec729e:49c9dc330935365ca454ba89a8a20efb",
+        "order:49c9dc330935365ca454ba89a8a20efb",
+        "order_item:49c9dc330935365ca454ba89a8a20efb:1",
+        "product:094af0a75d07c0dbdccaa23e88149673",
+        "payment:49c9dc330935365ca454ba89a8a20efb:1",
+        "customer:ce03e1248f6753a907cf1e5fc9013939"
+      ]
+    },
+    {
+      "community_id": 123,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "order_item:d17eedcc5d276d0eb9ea566289f89352:1",
+        "customer:76df9435c707647aca12bee2b6f8050d",
+        "payment:d17eedcc5d276d0eb9ea566289f89352:1",
+        "review:bf9c81c8c48be297bd1f53e699100717:d17eedcc5d276d0eb9ea566289f89352",
+        "product:e59dd207c69d86e890febadc796d1078",
+        "seller:e9bc59e7b60fc3063eb2290deda4cced",
+        "order:d17eedcc5d276d0eb9ea566289f89352"
+      ]
+    },
+    {
+      "community_id": 124,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Order": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "seller:6338ea67c41078a46ad99cc009654956",
+        "product:4bebf188c775f30a151f05ab7501e290",
+        "order_item:fd2b4179de3cceb73bc884f6c19d85d0:1",
+        "customer:8771de6e9f494e14aae9646f2a348fbe",
+        "review:de71667236680ce3b4bd64cafbf19410:fd2b4179de3cceb73bc884f6c19d85d0",
+        "order:fd2b4179de3cceb73bc884f6c19d85d0",
+        "payment:fd2b4179de3cceb73bc884f6c19d85d0:1"
+      ]
+    },
+    {
+      "community_id": 125,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "customer:eb2222308ec066485ecffca88d08df46",
+        "order:0c5229491f40a024f07dacd49b445b64",
+        "seller:d91fb3b7d041e83b64a00a3edfb37e4f",
+        "order_item:0c5229491f40a024f07dacd49b445b64:1",
+        "product:99d44aea5e49748da9f941f1f35d1cf4",
+        "payment:0c5229491f40a024f07dacd49b445b64:1",
+        "review:624042c5c8e440d121e3fe4c15e1d7f2:0c5229491f40a024f07dacd49b445b64"
+      ]
+    },
+    {
+      "community_id": 126,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "review:bdaf886782c7a102e445ff8c5646e547:896e2545a0e5001c00da8c558b5516c0",
+        "order:896e2545a0e5001c00da8c558b5516c0",
+        "order_item:896e2545a0e5001c00da8c558b5516c0:1",
+        "seller:198c7ea11960a9844b544d9bcdca860c",
+        "customer:ebc2b55328cb844e6a699eefc16da7c7",
+        "product:d1e76288230900ffd92f91ef0fe1b509",
+        "payment:896e2545a0e5001c00da8c558b5516c0:1"
+      ]
+    },
+    {
+      "community_id": 127,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Review": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "seller:1782ce2db72c3dda627d5e7c898104e1",
+        "product:2a055622bea2fc1278c4ffef9eeec87b",
+        "payment:be255c29d745dad22bed17e8e2731706:1",
+        "order_item:be255c29d745dad22bed17e8e2731706:1",
+        "order:be255c29d745dad22bed17e8e2731706",
+        "review:3182469868f988cccc2a7c899e38eb35:be255c29d745dad22bed17e8e2731706",
+        "customer:73c27cdc4de9cfdc9ecb90ab01acfdcf"
+      ]
+    },
+    {
+      "community_id": 128,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "review:a56e37083d40e49eba2d34e966239365:f810d2ff6e68d3a6f99b7f6da33053d3",
+        "customer:1ed2483b99a805594c26a689e5b153ba",
+        "seller:213b25e6f54661939f11710a6fddb871",
+        "order_item:f810d2ff6e68d3a6f99b7f6da33053d3:1",
+        "product:de45c2dffd4261e8324c0ebafd3cf858",
+        "payment:f810d2ff6e68d3a6f99b7f6da33053d3:1",
+        "order:f810d2ff6e68d3a6f99b7f6da33053d3"
+      ]
+    },
+    {
+      "community_id": 129,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order_item:5dcfd31ce05e7696a4c635cc256a0364:1",
+        "seller:6288c69c4ce638e59925e59193f98b16",
+        "customer:59acf093c0d83e9d731710cc54fd6d92",
+        "product:f42ce455e63158d56c2323bd054270e3",
+        "payment:5dcfd31ce05e7696a4c635cc256a0364:1",
+        "order:5dcfd31ce05e7696a4c635cc256a0364",
+        "review:60a69a58599ce5788c48e2db3070a085:5dcfd31ce05e7696a4c635cc256a0364"
+      ]
+    },
+    {
+      "community_id": 130,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order:854b499ad9cdbb8d8945d8b0c0459455",
+        "customer:7a40171d9866d44cdeb70537d2727fc6",
+        "review:edaaede8010ecc7b636834a91245bde3:854b499ad9cdbb8d8945d8b0c0459455",
+        "product:813e0977846de5206007de2bb18e44ba",
+        "order_item:854b499ad9cdbb8d8945d8b0c0459455:1",
+        "payment:854b499ad9cdbb8d8945d8b0c0459455:1",
+        "seller:54219883e72aad869adfb2a54b7bfa0f"
+      ]
+    },
+    {
+      "community_id": 131,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Review": 1,
+        "Customer": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "order:904194f416371c5ccc2bf141308220ab",
+        "payment:904194f416371c5ccc2bf141308220ab:1",
+        "seller:6481e96574816ead57975da2c0f6d80d",
+        "product:7d8e924f1da646ec896e1c0a80ef2f99",
+        "review:1972540873cfe041d70a492ebafd054a:904194f416371c5ccc2bf141308220ab",
+        "customer:9eda2878f66c83472193962f437167b6",
+        "order_item:904194f416371c5ccc2bf141308220ab:1"
+      ]
+    },
+    {
+      "community_id": 132,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "review:92e8d41f920d6f35e1a23fc085a1cad8:e1b7512618fd9b1dc5bba0cfe3a7aee4",
+        "order:e1b7512618fd9b1dc5bba0cfe3a7aee4",
+        "customer:3a6593692ab61c6618b23ddce7347ceb",
+        "product:187e7d92b8168c3661824809d0c5dffb",
+        "payment:e1b7512618fd9b1dc5bba0cfe3a7aee4:1",
+        "order_item:e1b7512618fd9b1dc5bba0cfe3a7aee4:1",
+        "seller:431af27f296bc6519d890aa5a05fdb11"
+      ]
+    },
+    {
+      "community_id": 133,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "product:6f3b5b605d91b7439c5e3f5a8dffeea7",
+        "order_item:1cfd879fba2e07e64229d40d3bc2592e:1",
+        "payment:1cfd879fba2e07e64229d40d3bc2592e:1",
+        "order:1cfd879fba2e07e64229d40d3bc2592e",
+        "review:a449f81545426f3da2d44bdc08ebae5a:1cfd879fba2e07e64229d40d3bc2592e",
+        "seller:7d13fca15225358621be4086e1eb0964",
+        "customer:b1ecedb16d47c1dad507d820395ab9c3"
+      ]
+    },
+    {
+      "community_id": 134,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Review": 1,
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "customer:f23fd4f7a90cb6f5280d8633a08e0be6",
+        "review:2f3e695cc051666963fd5bc3a897427c:47029bb7d64e424ea49c0adb7526d2d9",
+        "product:e3217b2b6ec69befdfa1e98962b2565d",
+        "payment:47029bb7d64e424ea49c0adb7526d2d9:1",
+        "order_item:47029bb7d64e424ea49c0adb7526d2d9:1",
+        "seller:71039d19d4303bf9054d69e9a9236699",
+        "order:47029bb7d64e424ea49c0adb7526d2d9"
+      ]
+    },
+    {
+      "community_id": 135,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Review": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Payment": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "customer:7ac8e8b779cbb5c4d85744765dfc6168",
+        "review:b448d26753dd68fe43b9c511b5b16e70:bfea0767c18bf1f63b7f334b42309ecb",
+        "product:b096d990c6b4017851564c895ffa9e44",
+        "seller:5b33b527da3c5b969cc99dc435cad09a",
+        "order:bfea0767c18bf1f63b7f334b42309ecb",
+        "payment:bfea0767c18bf1f63b7f334b42309ecb:1",
+        "order_item:bfea0767c18bf1f63b7f334b42309ecb:1"
+      ]
+    },
+    {
+      "community_id": 136,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "payment:b2fb15f025928415eebbfd3132b0dfbc:1",
+        "review:31264755bdaaab99fa693f9a651b7d9a:b2fb15f025928415eebbfd3132b0dfbc",
+        "seller:2bf6a2c1e71bbd29a4ad64e6d3c3629f",
+        "order:b2fb15f025928415eebbfd3132b0dfbc",
+        "customer:47014bb0e74e35a5b83df78c45f41c32",
+        "order_item:b2fb15f025928415eebbfd3132b0dfbc:1",
+        "product:5693b23d56b6c0708f4094e3d323de28"
+      ]
+    },
+    {
+      "community_id": 137,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "product:665adf6cc6e09e6a770ba182ea6a50f1",
+        "review:c37eb0dce4e43f5d7fc6e98d877127b7:1661423345a0ae07b17e433cf752e17b",
+        "customer:235b447743d3477804d522f24c690bcd",
+        "order:1661423345a0ae07b17e433cf752e17b",
+        "payment:1661423345a0ae07b17e433cf752e17b:1",
+        "seller:406740ee611378a662d274c7d8c43c4a",
+        "order_item:1661423345a0ae07b17e433cf752e17b:1"
+      ]
+    },
+    {
+      "community_id": 138,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "product:e2e426d1332240070b0a836a854d057b",
+        "order_item:32c0f2887a1713ac4c720ebd9a65bae9:1",
+        "customer:7306c159c7f7c1dfc52c15c62530ea69",
+        "seller:cce6ab8d1682639fe45ab70234f1665f",
+        "review:dcbfba93be28e6b1b9a77bcaf91cd018:32c0f2887a1713ac4c720ebd9a65bae9",
+        "payment:32c0f2887a1713ac4c720ebd9a65bae9:1",
+        "order:32c0f2887a1713ac4c720ebd9a65bae9"
+      ]
+    },
+    {
+      "community_id": 139,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Review": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "payment:744c590b667776f5108a23623d7e5b91:1",
+        "seller:82bd0703a4aefd6b599e5bfdaed378fb",
+        "order:744c590b667776f5108a23623d7e5b91",
+        "review:ca90e3f99913da5483101e533fd0af5d:744c590b667776f5108a23623d7e5b91",
+        "product:d49f9f12cae797620ffae81f5cdf0f79",
+        "order_item:744c590b667776f5108a23623d7e5b91:1",
+        "customer:f2936096a24de46b3f775df929c3b91b"
+      ]
+    },
+    {
+      "community_id": 140,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Product": 1,
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "customer:ba1bedb9aa95b7bb6afb499b3ea3b3e0",
+        "product:6cdd53843498f92890544667809f1595",
+        "order:bdf15710eda59b7ede173c565c787a83",
+        "seller:ccc4bbb5f32a6ab2b7066a4130f114e3",
+        "order_item:bdf15710eda59b7ede173c565c787a83:1",
+        "payment:bdf15710eda59b7ede173c565c787a83:1",
+        "review:e4f5fbbbf2fa8f259e02e0e529eeae26:bdf15710eda59b7ede173c565c787a83"
+      ]
+    },
+    {
+      "community_id": 141,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "order:fc6d2ee7c65043e4c842c367421052c6",
+        "review:61ebc1fa924cefdaeda4550ecdf9089b:fc6d2ee7c65043e4c842c367421052c6",
+        "order_item:fc6d2ee7c65043e4c842c367421052c6:1",
+        "product:349ce46a0e2e20054aa9d80c48af8816",
+        "seller:d6b1ce66b035a475f00c017792ff9769",
+        "payment:fc6d2ee7c65043e4c842c367421052c6:1",
+        "customer:bbce8db51b94aed05e4da1ed311bbbfc"
+      ]
+    },
+    {
+      "community_id": 142,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Order": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:5295794ed329bd3ffd4581bc4a0627a5:1",
+        "review:63113c07f88d9b3603c9e01034be4840:5295794ed329bd3ffd4581bc4a0627a5",
+        "customer:bce1676dd0edb9474cba3d3aa9067024",
+        "payment:5295794ed329bd3ffd4581bc4a0627a5:1",
+        "product:6f544a62e85efa4d7a5e135482b31d79",
+        "order:5295794ed329bd3ffd4581bc4a0627a5",
+        "seller:232a6014e7b10cba61c6c2b2ea6bb4b0"
+      ]
+    },
+    {
+      "community_id": 143,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Product": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "review:a0849645a25d7dc93558d3365e018b38:8faff12af96ce78eba0d5b1597d5baa9",
+        "seller:7aa538dd6e114e503a2e6154ea352253",
+        "customer:4fa01e0af9f436cc5b6b2eb3fbbb6b1d",
+        "payment:8faff12af96ce78eba0d5b1597d5baa9:1",
+        "order:8faff12af96ce78eba0d5b1597d5baa9",
+        "product:e7ce29342574abe2fbf171df97fdb092",
+        "order_item:8faff12af96ce78eba0d5b1597d5baa9:1"
+      ]
+    },
+    {
+      "community_id": 144,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "product:c4ee4437696f1885d323b41852fedc8c",
+        "payment:36b12d9500838b05b9b9e8e3e13d2745:1",
+        "review:6089f77eb05bea405c531cfbb1bd6092:36b12d9500838b05b9b9e8e3e13d2745",
+        "seller:dfa0c4c6229ab200a4a1336b4d7128ff",
+        "order_item:36b12d9500838b05b9b9e8e3e13d2745:1",
+        "customer:4ae7383665c0c6ee6b30906220a3ce79",
+        "order:36b12d9500838b05b9b9e8e3e13d2745"
+      ]
+    },
+    {
+      "community_id": 145,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "order:88130f20a472f28fcca9dd5d50358820",
+        "review:6a760d6d7c876b76f77353f24d9c14fa:88130f20a472f28fcca9dd5d50358820",
+        "seller:76d5af76d0271110f9af36c92573f765",
+        "payment:88130f20a472f28fcca9dd5d50358820:1",
+        "customer:8eff66e5b7c425dfbbe9a2cbf0f3883f",
+        "order_item:88130f20a472f28fcca9dd5d50358820:1",
+        "product:b846c1b90a30689a98f530aa20edd424"
+      ]
+    },
+    {
+      "community_id": 146,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Order": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "product:2afd040779d1ce6295b76d092b048066",
+        "order:f94445f68d1478fe6be0b1c7bea0e646",
+        "customer:c264cdc70ef83d574f3060b9e83f0e23",
+        "order_item:f94445f68d1478fe6be0b1c7bea0e646:1",
+        "seller:6c177e38df6d3f34182b1f1d427231bf",
+        "payment:f94445f68d1478fe6be0b1c7bea0e646:1",
+        "review:34eb5b357f8e6599db17d7cd602082f6:f94445f68d1478fe6be0b1c7bea0e646"
+      ]
+    },
+    {
+      "community_id": 147,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Customer": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "payment:6c241acf57ed5ad34e75d73e49f80f0e:1",
+        "customer:b514422efcf14bef34858a0829bef189",
+        "review:d169e9d597d9dcfc89f83e07ce710326:6c241acf57ed5ad34e75d73e49f80f0e",
+        "order_item:6c241acf57ed5ad34e75d73e49f80f0e:1",
+        "seller:4c2b230173bb36f9b240f2b8ac11786e",
+        "order:6c241acf57ed5ad34e75d73e49f80f0e",
+        "product:ef1cd7db4d53e9ab7517ec9d4aecfa03"
+      ]
+    },
+    {
+      "community_id": 148,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Order": 1,
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "customer:7baa0b7ec74d65b734e3e2ce04663146",
+        "seller:a5cba26a62b8b4d0145b68b841e62e7f",
+        "review:54eed78ea1807b18b9ea4968ddfa49ea:839cdf42ef00fb4f5d66e449058b4d61",
+        "order:839cdf42ef00fb4f5d66e449058b4d61",
+        "product:016711f78a6a87696645db0a6a834826",
+        "payment:839cdf42ef00fb4f5d66e449058b4d61:1",
+        "order_item:839cdf42ef00fb4f5d66e449058b4d61:1"
+      ]
+    },
+    {
+      "community_id": 149,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "seller:72bc2cce903c872fe376a8faaa81d237",
+        "order_item:ddca7a5427d96087ea1402cb4375ed3d:1",
+        "payment:ddca7a5427d96087ea1402cb4375ed3d:1",
+        "product:44feb28a74abb0f2f303412d60160750",
+        "customer:cda317dbbdd9887d0ef766b397d36fdb",
+        "order:ddca7a5427d96087ea1402cb4375ed3d",
+        "review:1cabebb59ecadc87ddc92a3a168e954c:ddca7a5427d96087ea1402cb4375ed3d"
+      ]
+    },
+    {
+      "community_id": 150,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "order_item:1cdc5514158935d7bd408f33538ce130:1",
+        "product:9163c7e81fd68452472912c4cde810aa",
+        "payment:1cdc5514158935d7bd408f33538ce130:1",
+        "seller:b499c00f28f4b7069ff6550af8c1348a",
+        "review:3c2187bec78c86c340d830d3737d02d5:1cdc5514158935d7bd408f33538ce130",
+        "customer:2c196944844a66a1b80f84b3901d9bd0",
+        "order:1cdc5514158935d7bd408f33538ce130"
+      ]
+    },
+    {
+      "community_id": 151,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "review:7a593cb2401b97a878bc91ca1f45ddf7:a53b8f424d034f0f84f2c4d46352721c",
+        "customer:85a9a58276e288c04e889c93a5e282ff",
+        "seller:d379f449f2a3b271bc01c0782020f705",
+        "product:54cf6855290fa84f4229157050027d5d",
+        "order:a53b8f424d034f0f84f2c4d46352721c",
+        "order_item:a53b8f424d034f0f84f2c4d46352721c:1",
+        "payment:a53b8f424d034f0f84f2c4d46352721c:1"
+      ]
+    },
+    {
+      "community_id": 152,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "seller:834f8533b2ecb6598dd004ff3de7203a",
+        "customer:322d57537c7a8b542895c84ab75181d0",
+        "payment:cd9bea4c03a88b613f6a55a9526d4eed:1",
+        "product:0eb5e2c967974b4a88f060ae6610788e",
+        "review:6907e75995222aec5cc0667c91eb7ea6:cd9bea4c03a88b613f6a55a9526d4eed",
+        "order_item:cd9bea4c03a88b613f6a55a9526d4eed:1",
+        "order:cd9bea4c03a88b613f6a55a9526d4eed"
+      ]
+    },
+    {
+      "community_id": 153,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Product": 1,
+        "Customer": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:fe6d6acf472f919a33bdc485082dafaa:1",
+        "review:bc983333a1cfeef59f7e1f006e5b9992:fe6d6acf472f919a33bdc485082dafaa",
+        "payment:fe6d6acf472f919a33bdc485082dafaa:1",
+        "order:fe6d6acf472f919a33bdc485082dafaa",
+        "product:c9c6fde711572c1ad99ca12728c6af00",
+        "customer:610fb118022f008000cb93c62a6933e5",
+        "seller:562fc2f2c2863ab7e79a9e4388a58a14"
+      ]
+    },
+    {
+      "community_id": 154,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "review:6356d38ea020c8fe008220d866517b1e:cc2f534a432b33d1e7e67204ab44f662",
+        "product:4fe644d766c7566dbc46fb851363cb3b",
+        "seller:c31eff8334d6b3047ed34bebd4d62c36",
+        "order:cc2f534a432b33d1e7e67204ab44f662",
+        "customer:db969fad91c6771c8617e1a89aa6d810",
+        "order_item:cc2f534a432b33d1e7e67204ab44f662:1",
+        "payment:cc2f534a432b33d1e7e67204ab44f662:1"
+      ]
+    },
+    {
+      "community_id": 155,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Product": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "review:e4ccad1969e6e40878495759db6c4ac1:acb08a83f62cfd54a98e76c21cd268fd",
+        "product:7dcdcf1d40dd5422c3f16685ac1f0dbc",
+        "order:acb08a83f62cfd54a98e76c21cd268fd",
+        "order_item:acb08a83f62cfd54a98e76c21cd268fd:1",
+        "customer:0c972ffe540bb0560f264c58899f5dc1",
+        "payment:acb08a83f62cfd54a98e76c21cd268fd:1",
+        "seller:17998cf586426bf0f2c3726cb0a4b211"
+      ]
+    },
+    {
+      "community_id": 156,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "review:4b4cb89332259866626e8c9a1c87dc93:a79c3cd45ec537f2601568523049fde2",
+        "product:8db26005b17d1f7e2e8b3ab829051790",
+        "order_item:a79c3cd45ec537f2601568523049fde2:1",
+        "payment:a79c3cd45ec537f2601568523049fde2:1",
+        "seller:00fc707aaaad2d31347cf883cd2dfe10",
+        "order:a79c3cd45ec537f2601568523049fde2",
+        "customer:168a7c55addb68d11de8cb6f86ea367c"
+      ]
+    },
+    {
+      "community_id": 157,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Order": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "product:0cf41187284d7f099adc8415a743ebbd",
+        "order:d9248ece96bedf878b5e570f2a838c79",
+        "seller:bbad7e518d7af88a0897397ffdca1979",
+        "payment:d9248ece96bedf878b5e570f2a838c79:1",
+        "order_item:d9248ece96bedf878b5e570f2a838c79:1",
+        "customer:b57b37f4b1619ebff12fc81a85ce6b08",
+        "review:e9c95c90b86e47378dd097b23d9c4745:d9248ece96bedf878b5e570f2a838c79"
+      ]
+    },
+    {
+      "community_id": 158,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Payment": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "order:8fa458f76ef73aca3834d8092d86dd10",
+        "payment:8fa458f76ef73aca3834d8092d86dd10:1",
+        "review:5590719e3b8e1b6d737edc5fc7f02c7a:8fa458f76ef73aca3834d8092d86dd10",
+        "order_item:8fa458f76ef73aca3834d8092d86dd10:1",
+        "seller:9646c3513289980f17226a2fc4720dbd",
+        "customer:5cc6b88d94db4f81637649570a0b2b91",
+        "product:89d49f6d10ff422902b2c2cb05da7f1c"
+      ]
+    },
+    {
+      "community_id": 159,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Order": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "payment:a2b98e0d4c46ef327bb78d902bfaf7b3:1",
+        "order_item:a2b98e0d4c46ef327bb78d902bfaf7b3:1",
+        "review:eb44ae8835e0511e5fffbc556292f1c6:a2b98e0d4c46ef327bb78d902bfaf7b3",
+        "order:a2b98e0d4c46ef327bb78d902bfaf7b3",
+        "seller:b335c59ab742f751a85db9c411a86739",
+        "product:c3f7eb8e0fbdf18288a87f5f2f1c0501",
+        "customer:ff8bccea0f872d28efb3170d1be104a9"
+      ]
+    },
+    {
+      "community_id": 160,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Order": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "product:eaac80e3f50c54437cdeb9980d8e974b",
+        "customer:dc294f893f3a7465755fd2233ac574bc",
+        "review:2a85db062d74ff2060a3a2cbe5abc6ce:139f0fd024db90e226eaf668da4f5f91",
+        "payment:139f0fd024db90e226eaf668da4f5f91:1",
+        "seller:adbe70ab2c97442046d393988c8d1d27",
+        "order:139f0fd024db90e226eaf668da4f5f91",
+        "order_item:139f0fd024db90e226eaf668da4f5f91:1"
+      ]
+    },
+    {
+      "community_id": 161,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "order:2a717d97f9d41948b82901d96fb388ff",
+        "seller:516e7738bd8f735ac19a010ee5450d8d",
+        "review:f0e398168a61b86762c012e6bb215a5e:2a717d97f9d41948b82901d96fb388ff",
+        "product:3ab309bbd24c697b9a493fc9545361c7",
+        "payment:2a717d97f9d41948b82901d96fb388ff:1",
+        "order_item:2a717d97f9d41948b82901d96fb388ff:1",
+        "customer:fb7e6514e433bd65e2c4f4789d9fb518"
+      ]
+    },
+    {
+      "community_id": 162,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "order:ca6a7dfbbaebac08df32693f6e6c95a1",
+        "order_item:ca6a7dfbbaebac08df32693f6e6c95a1:1",
+        "review:ec43b0c87e01f621afad6032b4b7c7f9:ca6a7dfbbaebac08df32693f6e6c95a1",
+        "seller:391fc6631aebcf3004804e51b40bcf1e",
+        "payment:ca6a7dfbbaebac08df32693f6e6c95a1:1",
+        "customer:28b0610006bb74a16c4ec12e9e404373",
+        "product:65284011bab065bc5b417bfa30625349"
+      ]
+    },
+    {
+      "community_id": 163,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "customer:836507d096fb2a93e1ecd7fcc252998e",
+        "product:408e5a84e3b1333dc8be734b100ba3d2",
+        "payment:db4e3bec0b52410d044c3f9d6bd6f804:1",
+        "seller:ff69aa92bb6b1bf9b8b7a51c2ed9cf8b",
+        "order_item:db4e3bec0b52410d044c3f9d6bd6f804:1",
+        "review:91f31b047f500b42c526f03904a800d8:db4e3bec0b52410d044c3f9d6bd6f804",
+        "order:db4e3bec0b52410d044c3f9d6bd6f804"
+      ]
+    },
+    {
+      "community_id": 164,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Review": 1,
+        "Product": 1,
+        "Order": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "seller:7d76b645482be4a332374e8223836592",
+        "review:48692aa4c38b1b7391036fdf9a8c8136:3d5c1837eaa26ca8ccb6eb3eb6a6ee6b",
+        "product:9749556e02a50c6e4d3535bf1b5be56b",
+        "order:3d5c1837eaa26ca8ccb6eb3eb6a6ee6b",
+        "customer:e3248fdb7c904b55c92cb55d87ba264a",
+        "order_item:3d5c1837eaa26ca8ccb6eb3eb6a6ee6b:1",
+        "payment:3d5c1837eaa26ca8ccb6eb3eb6a6ee6b:1"
+      ]
+    },
+    {
+      "community_id": 165,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "product:8d56572e0e7f9f3c82d73c8ebe61623e",
+        "customer:68665e6fca28f3c39147812dce2e8ce9",
+        "seller:5e9f5bd34e0830569f05c9d4f56e04a8",
+        "payment:7173f9c626f3e26e9c4c0033ebffe7d4:1",
+        "order:7173f9c626f3e26e9c4c0033ebffe7d4",
+        "order_item:7173f9c626f3e26e9c4c0033ebffe7d4:1",
+        "review:884e529b206a2034e483fd89b4042240:7173f9c626f3e26e9c4c0033ebffe7d4"
+      ]
+    },
+    {
+      "community_id": 166,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "seller:c794dab4928dd97beb41d05514441e86",
+        "payment:23a1c70ec5d4721643a10c305862583f:1",
+        "order:23a1c70ec5d4721643a10c305862583f",
+        "customer:a98bb75dfc80635527ce69e0fcf0a259",
+        "order_item:23a1c70ec5d4721643a10c305862583f:1",
+        "product:86743ff92eee3d16b7df59cddd583b8c",
+        "review:762ebfdaf40b681011bf333e47aacfbf:23a1c70ec5d4721643a10c305862583f"
+      ]
+    },
+    {
+      "community_id": 167,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Customer": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "product:0e8850427b0f558b79bc35c9800b6e73",
+        "order:460ef4237e6579e9b59b6b313f96b825",
+        "payment:460ef4237e6579e9b59b6b313f96b825:1",
+        "seller:f45122a9ab94eb4f3f8953578bc0c560",
+        "review:59b036109a63f58223f7be7301299c2d:460ef4237e6579e9b59b6b313f96b825",
+        "customer:2472a0dcd32a7a004f34018c998ce7ee",
+        "order_item:460ef4237e6579e9b59b6b313f96b825:1"
+      ]
+    },
+    {
+      "community_id": 168,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "review:69c45f303cfb5e5df319aa3db6ee8d1f:32ed6bdde31ea634e11323317933d24a",
+        "customer:1806e78975e603273e7b1c9e0ce26262",
+        "payment:32ed6bdde31ea634e11323317933d24a:1",
+        "product:448ed4e809cd34e3883a07ebaa820d39",
+        "order:32ed6bdde31ea634e11323317933d24a",
+        "seller:0ea22c1cfbdc755f86b9b54b39c16043",
+        "order_item:32ed6bdde31ea634e11323317933d24a:1"
+      ]
+    },
+    {
+      "community_id": 169,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Review": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Product": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "seller:8fdca8e349553f99bc738833a62c8802",
+        "review:9bd791760baa4af7aad0c0b8a89c0896:19c37103c79e5f4a03f5fcc5b1fe97e7",
+        "customer:3caadfc7a9d597bc39c06f5687229471",
+        "order_item:19c37103c79e5f4a03f5fcc5b1fe97e7:1",
+        "order:19c37103c79e5f4a03f5fcc5b1fe97e7",
+        "product:6b61c9889ff5ea54a786b54fff36251f",
+        "payment:19c37103c79e5f4a03f5fcc5b1fe97e7:1"
+      ]
+    },
+    {
+      "community_id": 170,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Order": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "seller:5151aea44289d6c6b090ee31c2132508",
+        "order:83cbab9daaf549182de4705ab0ca54ed",
+        "review:13d42b4e282c863da04b3d256e85fbea:83cbab9daaf549182de4705ab0ca54ed",
+        "customer:3ffb10bbfb87f808e1c8665cd4f83ba8",
+        "product:a448325c57fbf792a2f6ac7d1b730917",
+        "order_item:83cbab9daaf549182de4705ab0ca54ed:1",
+        "payment:83cbab9daaf549182de4705ab0ca54ed:1"
+      ]
+    },
+    {
+      "community_id": 171,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "review:306850ad6eba645ee7da56f598ca8acb:1004990414423766bb44a7f633bc0d31",
+        "customer:396b5a4c38066395a3f1fbb86f2cac80",
+        "seller:02f623a8eb246f3c5f7c2f96462654e6",
+        "order:1004990414423766bb44a7f633bc0d31",
+        "product:a8bb7885faf316d9a5062d42d2b2fba4",
+        "order_item:1004990414423766bb44a7f633bc0d31:1",
+        "payment:1004990414423766bb44a7f633bc0d31:1"
+      ]
+    },
+    {
+      "community_id": 172,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "product:9de7867a5bc245bcbb1e2ce6471ba208",
+        "review:4cf7147b4540d0a2727aa981b142381b:a91719c33cb682b0e23e021e99e98c94",
+        "payment:a91719c33cb682b0e23e021e99e98c94:1",
+        "seller:52f9db5cfb423382a2fa5c9e39303202",
+        "order_item:a91719c33cb682b0e23e021e99e98c94:1",
+        "customer:18c5639b9d801701c53452afdc9d93c4",
+        "order:a91719c33cb682b0e23e021e99e98c94"
+      ]
+    },
+    {
+      "community_id": 173,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "seller:57c764b4a836300be881e2ff86e449f9",
+        "order_item:59bc56d45d476a352332408dfd911694:1",
+        "product:2cf9ec82c2ca858baedfb2c2e5c06b6f",
+        "review:145c24aecda414ba9fa7059de794a9af:59bc56d45d476a352332408dfd911694",
+        "customer:d0d68a2590a16593ac99c7912b912337",
+        "payment:59bc56d45d476a352332408dfd911694:1",
+        "order:59bc56d45d476a352332408dfd911694"
+      ]
+    },
+    {
+      "community_id": 174,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "customer:72d191c8e8261379a271860bd5b2fa86",
+        "order:e3654d3f8136f013ad09af28b1585e24",
+        "order_item:e3654d3f8136f013ad09af28b1585e24:1",
+        "review:7b174ff5778a55aac867b5e01b877bd1:e3654d3f8136f013ad09af28b1585e24",
+        "payment:e3654d3f8136f013ad09af28b1585e24:1",
+        "seller:2745f798279e0ed033addcc1474776d7",
+        "product:00ae7076313576f94d9107599d79a978"
+      ]
+    },
+    {
+      "community_id": 175,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "product:4f897da4ce74100b6cedfb66916f205d",
+        "review:9c2433bdb655960fa151352b0f06188d:ddc18af6ae773bf05e10a4f26aaf0b33",
+        "order_item:ddc18af6ae773bf05e10a4f26aaf0b33:1",
+        "seller:83c465a786b06574376909b35ef6752a",
+        "payment:ddc18af6ae773bf05e10a4f26aaf0b33:1",
+        "order:ddc18af6ae773bf05e10a4f26aaf0b33",
+        "customer:2e2311a6dcfd6916130042e7f0793281"
+      ]
+    },
+    {
+      "community_id": 176,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Review": 1,
+        "Seller": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "product:3ae13337333ac7ba984074d5a6349074",
+        "payment:aedce126de46f6e9cfc35a9083ac0c81:1",
+        "customer:7ba7a7ead798304838e37ed1872dea66",
+        "order:aedce126de46f6e9cfc35a9083ac0c81",
+        "review:b3eac6614276bd1950cc0c6e4988be88:aedce126de46f6e9cfc35a9083ac0c81",
+        "seller:d13e50eaa47b4cbe9eb81465865d8cfc",
+        "order_item:aedce126de46f6e9cfc35a9083ac0c81:1"
+      ]
+    },
+    {
+      "community_id": 177,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order:75fd71aadc94da494ae8e9010c38d4d1",
+        "order_item:75fd71aadc94da494ae8e9010c38d4d1:1",
+        "customer:74db498590882c1bc2a01aebb32d7bb0",
+        "product:6d0d465294cd2cb44aea084f34405967",
+        "payment:75fd71aadc94da494ae8e9010c38d4d1:1",
+        "seller:1e9d5a33694bddb76316fd1f54734d20",
+        "review:8a2b18a24d18a8df014914001771abc2:75fd71aadc94da494ae8e9010c38d4d1"
+      ]
+    },
+    {
+      "community_id": 178,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "payment:f5763c685bf8e3a552c2fcaa60aaa868:1",
+        "order_item:f5763c685bf8e3a552c2fcaa60aaa868:1",
+        "product:2a15783d3cb601f8d9a6a86806b037b3",
+        "order:f5763c685bf8e3a552c2fcaa60aaa868",
+        "customer:482de42da07b82da35bb97fe0c99bd09",
+        "seller:855668e0971d4dfd7bef1b6a4133b41b",
+        "review:0f1e05ad26820a418e8b4f607b52d481:f5763c685bf8e3a552c2fcaa60aaa868"
+      ]
+    },
+    {
+      "community_id": 179,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "product:1acb18fc869c5489d5f76abcd681165e",
+        "seller:6d803cb79cc31c41c4c789a75933b3c7",
+        "review:8f9eda896a4942658260d1927a548350:51ecb060e9a1eb74bde191bca7fd69bd",
+        "order:51ecb060e9a1eb74bde191bca7fd69bd",
+        "customer:b1005aeffad8459e85104d902eb0eb72",
+        "payment:51ecb060e9a1eb74bde191bca7fd69bd:1",
+        "order_item:51ecb060e9a1eb74bde191bca7fd69bd:1"
+      ]
+    },
+    {
+      "community_id": 180,
+      "size": 7,
+      "entity_types": {
+        "Review": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "review:dacdf93d11ee970b62df8e118c4927d2:a3021cb38ee69a87a0cb9cda57f7d72e",
+        "order_item:a3021cb38ee69a87a0cb9cda57f7d72e:1",
+        "seller:1099a00e0ee3a50935e6c2447ca090c5",
+        "product:ac81bacb0ef8c88048ad83765dfeefc1",
+        "payment:a3021cb38ee69a87a0cb9cda57f7d72e:1",
+        "customer:6670ae2d7d0e1dbfd9b97d032b91a0ac",
+        "order:a3021cb38ee69a87a0cb9cda57f7d72e"
+      ]
+    },
+    {
+      "community_id": 181,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Product": 1,
+        "Order": 1,
+        "Customer": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "seller:5c243662ce92d84573bfaff24c3e3700",
+        "payment:c0ed1e5690afee470f14fca47046cffe:1",
+        "review:5b7ac0ff000ad5b01af8f7a1a66f02bd:c0ed1e5690afee470f14fca47046cffe",
+        "product:159dc4423e5092c3baa443379a458fa9",
+        "order:c0ed1e5690afee470f14fca47046cffe",
+        "customer:8760984f53eafccf312ae7b0feb57400",
+        "order_item:c0ed1e5690afee470f14fca47046cffe:1"
+      ]
+    },
+    {
+      "community_id": 182,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "seller:2089a6d640999f9b9141ac719b2af596",
+        "payment:d66690b9ba115c379910e119811db520:1",
+        "product:4c82a40c8390fbe525e50bd06fcebe80",
+        "customer:289e858c348b174706313d37ee8e246d",
+        "review:3ccaf62c97a552b72296f6c84d6ecf22:d66690b9ba115c379910e119811db520",
+        "order:d66690b9ba115c379910e119811db520",
+        "order_item:d66690b9ba115c379910e119811db520:1"
+      ]
+    },
+    {
+      "community_id": 183,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Product": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "order_item:966062059c3a9b092ff73eaf25310b14:1",
+        "seller:cac4c8e7b1ca6252d8f20b2fc1a2e4af",
+        "order:966062059c3a9b092ff73eaf25310b14",
+        "review:eb06ad48cae0d1bb7854d21d6fdebafc:966062059c3a9b092ff73eaf25310b14",
+        "payment:966062059c3a9b092ff73eaf25310b14:1",
+        "product:6f86e44eb101143f70370ce7530b0c5e",
+        "customer:7a30312430d50a32a7977af30f98100f"
+      ]
+    },
+    {
+      "community_id": 184,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "payment:6751421a5f8978f08dab6b35213d769d:1",
+        "review:8d72bfa6c1ffe202f869290d298f967c:6751421a5f8978f08dab6b35213d769d",
+        "order:6751421a5f8978f08dab6b35213d769d",
+        "order_item:6751421a5f8978f08dab6b35213d769d:1",
+        "customer:807ab8a87b6d20224250b92f71a09f77",
+        "seller:cfa5ab0e4d3fc212fd0b3410e7081c62",
+        "product:f327c74114a7eabe18ba572a0ad10105"
+      ]
+    },
+    {
+      "community_id": 185,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Product": 1,
+        "Order": 1,
+        "Seller": 1,
+        "Review": 1,
+        "OrderItem": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "payment:afdb52c08c5d497fe471069341921788:1",
+        "product:ccf8c7b526eed63003b48fc7825296fe",
+        "order:afdb52c08c5d497fe471069341921788",
+        "seller:f8d5c7085db9a4ad2b8c1ffbeb2798c8",
+        "review:9236bd7a471312096f1bf0d173ec57cc:afdb52c08c5d497fe471069341921788",
+        "order_item:afdb52c08c5d497fe471069341921788:1",
+        "customer:95aa115747c7a62b4e1ea5e9a408660d"
+      ]
+    },
+    {
+      "community_id": 186,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Product": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Review": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "order_item:6380965ea7c07bb8933e9b8b81400705:1",
+        "product:79535f801c489bd33483bf6d67da9a86",
+        "payment:6380965ea7c07bb8933e9b8b81400705:1",
+        "seller:d51e0a403fe2e689ece6c73359d96e12",
+        "customer:ec00ab0303dffd44357edc479d825f63",
+        "review:c885540dc2e37dfb473e8c5a5f04cd07:6380965ea7c07bb8933e9b8b81400705",
+        "order:6380965ea7c07bb8933e9b8b81400705"
+      ]
+    },
+    {
+      "community_id": 187,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Product": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "payment:f21167a5141522821d54a766a2a54ce4:1",
+        "product:eb005badd08b68a6361449b18b6e13bb",
+        "review:21d50742c96c5cc3de645697c7e5d611:f21167a5141522821d54a766a2a54ce4",
+        "customer:b0a36c4a0a2bff86d12b4eeee99bf958",
+        "order:f21167a5141522821d54a766a2a54ce4",
+        "seller:a36b125ac6d5fdbc7f50de85c9157bdc",
+        "order_item:f21167a5141522821d54a766a2a54ce4:1"
+      ]
+    },
+    {
+      "community_id": 188,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Product": 1,
+        "Customer": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:0648c919c26e4ed9eae8879a4c17796e:1",
+        "review:89108dc405cb52d3af2130b200879441:0648c919c26e4ed9eae8879a4c17796e",
+        "payment:0648c919c26e4ed9eae8879a4c17796e:1",
+        "order:0648c919c26e4ed9eae8879a4c17796e",
+        "product:65841ad29fc48cd40902e03da7511e05",
+        "customer:9764b79755f07ae9677fc4e7a6e89507",
+        "seller:8b8cfc8305aa441e4239358c9f6f2485"
+      ]
+    },
+    {
+      "community_id": 189,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Review": 1,
+        "Order": 1,
+        "Customer": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "seller:b8bc237ba3788b23da09c0f1f3a3288c",
+        "review:a8c6c6c67dd0a9d2fe85cc513f175c5c:0c04a8d0583f8011fd121211aac94d05",
+        "order:0c04a8d0583f8011fd121211aac94d05",
+        "customer:6a3593ddb3fa10742d7f50578eb6820a",
+        "order_item:0c04a8d0583f8011fd121211aac94d05:1",
+        "payment:0c04a8d0583f8011fd121211aac94d05:1",
+        "product:4aa6014eceb682077f9dc4bffebc05b0"
+      ]
+    },
+    {
+      "community_id": 190,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Customer": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "payment:0c3a7b14aa5e70ef5991122f6bb552de:1",
+        "customer:1cf722ec2d1f484c35c1ecfe752b263d",
+        "order:0c3a7b14aa5e70ef5991122f6bb552de",
+        "order_item:0c3a7b14aa5e70ef5991122f6bb552de:1",
+        "product:f07ef9dd6e2d9a366ff30a25e210be70",
+        "seller:62c50c1af4dfdc4149d25c5222043d39",
+        "review:3f7b2236d855588e5a74bd3784798639:0c3a7b14aa5e70ef5991122f6bb552de"
+      ]
+    },
+    {
+      "community_id": 191,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "product:553e0e7590d3116a072507a3635d2877",
+        "customer:7ccae4c14b25c44cc60e1d0d6e1268dd",
+        "seller:1c129092bf23f28a5930387c980c0dfc",
+        "review:6e2464be9c15c5bb67c1c33b4edce1be:0ed4f86f537498adc199e28f682e2946",
+        "order:0ed4f86f537498adc199e28f682e2946",
+        "order_item:0ed4f86f537498adc199e28f682e2946:1",
+        "payment:0ed4f86f537498adc199e28f682e2946:1"
+      ]
+    },
+    {
+      "community_id": 192,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Product": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order:2a35865127abce2cb704864522b9710c",
+        "payment:2a35865127abce2cb704864522b9710c:1",
+        "customer:9beff3d24f580da0b790034bf800c976",
+        "seller:95e03ca3d4146e4011985981aeb959b9",
+        "order_item:2a35865127abce2cb704864522b9710c:1",
+        "product:92762f3fd2e9105edc850be0f5b3c51e",
+        "review:ea8ff844359e874a781ce3826f4502ee:2a35865127abce2cb704864522b9710c"
+      ]
+    },
+    {
+      "community_id": 193,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Order": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "product:3eb130ebc817c46e7f7e9c9b00b7f75a",
+        "order_item:2b4ddcfd05002739cb1f110eda444800:1",
+        "review:4ea2627bd2bcd3c681548df18bcb2434:2b4ddcfd05002739cb1f110eda444800",
+        "order:2b4ddcfd05002739cb1f110eda444800",
+        "seller:ca4b77513ac2040591b0d8fae6958380",
+        "payment:2b4ddcfd05002739cb1f110eda444800:1",
+        "customer:20a8ebae8e5faecb3b19e232aa3937fa"
+      ]
+    },
+    {
+      "community_id": 194,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Order": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "seller:7c67e1448b00f6e969d365cea6b010ab",
+        "payment:3c86b0f3acff06bcd6f7c6577ba4bcd3:1",
+        "order_item:3c86b0f3acff06bcd6f7c6577ba4bcd3:1",
+        "order:3c86b0f3acff06bcd6f7c6577ba4bcd3",
+        "review:dc3f63337c30e6be649494b810649ab7:3c86b0f3acff06bcd6f7c6577ba4bcd3",
+        "customer:efdd9e894ef573b7168acb6b0d8a5d1c",
+        "product:2a5806f10d0f00e5ad032dd2e3c8806e"
+      ]
+    },
+    {
+      "community_id": 195,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Product": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order_item:42d79478d8d834670fe17dfe07f5b581:1",
+        "product:36f60d45225e60c7da4558b070ce4b60",
+        "review:8852f22ef5ef657ca61c032f0d177a78:42d79478d8d834670fe17dfe07f5b581",
+        "payment:42d79478d8d834670fe17dfe07f5b581:1",
+        "order:42d79478d8d834670fe17dfe07f5b581",
+        "customer:7f67b155a0f106bbc33e66c52f71db79",
+        "seller:f457c46070d02cadd8a68551231220dd"
+      ]
+    },
+    {
+      "community_id": 196,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Review": 1,
+        "Order": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "customer:a169caa335df070f315a2434fc6f5587",
+        "order_item:4e9ff1cf3de62fe0f78482fb03f190f1:1",
+        "seller:e59aa562b9f8076dd550fcddf0e73491",
+        "product:11250b0d4b709fee92441c5f34122aed",
+        "review:13eccb53f273555e3abeba2fcb5e7c8d:4e9ff1cf3de62fe0f78482fb03f190f1",
+        "order:4e9ff1cf3de62fe0f78482fb03f190f1",
+        "payment:4e9ff1cf3de62fe0f78482fb03f190f1:1"
+      ]
+    },
+    {
+      "community_id": 197,
+      "size": 7,
+      "entity_types": {
+        "Payment": 1,
+        "Product": 1,
+        "Order": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "payment:52255374a680dc42f27d475d23dec0cc:1",
+        "product:7a0f68f9af53c0be1fbb77ab8bc0fffe",
+        "order:52255374a680dc42f27d475d23dec0cc",
+        "seller:218d46b86c1881d022bce9c68a7d4b15",
+        "order_item:52255374a680dc42f27d475d23dec0cc:1",
+        "review:6df65ce1c01343385c8c3b5333e79f6d:52255374a680dc42f27d475d23dec0cc",
+        "customer:caf7dc5f0e2966d341184f771f92fe4e"
+      ]
+    },
+    {
+      "community_id": 198,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Product": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "customer:7f63e5417cd76d48e30a31d9669b04f0",
+        "product:7931ea69470092f7eb4a395d6360c0fe",
+        "payment:58729d1779fe85020c40886d6bb99fa4:1",
+        "order_item:58729d1779fe85020c40886d6bb99fa4:1",
+        "seller:ac3508719a1d8f5b7614b798f70af136",
+        "order:58729d1779fe85020c40886d6bb99fa4",
+        "review:c18026b7b70954bc9a13fbfabd6edbea:58729d1779fe85020c40886d6bb99fa4"
+      ]
+    },
+    {
+      "community_id": 199,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Customer": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "product:059fd0cc43081303f7c0d7770ab53d52",
+        "review:bb804db52f603d45207a92c08e7b95c9:5f416901ed4850dea2341b0c8cf6fde7",
+        "seller:44f091b5abab8018f682fce8124b85e5",
+        "payment:5f416901ed4850dea2341b0c8cf6fde7:1",
+        "order_item:5f416901ed4850dea2341b0c8cf6fde7:1",
+        "customer:9cfe17d7f310c898ff790dc592d005e1",
+        "order:5f416901ed4850dea2341b0c8cf6fde7"
+      ]
+    },
+    {
+      "community_id": 200,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Seller": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Product": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "order:6616b080a04b814ab8245f7d0d386025",
+        "seller:80e6699fe29150b372a0c8a1ebf7dcc8",
+        "customer:57ee2d5f51a310a71492b33966297b9a",
+        "payment:6616b080a04b814ab8245f7d0d386025:1",
+        "review:27e67df41f0271a188bc0ef7f7b90e8f:6616b080a04b814ab8245f7d0d386025",
+        "product:06a47d0ecd4561565deab3dfd7d3c0ff",
+        "order_item:6616b080a04b814ab8245f7d0d386025:1"
+      ]
+    },
+    {
+      "community_id": 201,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Product": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "order:6a2d88acf5b1cffdfb3f75cd47fe3120",
+        "order_item:6a2d88acf5b1cffdfb3f75cd47fe3120:1",
+        "review:873a63d64521aea64601f733942e5a29:6a2d88acf5b1cffdfb3f75cd47fe3120",
+        "product:335cea5bb277be8db0461ab24dea8268",
+        "customer:6c6f5c3edaf3b9c7aa79c83bc6a110ab",
+        "payment:6a2d88acf5b1cffdfb3f75cd47fe3120:1",
+        "seller:bc302730ea8cf49b5c74f579febb5bbf"
+      ]
+    },
+    {
+      "community_id": 202,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Product": 1,
+        "Seller": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order:7344405ad701aae9932fbabba0faa522",
+        "product:00c407e056c74eb8040a1233ca6da16f",
+        "seller:55c26bcb609f480eb7868594245febb5",
+        "order_item:7344405ad701aae9932fbabba0faa522:1",
+        "review:78fd21d8765ac9f7ed3124b3d1674f35:7344405ad701aae9932fbabba0faa522",
+        "customer:5d333f71a8e4d495a82fd170d4fbb455",
+        "payment:7344405ad701aae9932fbabba0faa522:1"
+      ]
+    },
+    {
+      "community_id": 203,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Product": 1,
+        "Order": 1
+      },
+      "sample_entities": [
+        "customer:39819e3fdcb2e08c22f19310ea98a136",
+        "order_item:7e2f198c10c1ac5ad206ebcdb1f18861:1",
+        "payment:7e2f198c10c1ac5ad206ebcdb1f18861:1",
+        "review:c916eb912d982584e90cba98d9dee71a:7e2f198c10c1ac5ad206ebcdb1f18861",
+        "seller:6860153b69cc696d5dcfe1cdaaafcf62",
+        "product:7564c1759c04fc0a38f2aa84f7a370ee",
+        "order:7e2f198c10c1ac5ad206ebcdb1f18861"
+      ]
+    },
+    {
+      "community_id": 204,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Review": 1,
+        "Payment": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "customer:5d5321e98535682e43d2752b3f038f25",
+        "review:eada60766110d984171b1a231c1e3600:93d46ea758b312e44cd1611c3ac69f72",
+        "payment:93d46ea758b312e44cd1611c3ac69f72:1",
+        "order_item:93d46ea758b312e44cd1611c3ac69f72:1",
+        "seller:ec4608a1f76453166bb312b2968aeaf4",
+        "order:93d46ea758b312e44cd1611c3ac69f72",
+        "product:3c5ba90e09547db90868e803d139de30"
+      ]
+    },
+    {
+      "community_id": 205,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Product": 1,
+        "OrderItem": 1,
+        "Seller": 1,
+        "Payment": 1
+      },
+      "sample_entities": [
+        "order:9845d84225d361cb655d4963c6aeaa87",
+        "review:186646cd231f8a88806dd0f9b8a14ae2:9845d84225d361cb655d4963c6aeaa87",
+        "customer:c6cf18b71c8f0e99e92df766996aae66",
+        "product:52c80cedd4e90108bf4fa6a206ef6b03",
+        "order_item:9845d84225d361cb655d4963c6aeaa87:1",
+        "seller:a1043bafd471dff536d0c462352beb48",
+        "payment:9845d84225d361cb655d4963c6aeaa87:1"
+      ]
+    },
+    {
+      "community_id": 206,
+      "size": 7,
+      "entity_types": {
+        "Seller": 1,
+        "OrderItem": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Product": 1
+      },
+      "sample_entities": [
+        "seller:3f995f07c49d0d55a99d5c54957f7d81",
+        "order_item:a062c240bb299fa3f0ce55cf05ec8390:1",
+        "payment:a062c240bb299fa3f0ce55cf05ec8390:1",
+        "order:a062c240bb299fa3f0ce55cf05ec8390",
+        "review:76a05fae43e7c548cf4ab37b2a0e1f07:a062c240bb299fa3f0ce55cf05ec8390",
+        "customer:c305a666dd035c61be69f500d3a2ea36",
+        "product:b75a056d7d03227c3a3b60e9ccf518c9"
+      ]
+    },
+    {
+      "community_id": 207,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Review": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "order:a1d7522558e6fc188998886235fbf164",
+        "customer:ca12a8820b7c20dead023c6604cd8f00",
+        "product:c8e3b23381d275296ec611061b616789",
+        "seller:59fb871bf6f4522a87ba567b42dafecf",
+        "payment:a1d7522558e6fc188998886235fbf164:1",
+        "review:15ae4f8a2f87c78ab766e22d9b929326:a1d7522558e6fc188998886235fbf164",
+        "order_item:a1d7522558e6fc188998886235fbf164:1"
+      ]
+    },
+    {
+      "community_id": 208,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "OrderItem": 1,
+        "Review": 1,
+        "Seller": 1,
+        "Payment": 1,
+        "Order": 1,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "product:8adde8ed66e628e94f29b9832156ab08",
+        "order_item:b3428c9dee69a4b1b8c6cda6055e5874:1",
+        "review:eba57077dd9a42781d27f716be67c381:b3428c9dee69a4b1b8c6cda6055e5874",
+        "seller:d20b021d3efdf267a402c402a48ea64b",
+        "payment:b3428c9dee69a4b1b8c6cda6055e5874:1",
+        "order:b3428c9dee69a4b1b8c6cda6055e5874",
+        "customer:021e1ff95f894f02e2d22bf2b7c96ccc"
+      ]
+    },
+    {
+      "community_id": 209,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Seller": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Customer": 1,
+        "Product": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "order:bddc45d741b0d84cbed088e1f1d47a81",
+        "seller:056b4ada5bbc2c50cc7842547dda6b51",
+        "review:ba19d5031fba3d3d1fa5a7d50b737b4f:bddc45d741b0d84cbed088e1f1d47a81",
+        "payment:bddc45d741b0d84cbed088e1f1d47a81:1",
+        "customer:5684f8bf0ee27f2003ba2380c4ba8b08",
+        "product:5c3aca5c078a343b3b873362e7ac2fcc",
+        "order_item:bddc45d741b0d84cbed088e1f1d47a81:1"
+      ]
+    },
+    {
+      "community_id": 210,
+      "size": 7,
+      "entity_types": {
+        "Product": 1,
+        "Order": 1,
+        "Customer": 1,
+        "Payment": 1,
+        "Seller": 1,
+        "Review": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "product:f09200c710b69c7c562bd3b606eb69c9",
+        "order:d47929036b8c504537b7a458185913da",
+        "customer:ff23e086a2196089e277ca0020ff5ce4",
+        "payment:d47929036b8c504537b7a458185913da:1",
+        "seller:2a7c6c0b0d5efde2bf75ec1e1cec2d41",
+        "review:529eb6c3c797c156e8306c81cdbc0435:d47929036b8c504537b7a458185913da",
+        "order_item:d47929036b8c504537b7a458185913da:1"
+      ]
+    },
+    {
+      "community_id": 211,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Product": 1,
+        "Review": 1,
+        "Payment": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "customer:69ba3a372c54f057939e1d3045d8e653",
+        "product:93bfa65df8dfa699ddfb2693172f6f44",
+        "review:2096cbc5d9109b94efccc8fcde194bc4:d6cae08d072e981cb8ff02592b04985b",
+        "payment:d6cae08d072e981cb8ff02592b04985b:1",
+        "order:d6cae08d072e981cb8ff02592b04985b",
+        "order_item:d6cae08d072e981cb8ff02592b04985b:1",
+        "seller:77530e9772f57a62c906e1c21538ab82"
+      ]
+    },
+    {
+      "community_id": 212,
+      "size": 7,
+      "entity_types": {
+        "OrderItem": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Seller": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "order_item:e26d1ae778f8367c217157a4a2bc7002:1",
+        "customer:8fb4a6f31ae474c757c377a79b2aec17",
+        "product:82c51c3938503a4ddc096fbed86428d6",
+        "seller:cfe94489ddd337d1e29e12f2a7205d10",
+        "order:e26d1ae778f8367c217157a4a2bc7002",
+        "payment:e26d1ae778f8367c217157a4a2bc7002:1",
+        "review:669eb109eeb1d98389a5697625bb2e55:e26d1ae778f8367c217157a4a2bc7002"
+      ]
+    },
+    {
+      "community_id": 213,
+      "size": 7,
+      "entity_types": {
+        "Customer": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Product": 1,
+        "Order": 1,
+        "OrderItem": 1,
+        "Seller": 1
+      },
+      "sample_entities": [
+        "customer:d87a2ee27f9cfac923da7c70a909ec9e",
+        "payment:e979a3bd2f7e22a805e38dd992d5defe:1",
+        "review:cc7f6d522343a049fd1c9ff3ad20b773:e979a3bd2f7e22a805e38dd992d5defe",
+        "product:e50d281842fc4e385e897713deeae9c2",
+        "order:e979a3bd2f7e22a805e38dd992d5defe",
+        "order_item:e979a3bd2f7e22a805e38dd992d5defe:1",
+        "seller:6bd503a8230299c9316fb0f726933927"
+      ]
+    },
+    {
+      "community_id": 214,
+      "size": 7,
+      "entity_types": {
+        "Order": 1,
+        "Payment": 1,
+        "Review": 1,
+        "Customer": 1,
+        "Product": 1,
+        "Seller": 1,
+        "OrderItem": 1
+      },
+      "sample_entities": [
+        "order:ef690426d84aff4f5560cb63d1092557",
+        "payment:ef690426d84aff4f5560cb63d1092557:1",
+        "review:29af1dbf82191f0edfe25f006f7fe2d1:ef690426d84aff4f5560cb63d1092557",
+        "customer:fcf4489206e85420f841813c98df6e33",
+        "product:2b1736cd698222fad698e3c1be9dd4a3",
+        "seller:f12ff17ad8bbf01ec5c33b17e506649b",
+        "order_item:ef690426d84aff4f5560cb63d1092557:1"
+      ]
+    },
+    {
+      "community_id": 215,
+      "size": 5,
+      "entity_types": {
+        "Payment": 1,
+        "Order": 1,
+        "Review": 2,
+        "Customer": 1
+      },
+      "sample_entities": [
+        "payment:02e723e8edb4a123d414f56cc9c4665e:1",
+        "order:02e723e8edb4a123d414f56cc9c4665e",
+        "review:39b4603793c1c7f5f36d809b4a218664:02e723e8edb4a123d414f56cc9c4665e",
+        "customer:6e9f7d9e943f9c0bdea278d9d7a1c9b9",
+        "review:38821b5c496b678cf91acc34892805ad:02e723e8edb4a123d414f56cc9c4665e"
+      ]
+    },
+    {
+      "community_id": 216,
+      "size": 4,
+      "entity_types": {
+        "Customer": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "customer:e4fc1c835dd07f06ef7dacbd5f81fcbe",
+        "order:8d6342c5d498f0042ad00193ce3038c8",
+        "payment:8d6342c5d498f0042ad00193ce3038c8:1",
+        "review:23f2b08af4089f60a578941b79af52c0:8d6342c5d498f0042ad00193ce3038c8"
+      ]
+    },
+    {
+      "community_id": 217,
+      "size": 4,
+      "entity_types": {
+        "Customer": 1,
+        "Order": 1,
+        "Payment": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "customer:0d00d77134cae4c58695086ad8d85100",
+        "order:e04f1da1f48bf2bbffcf57b9824f76e1",
+        "payment:e04f1da1f48bf2bbffcf57b9824f76e1:1",
+        "review:5a4f0fe15c7a914e40cabe9a06d81513:e04f1da1f48bf2bbffcf57b9824f76e1"
+      ]
+    },
+    {
+      "community_id": 218,
+      "size": 4,
+      "entity_types": {
+        "Payment": 1,
+        "Customer": 1,
+        "Order": 1,
+        "Review": 1
+      },
+      "sample_entities": [
+        "payment:5290c34bd38a8a095b885f13958db1e1:1",
+        "customer:92af427e290117f39d9ff908566072e0",
+        "order:5290c34bd38a8a095b885f13958db1e1",
+        "review:3a5a10d592a6e639cdb9330c9e6d2a87:5290c34bd38a8a095b885f13958db1e1"
+      ]
+    }
+  ]
+}

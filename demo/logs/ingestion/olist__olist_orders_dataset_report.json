@@ -1,0 +1,53 @@
+{
+    "metadata": {
+        "dataset_name": "olist__olist_orders_dataset",
+        "row_count": 99441,
+        "column_count": 8,
+        "columns": [
+            "order_id",
+            "customer_id",
+            "order_status",
+            "order_purchase_timestamp",
+            "order_approved_at",
+            "order_delivered_carrier_date",
+            "order_delivered_customer_date",
+            "order_estimated_delivery_date"
+        ],
+        "data_types": {
+            "order_id": "str",
+            "customer_id": "str",
+            "order_status": "str",
+            "order_purchase_timestamp": "str",
+            "order_approved_at": "str",
+            "order_delivered_carrier_date": "str",
+            "order_delivered_customer_date": "str",
+            "order_estimated_delivery_date": "str"
+        },
+        "missing_values": {
+            "order_id": 0,
+            "customer_id": 0,
+            "order_status": 0,
+            "order_purchase_timestamp": 0,
+            "order_approved_at": 160,
+            "order_delivered_carrier_date": 1783,
+            "order_delivered_customer_date": 2965,
+            "order_estimated_delivery_date": 0
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 23012839
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "WARNING",
+        "errors": [],
+        "warnings": [
+            "order_approved_at contains 160 missing values.",
+            "order_delivered_carrier_date contains 1783 missing values.",
+            "order_delivered_customer_date contains 2965 missing values."
+        ],
+        "info": [
+            "Dataset contains 99441 rows and 8 columns.",
+            "Total missing values: 4908"
+        ]
+    }
+}

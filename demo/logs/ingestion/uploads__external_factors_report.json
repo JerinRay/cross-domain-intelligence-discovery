@@ -1,0 +1,52 @@
+{
+    "metadata": {
+        "dataset_name": "uploads__external_factors",
+        "row_count": 50,
+        "column_count": 9,
+        "columns": [
+            "match_id",
+            "weather_condition",
+            "temperature",
+            "travel_distance_km",
+            "social_sentiment_home",
+            "social_sentiment_away",
+            "betting_odds_home",
+            "referee_strictness",
+            "fatigue_diff"
+        ],
+        "data_types": {
+            "match_id": "str",
+            "weather_condition": "str",
+            "temperature": "float64",
+            "travel_distance_km": "int64",
+            "social_sentiment_home": "float64",
+            "social_sentiment_away": "float64",
+            "betting_odds_home": "float64",
+            "referee_strictness": "float64",
+            "fatigue_diff": "float64"
+        },
+        "missing_values": {
+            "match_id": 0,
+            "weather_condition": 0,
+            "temperature": 0,
+            "travel_distance_km": 0,
+            "social_sentiment_home": 0,
+            "social_sentiment_away": 0,
+            "betting_odds_home": 0,
+            "referee_strictness": 0,
+            "fatigue_diff": 0
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 4202
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "CLEAN",
+        "errors": [],
+        "warnings": [],
+        "info": [
+            "Dataset contains 50 rows and 9 columns.",
+            "Total missing values: 0"
+        ]
+    }
+}

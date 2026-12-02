@@ -1,0 +1,183 @@
+{
+  "created_at": "2026-12-02T07:24:57.930269+00:00",
+  "files": [
+    {
+      "path": "logs/pipeline/olist_anomaly_explanations.json",
+      "mb": 0.03
+    },
+    {
+      "path": "logs/pipeline/pipeline_execution_report.json",
+      "mb": 0.01
+    },
+    {
+      "path": "logs/pipeline/pipeline_execution_report.previous.json",
+      "mb": 0.01
+    },
+    {
+      "path": "logs/pipeline/olist_anomaly_investigation.csv",
+      "mb": 0.98
+    },
+    {
+      "path": "logs/pipeline/olist_data_integrity_issues.csv",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/graph_intelligence/graph_adjacency.npz",
+      "mb": 4.01
+    },
+    {
+      "path": "logs/graph_intelligence/graph_customers.parquet",
+      "mb": 6.09
+    },
+    {
+      "path": "logs/graph_intelligence/graph_intelligence.json",
+      "mb": 0.04
+    },
+    {
+      "path": "logs/graph_intelligence/graph_nodes.parquet",
+      "mb": 20.04
+    },
+    {
+      "path": "logs/cross_domain/cross_domain_report_20261202_113729.json",
+      "mb": 0.02
+    },
+    {
+      "path": "logs/evaluation/link_discovery_eval.json",
+      "mb": 0.01
+    },
+    {
+      "path": "logs/evaluation/link_discovery_eval.md",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/customers_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/external_factors_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/loan_eligibility_prediction_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__olist_customers_dataset_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__olist_geolocation_dataset_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__olist_order_items_dataset_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__olist_order_payments_dataset_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__olist_order_reviews_dataset_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__olist_orders_dataset_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__olist_products_dataset_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__olist_sellers_dataset_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/olist__product_category_name_translation_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/uploads__Loan_Eligibility_Prediction_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/ingestion/uploads__external_factors_report.json",
+      "mb": 0.0
+    },
+    {
+      "path": "logs/community_report.json",
+      "mb": 0.15
+    },
+    {
+      "path": "knowledge_base/schema_graph.json",
+      "mb": 0.01
+    },
+    {
+      "path": "knowledge_base/state.json",
+      "mb": 0.03
+    },
+    {
+      "path": "datasets/processed/customers.parquet",
+      "mb": 0.0
+    },
+    {
+      "path": "datasets/processed/new_domain/external_factors.parquet",
+      "mb": 0.01
+    },
+    {
+      "path": "datasets/processed/new_domain/loan_eligibility_prediction.parquet",
+      "mb": 0.02
+    },
+    {
+      "path": "datasets/processed/olist/olist_customers_dataset.parquet",
+      "mb": 6.76
+    },
+    {
+      "path": "datasets/processed/olist/olist_geolocation_dataset.parquet",
+      "mb": 16.58
+    },
+    {
+      "path": "datasets/processed/olist/olist_order_items_dataset.parquet",
+      "mb": 6.3
+    },
+    {
+      "path": "datasets/processed/olist/olist_order_payments_dataset.parquet",
+      "mb": 3.69
+    },
+    {
+      "path": "datasets/processed/olist/olist_order_reviews_dataset.parquet",
+      "mb": 9.25
+    },
+    {
+      "path": "datasets/processed/olist/olist_orders_dataset.parquet",
+      "mb": 10.37
+    },
+    {
+      "path": "datasets/processed/olist/olist_products_dataset.parquet",
+      "mb": 1.36
+    },
+    {
+      "path": "datasets/processed/olist/olist_sellers_dataset.parquet",
+      "mb": 0.13
+    },
+    {
+      "path": "datasets/processed/olist/product_category_name_translation.parquet",
+      "mb": 0.0
+    },
+    {
+      "path": "datasets/processed/uploads/Loan_Eligibility_Prediction.parquet",
+      "mb": 0.02
+    },
+    {
+      "path": "datasets/processed/uploads/external_factors.parquet",
+      "mb": 0.01
+    }
+  ],
+  "skipped_too_large": [
+    {
+      "path": "logs/knowledge_graph_search.sqlite",
+      "mb": 395.5
+    }
+  ]
+}

@@ -10,9 +10,12 @@ Flow for ONE new dataset (nothing already in the graph is recomputed):
   1. ingest + validate + save Parquet
   2. profile columns
   3. compare ONLY the new dataset against each existing dataset (sampled, so RAM stays low)
-  4. store relationship *candidates* (hypotheses, status=pending)
+  4. score every candidate with the semantic link scorer (src/discovery/link_scorer.py):
+     plausible joins -> status=pending (shown for review),
+     likely coincidences (row numbers, small codes, measures ...) -> status=hidden
   5. add Dataset + Column nodes to a schema-level knowledge graph, bump version
-  6. user accepts/rejects candidates -> accepted ones become graph edges (feedback loop)
+  6. user accepts/rejects candidates -> accepted ones become graph edges, and a logistic
+     regression model is retrained on those decisions to re-score everything still open
 
 State lives in knowledge_base/ (state.json + schema_graph.json), so nothing is lost on restart.
 """
@@ -27,6 +30,14 @@ import networkx as nx
 import pandas as pd
 
 from src.discovery.engine import DiscoveryEngine
+from src.discovery.link_scorer import (
+    SUGGEST_THRESHOLD,
+    LinkModel,
+    confidence_label,
+    full_scan_candidates,
+    pair_features,
+    prior_score,
+)
 from src.ingestion.data_loader import SUPPORTED_FORMATS, load_file, save_processed_file
 from src.ingestion.metadata_extractor import (
     extract_metadata,
@@ -60,6 +71,7 @@ class IncrementalUpdater:
         self.state_path = self.state_dir / "state.json"
         self.graph_path = self.state_dir / "schema_graph.json"
         self.state = self._load_state()
+        self.model = LinkModel(self.state_dir / "link_model.json")
 
     # ---------------- persistence ----------------
     def _load_state(self):
@@ -94,6 +106,30 @@ class IncrementalUpdater:
         if len(df) > self.sample_rows:
             df = df.sample(self.sample_rows, random_state=42)
         return df.reset_index(drop=True)
+
+    @staticmethod
+    def _full_column(path, column, cache):
+        """Read ONE column of a processed dataset in full (cheap with Parquet)."""
+        key = (str(path), column)
+        if key not in cache:
+            cache[key] = pd.read_parquet(path, columns=[column])[column]
+        return cache[key]
+
+    def _decided_pairs(self, status):
+        return frozenset((_norm(c["column_a"]), _norm(c["column_b"]))
+                         for c in self.state["candidates"] if c["status"] == status)
+
+    def _score(self, col_a, series_a, col_b, series_b, sampled_overlap=0.0):
+        """Semantic features -> interpretable prior -> (optionally) learned blend."""
+        feats, meta = pair_features(col_a, series_a, col_b, series_b, sampled_overlap,
+                                    self._decided_pairs("accepted"), self._decided_pairs("rejected"))
+        prior, reasons = prior_score(feats, meta)
+        feats["prior"] = prior
+        final, learned = self.model.score(feats, prior)
+        return {"features": feats, "kinds": meta, "prior": prior, "ml_score": learned,
+                "score": final, "reasons": reasons,
+                "status": "pending" if final >= SUGGEST_THRESHOLD else "hidden",
+                "confidence": confidence_label(final)}
 
     def _learned_pairs(self):
         return {
@@ -161,8 +197,8 @@ class IncrementalUpdater:
         new_sample = data.sample(min(len(data), self.sample_rows), random_state=42).reset_index(drop=True) \
             if len(data) > self.sample_rows else data.reset_index(drop=True)
         others = {k: v for k, v in self.existing_datasets().items() if k != name}
-        learned, rejected = self._learned_pairs(), self._rejected_keys()
-        found, failed_pairs = [], []
+        rejected = self._rejected_keys()
+        found, failed_pairs, cache = [], [], {}
         for i, (other_name, other_path) in enumerate(others.items()):
             p(f"Discover ({other_name})", 30 + 50 * (i + 1) / max(1, len(others)))
             try:
@@ -172,19 +208,41 @@ class IncrementalUpdater:
                     key = (name, r["column_a"], other_name, r["column_b"])
                     if key in rejected:
                         continue
-                    boost = 0.1 if (_norm(r["column_a"]), _norm(r["column_b"])) in learned else 0.0
-                    score = round(0.7 * r["overlap_coefficient"] + 0.3 * r["name_similarity"] + boost, 3)
+                    scored = self._score(r["column_a"], data[r["column_a"]], r["column_b"],
+                                         self._full_column(other_path, r["column_b"], cache),
+                                         r["overlap_coefficient"])
                     found.append({
                         "id": uuid.uuid4().hex[:8],
                         "dataset_a": name, "column_a": r["column_a"],
                         "dataset_b": other_name, "column_b": r["column_b"],
                         "relationship_type": r["relationship_type"],
-                        "overlap": r["overlap_coefficient"], "name_similarity": r["name_similarity"],
-                        "confidence": r["confidence"], "score": score,
-                        "learned_boost": boost > 0,
-                        "status": "pending", "created": _now(),
-                        "evidence": (f"value overlap {r['overlap_coefficient']:.0%}, "
-                                     f"name similarity {r['name_similarity']:.0%}, {r['relationship_type']}"),
+                        "overlap": scored["features"]["value_score"], "name_similarity": r["name_similarity"],
+                        "engine_confidence": r["confidence"], "created": _now(),
+                        "learned_boost": bool(scored["features"]["prev_accepted"]),
+                        **scored,
+                        "evidence": (f"value overlap {scored['features']['value_score']:.0%} (full column), "
+                                     f"name similarity {scored['features']['name_score']:.0%}, "
+                                     f"{scored['kinds']['kind_a']} ↔ {scored['kinds']['kind_b']}"),
+                    })
+                # second pass: full-column scan for key-like pairs the sampled engine missed
+                seen = {(f_["column_a"], f_["column_b"]) for f_ in found if f_["dataset_b"] == other_name}
+                for col_a, col_b, _share in full_scan_candidates(
+                        data, other, lambda col: self._full_column(other_path, col, cache), seen):
+                    if (name, col_a, other_name, col_b) in rejected:
+                        continue
+                    scored = self._score(col_a, data[col_a], col_b, self._full_column(other_path, col_b, cache))
+                    found.append({
+                        "id": uuid.uuid4().hex[:8],
+                        "dataset_a": name, "column_a": col_a, "dataset_b": other_name, "column_b": col_b,
+                        "relationship_type": "FULL_COLUMN_SCAN",
+                        "overlap": scored["features"]["value_score"],
+                        "name_similarity": scored["features"]["name_score"],
+                        "engine_confidence": "—", "created": _now(),
+                        "learned_boost": bool(scored["features"]["prev_accepted"]),
+                        **scored,
+                        "evidence": (f"found by full-column scan: {scored['features']['value_score']:.0%} of values match, "
+                                     f"name similarity {scored['features']['name_score']:.0%}, "
+                                     f"{scored['kinds']['kind_a']} ↔ {scored['kinds']['kind_b']}"),
                     })
             except Exception as exc:               # one bad pair must not stop the run
                 failed_pairs.append({"dataset": other_name, "error": str(exc)})
@@ -216,14 +274,19 @@ class IncrementalUpdater:
             "dataset": name, "version": version, "rows": meta["row_count"],
             "columns": meta["column_count"], "quality": validation["quality_status"],
             "warnings": len(validation["warnings"]),
-            "datasets_compared": len(others), "candidates_found": len(found),
+            "datasets_compared": len(others),
+            "candidates_found": sum(c["status"] == "pending" for c in found),
+            "hidden_as_coincidence": sum(c["status"] == "hidden" for c in found),
+            "candidates_total": len(found),
             "high_confidence": sum(c["confidence"] == "HIGH" for c in found),
             "nodes_added": 1 + meta["column_count"], "failed_pairs": failed_pairs,
             "timings": timings, "total_seconds": round(time.time() - t0, 2),
             "profile": profile,
         }
         self.state["history"].append({"version": version, "time": _now(), "event": "DATASET_ADDED",
-                                      "dataset": name, "candidates": len(found),
+                                      "dataset": name,
+                                      "candidates": sum(c["status"] == "pending" for c in found),
+                                      "hidden": sum(c["status"] == "hidden" for c in found),
                                       "evolution": evolver.get_evolution_summary()})
         self._save_state()
         p("Done", 100)
@@ -256,7 +319,70 @@ class IncrementalUpdater:
         self.state["history"].append({"version": self.state["version"], "time": _now(),
                                       "event": "LINK_ACCEPTED" if accept else "LINK_REJECTED",
                                       "candidate": candidate_id})
+        self.retrain()
         self._save_state()
+
+    # ---------------- learning ----------------
+    def retrain(self):
+        """Refit the link model on all decisions and re-score every open candidate."""
+        self.model.fit(self.state["candidates"])
+        accepted, rejected = self._decided_pairs("accepted"), self._decided_pairs("rejected")
+        moved = 0
+        for c in self.state["candidates"]:
+            if c["status"] not in ("pending", "hidden") or not c.get("features"):
+                continue
+            f = dict(c["features"])
+            pair = (_norm(c["column_a"]), _norm(c["column_b"]))
+            f["prev_accepted"] = 1.0 if pair in accepted else 0.0
+            f["prev_rejected"] = 1.0 if pair in rejected else 0.0
+            prior, reasons = prior_score(f, c.get("kinds"))
+            f["prior"] = prior
+            final, learned = self.model.score(f, prior)
+            new_status = "pending" if final >= SUGGEST_THRESHOLD else "hidden"
+            if c.get("restored"):                       # the user asked to see it: keep it visible
+                new_status = "pending"
+            if new_status != c["status"]:
+                moved += 1
+                reasons = reasons + ["moved by what the model learned from your decisions"]
+            c.update({"features": f, "prior": prior, "ml_score": learned, "score": final,
+                      "reasons": reasons, "status": new_status, "confidence": confidence_label(final)})
+        return moved
+
+    def restore(self, candidate_id):
+        """Show a hidden candidate for review anyway."""
+        cand = next((c for c in self.state["candidates"] if c["id"] == candidate_id), None)
+        if cand is None:
+            raise ValueError("Unknown candidate")
+        cand["status"], cand["restored"] = "pending", True
+        self._save_state()
+
+    def upgrade_candidates(self):
+        """Score candidates created before the link scorer existed (they have no features)."""
+        old = [c for c in self.state["candidates"] if c["status"] in ("pending", "hidden") and not c.get("features")]
+        if not old:
+            return 0
+        existing, cache, done = self.existing_datasets(), {}, 0
+        for c in old:
+            try:
+                path_a = self.state["datasets"].get(c["dataset_a"], {}).get("path") or existing.get(c["dataset_a"])
+                path_b = self.state["datasets"].get(c["dataset_b"], {}).get("path") or existing.get(c["dataset_b"])
+                scored = self._score(c["column_a"], self._full_column(path_a, c["column_a"], cache),
+                                     c["column_b"], self._full_column(path_b, c["column_b"], cache),
+                                     c.get("overlap", 0.0))
+                c.setdefault("engine_confidence", c.get("confidence"))
+                c.update({**scored, "overlap": scored["features"]["value_score"]})
+                done += 1
+            except Exception:                          # missing file etc.: leave it as it was
+                continue
+        self._save_state()
+        return done
+
+    def model_info(self):
+        labelled = sum(c["status"] in ("accepted", "rejected") and bool(c.get("features"))
+                       for c in self.state["candidates"])
+        return {"active": self.model.active, "params": self.model.params, "labels": labelled,
+                "needed": max(0, LinkModel.MIN_LABELS - labelled), "weight": self.model.weight(),
+                "top_weights": self.model.top_weights()}
 
     # ---------------- rollback ----------------
     def rollback_dataset(self, name):
@@ -285,6 +411,7 @@ class IncrementalUpdater:
             "version": self.state["version"],
             "uploaded_datasets": len(self.state["datasets"]),
             "pending": sum(c["status"] == "pending" for c in cands),
+            "hidden": sum(c["status"] == "hidden" for c in cands),
             "accepted": sum(c["status"] == "accepted" for c in cands),
             "rejected": sum(c["status"] == "rejected" for c in cands),
             "graph_nodes": g.number_of_nodes(), "graph_edges": g.number_of_edges(),

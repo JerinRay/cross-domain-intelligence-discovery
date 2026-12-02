@@ -1,0 +1,42 @@
+{
+    "metadata": {
+        "dataset_name": "olist__olist_geolocation_dataset",
+        "row_count": 1000163,
+        "column_count": 5,
+        "columns": [
+            "geolocation_zip_code_prefix",
+            "geolocation_lat",
+            "geolocation_lng",
+            "geolocation_city",
+            "geolocation_state"
+        ],
+        "data_types": {
+            "geolocation_zip_code_prefix": "int64",
+            "geolocation_lat": "float64",
+            "geolocation_lng": "float64",
+            "geolocation_city": "str",
+            "geolocation_state": "str"
+        },
+        "missing_values": {
+            "geolocation_zip_code_prefix": 0,
+            "geolocation_lat": 0,
+            "geolocation_lng": 0,
+            "geolocation_city": 0,
+            "geolocation_state": 0
+        },
+        "duplicate_rows": 261831,
+        "memory_usage_bytes": 52557181
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "WARNING",
+        "errors": [],
+        "warnings": [
+            "261831 duplicate rows detected."
+        ],
+        "info": [
+            "Dataset contains 1000163 rows and 5 columns.",
+            "Total missing values: 0"
+        ]
+    }
+}

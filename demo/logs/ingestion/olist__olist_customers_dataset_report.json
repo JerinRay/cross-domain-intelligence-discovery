@@ -1,0 +1,40 @@
+{
+    "metadata": {
+        "dataset_name": "olist__olist_customers_dataset",
+        "row_count": 99441,
+        "column_count": 5,
+        "columns": [
+            "customer_id",
+            "customer_unique_id",
+            "customer_zip_code_prefix",
+            "customer_city",
+            "customer_state"
+        ],
+        "data_types": {
+            "customer_id": "str",
+            "customer_unique_id": "str",
+            "customer_zip_code_prefix": "int64",
+            "customer_city": "str",
+            "customer_state": "str"
+        },
+        "missing_values": {
+            "customer_id": 0,
+            "customer_unique_id": 0,
+            "customer_zip_code_prefix": 0,
+            "customer_city": 0,
+            "customer_state": 0
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 11569542
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "CLEAN",
+        "errors": [],
+        "warnings": [],
+        "info": [
+            "Dataset contains 99441 rows and 5 columns.",
+            "Total missing values: 0"
+        ]
+    }
+}

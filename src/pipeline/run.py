@@ -15,6 +15,7 @@ from src.discovery.olist_datasets import load_scan_frames
 from src.anomaly_detection.feature_builder import EcommerceFeatureBuilder
 from src.anomaly_detection.isolation_forest_detector import IsolationForestDetector
 from src.anomaly_detection.anomaly_investigator import AnomalyInvestigator
+from src.anomaly_detection.anomaly_reasons import explain_and_save
 
 from src.nlp.text_preprocessor import TextPreprocessor
 
@@ -22,6 +23,7 @@ from src.knowledge_graph.olist_graph_loader import OlistGraphLoader
 from src.knowledge_graph.graph_validator import KnowledgeGraphValidator
 from src.knowledge_graph.graph_exporter import KnowledgeGraphExporter
 from src.knowledge_graph.search_index import KnowledgeGraphSearchIndex
+from src.knowledge_graph.graph_intelligence import build_and_save as build_graph_intelligence
 
 
 # --------------------------------------------------
@@ -229,6 +231,15 @@ def main():
             output_path=str(output_path)
         )
 
+        # plain-language reason for every flagged order + data-integrity rules
+        _, explanations = explain_and_save(
+            investigation,
+            features,
+            csv_path=output_path,
+            summary_path=PIPELINE_LOG_DIR / "olist_anomaly_explanations.json",
+            original=orders
+        )
+
         return {
             "dataset": "olist_orders",
             "total_records": len(orders),
@@ -238,7 +249,10 @@ def main():
             "normal_count": detection_report["normal_count"],
             "method": detection_report["method"],
             "interpretation": detection_report["interpretation"],
-            "output": str(saved_path)
+            "output": str(saved_path),
+            "anomaly_types": explanations["types"],
+            "data_integrity_issues": explanations.get("integrity", {}).get("issues", 0),
+            "explanations": str(PIPELINE_LOG_DIR / "olist_anomaly_explanations.json")
         }
 
     pipeline.execute_stage(
@@ -399,11 +413,26 @@ def main():
         print("-" * 50)
         print(search_index_result)
 
+        # --------------------------------------------------
+        # GRAPH INTELLIGENCE: influence, seller risk, path finder
+        # --------------------------------------------------
+
+        intelligence = build_graph_intelligence(
+            PROCESSED_DIR,
+            LOG_DIR / "graph_intelligence",
+            PIPELINE_LOG_DIR / "olist_anomaly_investigation.csv"
+        ).summary
+
         return {
             "graph_summary": graph_summary,
             "validation": validation,
             "graph_export_path": str(exported_path),
-            "search_index": search_index_result
+            "search_index": search_index_result,
+            "graph_intelligence": {
+                "risk_counts": intelligence["risk_counts"],
+                "top_seller": (intelligence["top_sellers"] or [{}])[0].get("id"),
+                "output": str(LOG_DIR / "graph_intelligence")
+            }
         }
 
     pipeline.execute_stage(

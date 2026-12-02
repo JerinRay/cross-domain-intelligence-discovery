@@ -1,0 +1,31 @@
+{
+    "metadata": {
+        "dataset_name": "olist__product_category_name_translation",
+        "row_count": 71,
+        "column_count": 2,
+        "columns": [
+            "product_category_name",
+            "product_category_name_english"
+        ],
+        "data_types": {
+            "product_category_name": "str",
+            "product_category_name_english": "str"
+        },
+        "missing_values": {
+            "product_category_name": 0,
+            "product_category_name_english": 0
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 3614
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "CLEAN",
+        "errors": [],
+        "warnings": [],
+        "info": [
+            "Dataset contains 71 rows and 2 columns.",
+            "Total missing values: 0"
+        ]
+    }
+}

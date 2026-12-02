@@ -22,16 +22,16 @@ env/
 # Operating system
 .DS_Store
 
-# Logs and pipeline outputs
-logs/
+# Logs and pipeline outputs (the demo/ snapshot is committed on purpose)
+/logs/
 *.log
 
 # Temporary files
 *.tmp
 
 # Data (download the Olist dataset into datasets/raw/olist/ - see README)
-datasets/raw/
-datasets/processed/
+/datasets/raw/
+/datasets/processed/
 
 # Runtime state of the self-evolving graph (uploads, link decisions)
-knowledge_base/
+/knowledge_base/

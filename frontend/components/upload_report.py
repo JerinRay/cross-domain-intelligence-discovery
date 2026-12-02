@@ -214,37 +214,38 @@ def render_upload_report(up, name, diff=None):
 
     # ---------------- 6. links ----------------
     st.markdown('<div class="ur-h"><span>⛓</span> Links found to existing data</div>', unsafe_allow_html=True)
-    cands = sorted((c for c in up.state["candidates"] if c["dataset_a"] == name), key=lambda c: -c["score"])
-    if cands:
-        def _row_number_like(col):
-            s_ = frame[col].dropna() if col in frame.columns else pd.Series(dtype=float)
-            if s_.empty or not pd.api.types.is_integer_dtype(s_) or not s_.is_unique:
-                return False
-            return int(s_.max()) - int(s_.min()) + 1 == len(s_)      # 1, 2, 3, ... with no gaps
+    cands = sorted((c for c in up.state["candidates"] if c["dataset_a"] == name), key=lambda c: -c.get("score", 0))
+    shown = [c for c in cands if c["status"] != "hidden"]
+    hidden = [c for c in cands if c["status"] == "hidden"]
 
-        def _note(c):
-            if _row_number_like(c["column_a"]):
-                return "row numbers (1, 2, 3…): matches any numbered table, likely chance"
-            if c["name_similarity"] < 0.5:
-                return "names differ: may be chance"
-            return ""
-
-        likely_noise = sum(bool(_note(c)) for c in cands)
-        table = pd.DataFrame([{
+    def _row(c):
+        return {
             "this column": c["column_a"], "links to": f'{c["dataset_b"]}.{c["column_b"]}',
-            "confidence": c["confidence"], "value overlap": f'{c["overlap"]:.0%}',
-            "name similarity": f'{c["name_similarity"]:.0%}', "status": c["status"],
-            "note": _note(c),
-        } for c in cands])
-        st.dataframe(table, width="stretch", hide_index=True)
-        msg = f"{len(cands)} candidate link(s). Accept or reject them in the **Review links** tab."
-        if likely_noise:
-            msg += (f" {likely_noise} look like coincidences (see the note column): small numbers, codes or row "
-                    "numbers often match unrelated tables, e.g. Dependents 0–3 matching instalment counts. "
-                    "Rejecting them teaches the framework not to suggest them again.")
-        st.info(msg)
-    else:
+            "score": round(float(c.get("score", 0)), 2), "confidence": c.get("confidence", "—"),
+            "value match": f'{c.get("overlap", 0):.0%}',
+            "data kinds": (f'{c["kinds"]["kind_a"]} ↔ {c["kinds"]["kind_b"]}' if c.get("kinds") else "—"),
+            "status": c["status"], "why": "; ".join(c.get("reasons", [])[:2]),
+        }
+
+    if not cands:
         st.success("No links to the existing datasets were found. This data looks unrelated to what is already in the graph.")
+    else:
+        st.markdown('<div class="ur-cards">' + "".join([
+            _card("Pairs checked", len(cands)),
+            _card("Suggested as real links", len(shown), "ok" if shown else ""),
+            _card("Hidden as coincidences", len(hidden), "warn" if hidden else ""),
+        ]) + "</div>", unsafe_allow_html=True)
+        if shown:
+            st.dataframe(pd.DataFrame([_row(c) for c in shown]), width="stretch", hide_index=True)
+            st.info("Accept or reject these in the **Review links** tab. Each decision retrains the link model.")
+        else:
+            st.success("Nothing here looks like a real join to the existing data, so nothing was suggested.")
+        if hidden:
+            with st.expander(f"Hidden as likely coincidences ({len(hidden)}): see why"):
+                st.caption("Values matched, but the semantic scorer judged them implausible as joins (row numbers, "
+                           "small codes, measurements, different kinds of data …). You can still review any of them "
+                           "from the Review links tab.")
+                st.dataframe(pd.DataFrame([_row(c) for c in hidden]), width="stretch", hide_index=True)
 
     # ---------------- 7. graph change ----------------
     st.markdown('<div class="ur-h"><span>✣</span> What changed in the knowledge graph</div>', unsafe_allow_html=True)

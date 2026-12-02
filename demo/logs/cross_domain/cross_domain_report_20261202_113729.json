@@ -1,0 +1,474 @@
+{
+    "engine": "Cross-Domain Pattern Discovery Engine",
+    "generated_at": "2026-12-02T06:07:29.380574+00:00",
+    "status": "SUCCESS",
+    "dataset_count": 7,
+    "dataset_names": [
+        "customers",
+        "order_items",
+        "orders",
+        "payments",
+        "products",
+        "reviews",
+        "sellers"
+    ],
+    "dataset_pair_count": 21,
+    "connected_dataset_pair_count": 10,
+    "total_relationship_candidates": 24,
+    "confidence_summary": {
+        "HIGH": 1,
+        "MEDIUM": 15,
+        "LOW": 8
+    },
+    "dataset_pair_analysis": [
+        {
+            "dataset_a": "customers",
+            "dataset_b": "order_items",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "customers",
+            "dataset_b": "orders",
+            "candidate_count": 1,
+            "relationships": [
+                {
+                    "dataset_a": "customers",
+                    "dataset_b": "orders",
+                    "column_a": "customer_id",
+                    "column_b": "customer_id",
+                    "relationship_type": "ONE_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.03,
+                    "uniqueness_ratio_a": 1.0,
+                    "uniqueness_ratio_b": 1.0,
+                    "confidence": "LOW",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "customers",
+            "dataset_b": "payments",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "customers",
+            "dataset_b": "products",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "customers",
+            "dataset_b": "reviews",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "customers",
+            "dataset_b": "sellers",
+            "candidate_count": 3,
+            "relationships": [
+                {
+                    "dataset_a": "customers",
+                    "dataset_b": "sellers",
+                    "column_a": "customer_state",
+                    "column_b": "seller_state",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.667,
+                    "overlap_coefficient": 1.0,
+                    "uniqueness_ratio_a": 0.0054,
+                    "uniqueness_ratio_b": 0.0074,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "customers",
+                    "dataset_b": "sellers",
+                    "column_a": "customer_city",
+                    "column_b": "seller_city",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.636,
+                    "overlap_coefficient": 0.539,
+                    "uniqueness_ratio_a": 0.2182,
+                    "uniqueness_ratio_b": 0.1974,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "customers",
+                    "dataset_b": "sellers",
+                    "column_a": "customer_zip_code_prefix",
+                    "column_b": "seller_zip_code_prefix",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.8,
+                    "overlap_coefficient": 0.2784,
+                    "uniqueness_ratio_a": 0.7424,
+                    "uniqueness_ratio_b": 0.7257,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "order_items",
+            "dataset_b": "orders",
+            "candidate_count": 1,
+            "relationships": [
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "orders",
+                    "column_a": "order_id",
+                    "column_b": "order_id",
+                    "relationship_type": "ONE_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.0265,
+                    "uniqueness_ratio_a": 0.9922,
+                    "uniqueness_ratio_b": 1.0,
+                    "confidence": "LOW",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "order_items",
+            "dataset_b": "payments",
+            "candidate_count": 4,
+            "relationships": [
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "payments",
+                    "column_a": "order_item_id",
+                    "column_b": "payment_installments",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.267,
+                    "overlap_coefficient": 0.8889,
+                    "uniqueness_ratio_a": 0.0022,
+                    "uniqueness_ratio_b": 0.0034,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "payments",
+                    "column_a": "order_item_id",
+                    "column_b": "payment_sequential",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.143,
+                    "overlap_coefficient": 0.8889,
+                    "uniqueness_ratio_a": 0.0022,
+                    "uniqueness_ratio_b": 0.003,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "payments",
+                    "column_a": "freight_value",
+                    "column_b": "payment_value",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.583,
+                    "overlap_coefficient": 0.0763,
+                    "uniqueness_ratio_a": 0.3822,
+                    "uniqueness_ratio_b": 0.8,
+                    "confidence": "LOW",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "payments",
+                    "column_a": "order_id",
+                    "column_b": "order_id",
+                    "relationship_type": "ONE_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.0315,
+                    "uniqueness_ratio_a": 0.9922,
+                    "uniqueness_ratio_b": 0.9952,
+                    "confidence": "LOW",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "order_items",
+            "dataset_b": "products",
+            "candidate_count": 6,
+            "relationships": [
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "products",
+                    "column_a": "price",
+                    "column_b": "product_name_lenght",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.364,
+                    "overlap_coefficient": 0.9074,
+                    "uniqueness_ratio_a": 0.2646,
+                    "uniqueness_ratio_b": 0.0116,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "products",
+                    "column_a": "price",
+                    "column_b": "product_width_cm",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.421,
+                    "overlap_coefficient": 0.8806,
+                    "uniqueness_ratio_a": 0.2646,
+                    "uniqueness_ratio_b": 0.0148,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "products",
+                    "column_a": "price",
+                    "column_b": "product_length_cm",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.4,
+                    "overlap_coefficient": 0.8488,
+                    "uniqueness_ratio_a": 0.2646,
+                    "uniqueness_ratio_b": 0.0176,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "products",
+                    "column_a": "price",
+                    "column_b": "product_height_cm",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.4,
+                    "overlap_coefficient": 0.8442,
+                    "uniqueness_ratio_a": 0.2646,
+                    "uniqueness_ratio_b": 0.017,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "products",
+                    "column_a": "price",
+                    "column_b": "product_photos_qty",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.286,
+                    "overlap_coefficient": 0.6154,
+                    "uniqueness_ratio_a": 0.2646,
+                    "uniqueness_ratio_b": 0.0026,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "products",
+                    "column_a": "product_id",
+                    "column_b": "product_id",
+                    "relationship_type": "MANY_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.1016,
+                    "uniqueness_ratio_a": 0.7522,
+                    "uniqueness_ratio_b": 1.0,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "order_items",
+            "dataset_b": "reviews",
+            "candidate_count": 2,
+            "relationships": [
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "reviews",
+                    "column_a": "order_item_id",
+                    "column_b": "review_score",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.273,
+                    "overlap_coefficient": 1.0,
+                    "uniqueness_ratio_a": 0.0022,
+                    "uniqueness_ratio_b": 0.001,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "reviews",
+                    "column_a": "order_id",
+                    "column_b": "order_id",
+                    "relationship_type": "ONE_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.0291,
+                    "uniqueness_ratio_a": 0.9922,
+                    "uniqueness_ratio_b": 1.0,
+                    "confidence": "LOW",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "order_items",
+            "dataset_b": "sellers",
+            "candidate_count": 1,
+            "relationships": [
+                {
+                    "dataset_a": "order_items",
+                    "dataset_b": "sellers",
+                    "column_a": "seller_id",
+                    "column_b": "seller_id",
+                    "relationship_type": "MANY_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.961,
+                    "uniqueness_ratio_a": 0.2442,
+                    "uniqueness_ratio_b": 1.0,
+                    "confidence": "HIGH",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "orders",
+            "dataset_b": "payments",
+            "candidate_count": 1,
+            "relationships": [
+                {
+                    "dataset_a": "orders",
+                    "dataset_b": "payments",
+                    "column_a": "order_id",
+                    "column_b": "order_id",
+                    "relationship_type": "ONE_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.0325,
+                    "uniqueness_ratio_a": 1.0,
+                    "uniqueness_ratio_b": 0.9952,
+                    "confidence": "LOW",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "orders",
+            "dataset_b": "products",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "orders",
+            "dataset_b": "reviews",
+            "candidate_count": 2,
+            "relationships": [
+                {
+                    "dataset_a": "orders",
+                    "dataset_b": "reviews",
+                    "column_a": "order_estimated_delivery_date",
+                    "column_b": "review_creation_date",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.364,
+                    "overlap_coefficient": 0.7722,
+                    "uniqueness_ratio_a": 0.0816,
+                    "uniqueness_ratio_b": 0.1038,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "orders",
+                    "dataset_b": "reviews",
+                    "column_a": "order_id",
+                    "column_b": "order_id",
+                    "relationship_type": "ONE_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.0267,
+                    "uniqueness_ratio_a": 1.0,
+                    "uniqueness_ratio_b": 1.0,
+                    "confidence": "LOW",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "orders",
+            "dataset_b": "sellers",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "payments",
+            "dataset_b": "products",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "payments",
+            "dataset_b": "reviews",
+            "candidate_count": 3,
+            "relationships": [
+                {
+                    "dataset_a": "payments",
+                    "dataset_b": "reviews",
+                    "column_a": "payment_installments",
+                    "column_b": "review_score",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.267,
+                    "overlap_coefficient": 1.0,
+                    "uniqueness_ratio_a": 0.0034,
+                    "uniqueness_ratio_b": 0.001,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "payments",
+                    "dataset_b": "reviews",
+                    "column_a": "payment_sequential",
+                    "column_b": "review_score",
+                    "relationship_type": "MANY_TO_MANY",
+                    "name_similarity": 0.214,
+                    "overlap_coefficient": 1.0,
+                    "uniqueness_ratio_a": 0.003,
+                    "uniqueness_ratio_b": 0.001,
+                    "confidence": "MEDIUM",
+                    "validation_status": "UNVERIFIED"
+                },
+                {
+                    "dataset_a": "payments",
+                    "dataset_b": "reviews",
+                    "column_a": "order_id",
+                    "column_b": "order_id",
+                    "relationship_type": "ONE_TO_ONE",
+                    "name_similarity": 1.0,
+                    "overlap_coefficient": 0.0355,
+                    "uniqueness_ratio_a": 0.9952,
+                    "uniqueness_ratio_b": 1.0,
+                    "confidence": "LOW",
+                    "validation_status": "UNVERIFIED"
+                }
+            ]
+        },
+        {
+            "dataset_a": "payments",
+            "dataset_b": "sellers",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "products",
+            "dataset_b": "reviews",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "products",
+            "dataset_b": "sellers",
+            "candidate_count": 0,
+            "relationships": []
+        },
+        {
+            "dataset_a": "reviews",
+            "dataset_b": "sellers",
+            "candidate_count": 0,
+            "relationships": []
+        }
+    ],
+    "disclaimer": "Relationships are discovery hypotheses based on sampled value overlap, column-name similarity and uniqueness. They are not verified joins or evidence of causation."
+}

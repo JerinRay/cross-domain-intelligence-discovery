@@ -1,0 +1,1461 @@
+{
+  "generated_at": "2026-12-02T06:58:09.360847+00:00",
+  "nodes": 550688,
+  "edges": 640501,
+  "nodes_by_type": {
+    "OrderItem": 112650,
+    "Payment": 103886,
+    "Customer": 99441,
+    "Order": 99441,
+    "Review": 99224,
+    "Product": 32951,
+    "Seller": 3095
+  },
+  "baseline": {
+    "late_rate": 0.08112898544715784,
+    "review": 4.0867934152875325,
+    "flagged_rate": 0.020001810118562766,
+    "repeat_customers": 2997,
+    "customers": 96096
+  },
+  "top_sellers": [
+    {
+      "id": "6560211a19b47992c3666cc44a7e94c0",
+      "influence_score": 100.0,
+      "orders": 1854,
+      "revenue": 151265.77,
+      "customers": 1824,
+      "products": 256,
+      "review": 3.9358,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "4a3ca9315b744ce9f8e9374361493884",
+      "influence_score": 99.6,
+      "orders": 1806,
+      "revenue": 235539.96,
+      "customers": 1792,
+      "products": 399,
+      "review": 3.8277,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "1f50f920176fa81dab994f9023523100",
+      "influence_score": 86.3,
+      "orders": 1404,
+      "revenue": 142104.98,
+      "customers": 1388,
+      "products": 23,
+      "review": 4.133,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "cc419e0650a3c5ba77189a1882b7556a",
+      "influence_score": 85.6,
+      "orders": 1706,
+      "revenue": 129957.41,
+      "customers": 1657,
+      "products": 37,
+      "review": 4.0741,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "da8622b14eb17ae2831f4ac5b9dab84a",
+      "influence_score": 75.3,
+      "orders": 1314,
+      "revenue": 185192.32,
+      "customers": 1275,
+      "products": 222,
+      "review": 4.1735,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "955fee9216a65b617aa5c0531780ce60",
+      "influence_score": 71.3,
+      "orders": 1287,
+      "revenue": 160602.68,
+      "customers": 1282,
+      "products": 104,
+      "review": 4.1574,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "1025f0e2d44d7041d6cf58b6550e0bfa",
+      "influence_score": 64.1,
+      "orders": 915,
+      "revenue": 172860.69,
+      "customers": 899,
+      "products": 154,
+      "review": 3.9923,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "7c67e1448b00f6e969d365cea6b010ab",
+      "influence_score": 63.4,
+      "orders": 982,
+      "revenue": 239536.44,
+      "customers": 971,
+      "products": 198,
+      "review": 3.4862,
+      "state": "SP",
+      "risk_level": "Medium"
+    },
+    {
+      "id": "ea8482cd71df3c1969d7b9473ff13abc",
+      "influence_score": 60.6,
+      "orders": 1146,
+      "revenue": 54722.29,
+      "customers": 1133,
+      "products": 220,
+      "review": 3.9965,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "7a67c85e85bb2ce8582c35f2203ad736",
+      "influence_score": 58.7,
+      "orders": 1160,
+      "revenue": 162648.38,
+      "customers": 1155,
+      "products": 149,
+      "review": 4.2437,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "3d871de0142ce09b7081e2b9d1733cb1",
+      "influence_score": 57.7,
+      "orders": 1080,
+      "revenue": 117347.71,
+      "customers": 1074,
+      "products": 202,
+      "review": 4.1525,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "4869f7a5dfa277a7dca6462dcf3b52b2",
+      "influence_score": 56.8,
+      "orders": 1132,
+      "revenue": 249640.7,
+      "customers": 1124,
+      "products": 95,
+      "review": 4.1335,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "8b321bb669392f5163d04c59e235e066",
+      "influence_score": 49.9,
+      "orders": 943,
+      "revenue": 31692.05,
+      "customers": 938,
+      "products": 104,
+      "review": 4.0745,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "cca3071e3e9bb7d12640c9fbe2301306",
+      "influence_score": 43.5,
+      "orders": 712,
+      "revenue": 78381.29,
+      "customers": 700,
+      "products": 322,
+      "review": 3.845,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "620c87c171fb2a6dd6e8bb4dec959fc6",
+      "influence_score": 39.7,
+      "orders": 740,
+      "revenue": 128909.71,
+      "customers": 726,
+      "products": 129,
+      "review": 4.251,
+      "state": "RJ",
+      "risk_level": "Low"
+    },
+    {
+      "id": "e9779976487b77c6d4ac45f75ec7afe9",
+      "influence_score": 36.9,
+      "orders": 657,
+      "revenue": 53302.66,
+      "customers": 644,
+      "products": 133,
+      "review": 4.2159,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "a1043bafd471dff536d0c462352beb48",
+      "influence_score": 36.7,
+      "orders": 718,
+      "revenue": 133745.25,
+      "customers": 714,
+      "products": 6,
+      "review": 4.2224,
+      "state": "MG",
+      "risk_level": "Low"
+    },
+    {
+      "id": "f8db351d8c4c4c22c6835c19a46f01b0",
+      "influence_score": 36.5,
+      "orders": 667,
+      "revenue": 63079.8,
+      "customers": 664,
+      "products": 146,
+      "review": 4.2398,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "fa1c13f2614d7b5c4749cbc52fecda94",
+      "influence_score": 32.4,
+      "orders": 585,
+      "revenue": 204084.73,
+      "customers": 581,
+      "products": 289,
+      "review": 4.3391,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "d91fb3b7d041e83b64a00a3edfb37e4f",
+      "influence_score": 30.9,
+      "orders": 535,
+      "revenue": 50180.51,
+      "customers": 491,
+      "products": 315,
+      "review": 4.091,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "d2374cbcbb3ca4ab1086534108cc3ab7",
+      "influence_score": 30.7,
+      "orders": 524,
+      "revenue": 30817.8,
+      "customers": 509,
+      "products": 111,
+      "review": 3.7645,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "391fc6631aebcf3004804e51b40bcf1e",
+      "influence_score": 30.5,
+      "orders": 526,
+      "revenue": 50142.83,
+      "customers": 523,
+      "products": 131,
+      "review": 4.0354,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "46dc3b2cc0980fb8ec44634e21d2718e",
+      "influence_score": 28.8,
+      "orders": 521,
+      "revenue": 139909.69,
+      "customers": 521,
+      "products": 189,
+      "review": 4.1942,
+      "state": "RJ",
+      "risk_level": "Low"
+    },
+    {
+      "id": "7d13fca15225358621be4086e1eb0964",
+      "influence_score": 28.3,
+      "orders": 565,
+      "revenue": 122261.02,
+      "customers": 564,
+      "products": 57,
+      "review": 4.025,
+      "state": "SP",
+      "risk_level": "Low"
+    },
+    {
+      "id": "128639473a139ac0f3e5f5ade55873a5",
+      "influence_score": 27.8,
+      "orders": 533,
+      "revenue": 21694.45,
+      "customers": 532,
+      "products": 66,
+      "review": 4.186,
+      "state": "PR",
+      "risk_level": "Low"
+    }
+  ],
+  "top_sellers_by_revenue": [
+    {
+      "id": "4869f7a5dfa277a7dca6462dcf3b52b2",
+      "revenue": 249640.7,
+      "orders": 1132,
+      "influence_score": 56.8
+    },
+    {
+      "id": "7c67e1448b00f6e969d365cea6b010ab",
+      "revenue": 239536.44,
+      "orders": 982,
+      "influence_score": 63.4
+    },
+    {
+      "id": "53243585a1d6dc2643021fd1853d8905",
+      "revenue": 235856.68,
+      "orders": 358,
+      "influence_score": 19.5
+    },
+    {
+      "id": "4a3ca9315b744ce9f8e9374361493884",
+      "revenue": 235539.96,
+      "orders": 1806,
+      "influence_score": 99.6
+    },
+    {
+      "id": "fa1c13f2614d7b5c4749cbc52fecda94",
+      "revenue": 204084.73,
+      "orders": 585,
+      "influence_score": 32.4
+    },
+    {
+      "id": "da8622b14eb17ae2831f4ac5b9dab84a",
+      "revenue": 185192.32,
+      "orders": 1314,
+      "influence_score": 75.3
+    },
+    {
+      "id": "7e93a43ef30c4f03f38b393420bc753a",
+      "revenue": 182754.05,
+      "orders": 336,
+      "influence_score": 18.7
+    },
+    {
+      "id": "1025f0e2d44d7041d6cf58b6550e0bfa",
+      "revenue": 172860.69,
+      "orders": 915,
+      "influence_score": 64.1
+    },
+    {
+      "id": "7a67c85e85bb2ce8582c35f2203ad736",
+      "revenue": 162648.38,
+      "orders": 1160,
+      "influence_score": 58.7
+    },
+    {
+      "id": "955fee9216a65b617aa5c0531780ce60",
+      "revenue": 160602.68,
+      "orders": 1287,
+      "influence_score": 71.3
+    }
+  ],
+  "top_products": [
+    {
+      "id": "aca2eb7d00ea1a7b8ebd4e68314663af",
+      "influence_score": 100.0,
+      "sold": 527,
+      "revenue": 44820.76,
+      "sellers": 1,
+      "category": "moveis_decoracao",
+      "review": 4.0191
+    },
+    {
+      "id": "99a4788cb24856965c36a24e339b6058",
+      "influence_score": 96.0,
+      "sold": 488,
+      "revenue": 51071.6,
+      "sellers": 2,
+      "category": "cama_mesa_banho",
+      "review": 3.9029
+    },
+    {
+      "id": "422879e10f46682990de24d770e7f83d",
+      "influence_score": 87.2,
+      "sold": 484,
+      "revenue": 34201.26,
+      "sellers": 1,
+      "category": "ferramentas_jardim",
+      "review": 3.9627
+    },
+    {
+      "id": "389d119b48cf3043d311335e499d9c6b",
+      "influence_score": 71.7,
+      "sold": 392,
+      "revenue": 28682.68,
+      "sellers": 1,
+      "category": "ferramentas_jardim",
+      "review": 4.1176
+    },
+    {
+      "id": "368c6c730842d78016ad823897a372db",
+      "influence_score": 70.4,
+      "sold": 388,
+      "revenue": 27984.4,
+      "sellers": 1,
+      "category": "ferramentas_jardim",
+      "review": 3.9234
+    },
+    {
+      "id": "53759a2ecddad2bb87a079a1f1519f73",
+      "influence_score": 67.8,
+      "sold": 373,
+      "revenue": 27268.23,
+      "sellers": 1,
+      "category": "ferramentas_jardim",
+      "review": 3.8639
+    },
+    {
+      "id": "d1c427060a0f73f6b889a5c7c61f2ac4",
+      "influence_score": 66.4,
+      "sold": 343,
+      "revenue": 60976.03,
+      "sellers": 1,
+      "category": "informatica_acessorios",
+      "review": 4.1941
+    },
+    {
+      "id": "53b36df67ebb7c41585e8d54d6772e08",
+      "influence_score": 63.3,
+      "sold": 323,
+      "revenue": 39957.93,
+      "sellers": 3,
+      "category": "relogios_presentes",
+      "review": 4.1906
+    },
+    {
+      "id": "154e7e31ebfa092203795c972e5804a6",
+      "influence_score": 54.9,
+      "sold": 281,
+      "revenue": 10063.11,
+      "sellers": 1,
+      "category": "beleza_saude",
+      "review": 4.3214
+    },
+    {
+      "id": "3dd2a17168ec895c781a9191c1e95ad7",
+      "influence_score": 52.9,
+      "sold": 274,
+      "revenue": 48212.22,
+      "sellers": 1,
+      "category": "informatica_acessorios",
+      "review": 4.2096
+    },
+    {
+      "id": "2b4609f8948be18874494203496bc318",
+      "influence_score": 51.1,
+      "sold": 260,
+      "revenue": 26659.74,
+      "sellers": 1,
+      "category": "beleza_saude",
+      "review": 4.0577
+    },
+    {
+      "id": "7c1bd920dbdf22470b68bde975dd3ccf",
+      "influence_score": 45.3,
+      "sold": 231,
+      "revenue": 17609.48,
+      "sellers": 1,
+      "category": "beleza_saude",
+      "review": 3.8678
+    },
+    {
+      "id": "a62e25e09e05e6faf31d90c6ec1aa3d1",
+      "influence_score": 42.1,
+      "sold": 226,
+      "revenue": 27998.3,
+      "sellers": 1,
+      "category": "relogios_presentes",
+      "review": 3.8578
+    },
+    {
+      "id": "5a848e4ab52fd5445cdc07aab1c40e48",
+      "influence_score": 38.8,
+      "sold": 197,
+      "revenue": 27286.05,
+      "sellers": 1,
+      "category": "unknown",
+      "review": 4.1179
+    },
+    {
+      "id": "e0d64dcfaa3b6db5c54ca298ae101d05",
+      "influence_score": 38.6,
+      "sold": 194,
+      "revenue": 35344.09,
+      "sellers": 5,
+      "category": "relogios_presentes",
+      "review": 3.7839
+    },
+    {
+      "id": "bb50f2e236e5eea0100680137654686c",
+      "influence_score": 38.2,
+      "sold": 195,
+      "revenue": 67606.1,
+      "sellers": 1,
+      "category": "beleza_saude",
+      "review": 4.2205
+    },
+    {
+      "id": "42a2c92a0979a949ca4ea89ec5c7b934",
+      "influence_score": 35.1,
+      "sold": 183,
+      "revenue": 14258.97,
+      "sellers": 1,
+      "category": "utilidades_domesticas",
+      "review": 4.0
+    },
+    {
+      "id": "e53e557d5a159f5aa2c5e995dfdf244b",
+      "influence_score": 34.1,
+      "sold": 183,
+      "revenue": 18409.72,
+      "sellers": 5,
+      "category": "informatica_acessorios",
+      "review": 3.45
+    },
+    {
+      "id": "35afc973633aaeb6b877ff57b2793310",
+      "influence_score": 32.2,
+      "sold": 165,
+      "revenue": 17106.69,
+      "sellers": 2,
+      "category": "casa_conforto",
+      "review": 3.8364
+    },
+    {
+      "id": "a92930c327948861c015c919a0bcb4a8",
+      "influence_score": 31.7,
+      "sold": 160,
+      "revenue": 14980.53,
+      "sellers": 1,
+      "category": "relogios_presentes",
+      "review": 3.8526
+    },
+    {
+      "id": "19c91ef95d509ea33eda93495c4d3481",
+      "influence_score": 31.1,
+      "sold": 156,
+      "revenue": 24326.25,
+      "sellers": 1,
+      "category": "beleza_saude",
+      "review": 4.1104
+    },
+    {
+      "id": "6cdd53843498f92890544667809f1595",
+      "influence_score": 30.8,
+      "sold": 156,
+      "revenue": 59093.99,
+      "sellers": 1,
+      "category": "beleza_saude",
+      "review": 4.3161
+    },
+    {
+      "id": "437c05a395e9e47f9762e677a7068ce7",
+      "influence_score": 30.4,
+      "sold": 155,
+      "revenue": 9578.99,
+      "sellers": 3,
+      "category": "beleza_saude",
+      "review": 4.1753
+    },
+    {
+      "id": "f1c7f353075ce59d8a6f3cf58f419c9c",
+      "influence_score": 30.4,
+      "sold": 154,
+      "revenue": 33316.76,
+      "sellers": 1,
+      "category": "cama_mesa_banho",
+      "review": 4.3775
+    },
+    {
+      "id": "3fbc0ef745950c7932d5f2a446189725",
+      "influence_score": 29.7,
+      "sold": 150,
+      "revenue": 13772.65,
+      "sellers": 1,
+      "category": "beleza_saude",
+      "review": 3.9103
+    }
+  ],
+  "top_customers": [
+    {
+      "id": "0a0a92112bd4c708ca5fde585afaa872",
+      "spend": 13664.08,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 3.9,
+      "review": 1.0
+    },
+    {
+      "id": "46450c74a0d8c5ca9395da1daac6c120",
+      "spend": 9553.02,
+      "orders": 3.0,
+      "sellers": 1.0,
+      "influence_score": 20.1,
+      "review": 1.0
+    },
+    {
+      "id": "da122df9eeddfedc1dc1f5349a1a690c",
+      "spend": 7571.63,
+      "orders": 2.0,
+      "sellers": 1.0,
+      "influence_score": 11.5,
+      "review": 5.0
+    },
+    {
+      "id": "763c8b1c9c68a0229c42c9fc6f662b93",
+      "spend": 7274.88,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 4.3,
+      "review": 1.0
+    },
+    {
+      "id": "dc4802a71eae9be1dd28f5d788ceb526",
+      "spend": 6929.31,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 6.1,
+      "review": 5.0
+    },
+    {
+      "id": "459bef486812aa25204be022145caa62",
+      "spend": 6922.21,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 6.6,
+      "review": null
+    },
+    {
+      "id": "ff4159b92c40ebe40454e3e6a7c35ed6",
+      "spend": 6726.66,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 6.4,
+      "review": 5.0
+    },
+    {
+      "id": "4007669dec559734d6f53e029e360987",
+      "spend": 6081.54,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 4.2,
+      "review": 1.0
+    },
+    {
+      "id": "5d0a2980b292d049061542014e8960bf",
+      "spend": 4809.44,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.1,
+      "review": 1.0
+    },
+    {
+      "id": "eebb5dda148d3893cdaf5b5ca3040ccb",
+      "spend": 4764.34,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.9,
+      "review": 4.0
+    },
+    {
+      "id": "48e1ac109decbb87765a3eade6854098",
+      "spend": 4681.78,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.8,
+      "review": 5.0
+    },
+    {
+      "id": "c8460e4251689ba205045f3ea17884a1",
+      "spend": 4655.91,
+      "orders": 4.0,
+      "sellers": 1.0,
+      "influence_score": 16.5,
+      "review": 4.0
+    },
+    {
+      "id": "edde2314c6c30e864a128ac95d6b2112",
+      "spend": 4513.32,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.9,
+      "review": 5.0
+    },
+    {
+      "id": "a229eba70ec1c2abef51f04987deb7a5",
+      "spend": 4445.5,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.4,
+      "review": 5.0
+    },
+    {
+      "id": "edf81e1f3070b9dac83ec83dacdbb9bc",
+      "spend": 4194.76,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.8,
+      "review": 2.0
+    },
+    {
+      "id": "fa562ef24d41361e476e748681810e1e",
+      "spend": 4175.26,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.9,
+      "review": 5.0
+    },
+    {
+      "id": "ca27f3dac28fb1063faddd424c9d95fa",
+      "spend": 4163.51,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.7,
+      "review": 4.0
+    },
+    {
+      "id": "055ec572ac7f3c7bdd04a183830ebe59",
+      "spend": 4053.08,
+      "orders": 2.0,
+      "sellers": 1.0,
+      "influence_score": 11.1,
+      "review": 1.0
+    },
+    {
+      "id": "5e713be0853d8986528d7869a0811d2b",
+      "spend": 4042.74,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 6.1,
+      "review": 5.0
+    },
+    {
+      "id": "58483a1c055dfb600f57c5b867174542",
+      "spend": 4034.44,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.9,
+      "review": 5.0
+    },
+    {
+      "id": "011875f0176909c5cf0b14a9138bb691",
+      "spend": 4016.91,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.8,
+      "review": 5.0
+    },
+    {
+      "id": "f0767ae738c3d90e7b737d7b8b8bb4d1",
+      "spend": 3979.55,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 6.0,
+      "review": 4.0
+    },
+    {
+      "id": "bc5e25094a7d51b6aee35236572e64f4",
+      "spend": 3826.8,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.7,
+      "review": 5.0
+    },
+    {
+      "id": "3fec1a05177762f279472253113d568a",
+      "spend": 3792.59,
+      "orders": 1.0,
+      "sellers": 1.0,
+      "influence_score": 5.9,
+      "review": 5.0
+    },
+    {
+      "id": "5aad27a7b4f74b1c3389d56c74db1057",
+      "spend": 3782.19,
+      "orders": 1.0,
+      "sellers": 0.0,
+      "influence_score": 7.1,
+      "review": 1.0
+    }
+  ],
+  "risky_sellers": [
+    {
+      "id": "54965bbe3e4f07ae045b90b0b8541f52",
+      "risk_level": "High",
+      "risk_score": 5.47,
+      "orders": 78,
+      "late_rate": 0.3014,
+      "review": 3.0,
+      "flagged": 18,
+      "reason": "Late on 30% of 73 delivered orders (all sellers: 8%); average review 3.0\u2605 (all sellers: 4.1\u2605); 23% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "PR"
+    },
+    {
+      "id": "b1b3948701c5c72445495bd161b83a4c",
+      "risk_level": "High",
+      "risk_score": 4.45,
+      "orders": 18,
+      "late_rate": 0.6429,
+      "review": 1.72,
+      "flagged": 0,
+      "reason": "Late on 64% of 14 delivered orders (all sellers: 8%); average review 1.7\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "ad781527c93d00d89a11eecd9dcad7c1",
+      "risk_level": "High",
+      "risk_score": 3.77,
+      "orders": 44,
+      "late_rate": 0.3158,
+      "review": 3.07,
+      "flagged": 5,
+      "reason": "Late on 32% of 38 delivered orders (all sellers: 8%); average review 3.1\u2605 (all sellers: 4.1\u2605); 11% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "1ca7077d890b907f89be8c954a02686a",
+      "risk_level": "High",
+      "risk_score": 3.61,
+      "orders": 115,
+      "late_rate": 0.2222,
+      "review": 2.33,
+      "flagged": 2,
+      "reason": "Late on 22% of 108 delivered orders (all sellers: 8%); average review 2.3\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "2a1348e9addc1af5aaa619b1a3679d6b",
+      "risk_level": "High",
+      "risk_score": 3.56,
+      "orders": 52,
+      "late_rate": 0.2708,
+      "review": 3.12,
+      "flagged": 6,
+      "reason": "Late on 27% of 48 delivered orders (all sellers: 8%); average review 3.1\u2605 (all sellers: 4.1\u2605); 12% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "MG"
+    },
+    {
+      "id": "712e6ed8aa4aa1fa65dab41fed5737e4",
+      "risk_level": "High",
+      "risk_score": 3.39,
+      "orders": 79,
+      "late_rate": 0.2208,
+      "review": 3.38,
+      "flagged": 11,
+      "reason": "Late on 22% of 77 delivered orders (all sellers: 8%); average review 3.4\u2605 (all sellers: 4.1\u2605); 14% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SC"
+    },
+    {
+      "id": "a49928bcdf77c55c6d6e05e09a9b4ca5",
+      "risk_level": "High",
+      "risk_score": 3.3,
+      "orders": 98,
+      "late_rate": 0.2604,
+      "review": 3.01,
+      "flagged": 3,
+      "reason": "Late on 26% of 96 delivered orders (all sellers: 8%); average review 3.0\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "821fb029fc6e495ca4f08a35d51e53a5",
+      "risk_level": "High",
+      "risk_score": 3.26,
+      "orders": 28,
+      "late_rate": 0.375,
+      "review": 3.41,
+      "flagged": 3,
+      "reason": "Late on 38% of 24 delivered orders (all sellers: 8%); average review 3.4\u2605 (all sellers: 4.1\u2605); 11% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "f76a3b1349b6df1ee875d1f3fa4340f0",
+      "risk_level": "High",
+      "risk_score": 3.0,
+      "orders": 24,
+      "late_rate": 0.375,
+      "review": 3.46,
+      "flagged": 2,
+      "reason": "Late on 38% of 24 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605); 8% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "054694fa03fe82cec4b7551487331d74",
+      "risk_level": "High",
+      "risk_score": 2.94,
+      "orders": 21,
+      "late_rate": 0.3,
+      "review": 3.48,
+      "flagged": 4,
+      "reason": "Late on 30% of 20 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605); 19% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "26e2c91ef821e1ff8985f408788fe35b",
+      "risk_level": "High",
+      "risk_score": 2.89,
+      "orders": 12,
+      "late_rate": 0.4167,
+      "review": 3.0,
+      "flagged": 2,
+      "reason": "Late on 42% of 12 delivered orders (all sellers: 8%); average review 3.0\u2605 (all sellers: 4.1\u2605); 17% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "ede0c03645598cdfc63ca8237acbe73d",
+      "risk_level": "High",
+      "risk_score": 2.77,
+      "orders": 46,
+      "late_rate": 0.3488,
+      "review": 3.52,
+      "flagged": 0,
+      "reason": "Late on 35% of 43 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "835f0f7810c76831d6c7d24c7a646d4d",
+      "risk_level": "High",
+      "risk_score": 2.77,
+      "orders": 44,
+      "late_rate": 0.3095,
+      "review": 3.34,
+      "flagged": 1,
+      "reason": "Late on 31% of 42 delivered orders (all sellers: 8%); average review 3.3\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "7f152321c60a266edc53af1925ef96c1",
+      "risk_level": "High",
+      "risk_score": 2.74,
+      "orders": 20,
+      "late_rate": 0.3,
+      "review": 3.8,
+      "flagged": 4,
+      "reason": "Late on 30% of 20 delivered orders (all sellers: 8%); 20% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SC"
+    },
+    {
+      "id": "2eb70248d66e0e3ef83659f71b244378",
+      "risk_level": "High",
+      "risk_score": 2.73,
+      "orders": 202,
+      "late_rate": 0.139,
+      "review": 2.69,
+      "flagged": 9,
+      "reason": "Late on 14% of 187 delivered orders (all sellers: 8%); average review 2.7\u2605 (all sellers: 4.1\u2605); 4% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "0b35c634521043bf4b47e21547b99ab5",
+      "risk_level": "High",
+      "risk_score": 2.67,
+      "orders": 51,
+      "late_rate": 0.16,
+      "review": 3.36,
+      "flagged": 8,
+      "reason": "Late on 16% of 50 delivered orders (all sellers: 8%); average review 3.4\u2605 (all sellers: 4.1\u2605); 16% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "PR"
+    },
+    {
+      "id": "b19f3ca2ea475913750f25a5c37c8d8f",
+      "risk_level": "High",
+      "risk_score": 2.63,
+      "orders": 24,
+      "late_rate": 0.3158,
+      "review": 2.79,
+      "flagged": 1,
+      "reason": "Late on 32% of 19 delivered orders (all sellers: 8%); average review 2.8\u2605 (all sellers: 4.1\u2605)",
+      "state": "MG"
+    },
+    {
+      "id": "cac4c8e7b1ca6252d8f20b2fc1a2e4af",
+      "risk_level": "High",
+      "risk_score": 2.59,
+      "orders": 75,
+      "late_rate": 0.2297,
+      "review": 3.55,
+      "flagged": 5,
+      "reason": "Late on 23% of 74 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605); 7% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "ecccfa2bb93b34a3bf033cc5d1dcdc69",
+      "risk_level": "Medium",
+      "risk_score": 2.59,
+      "orders": 15,
+      "late_rate": 0.1667,
+      "review": 2.57,
+      "flagged": 4,
+      "reason": "Late on 17% of 12 delivered orders (all sellers: 8%); average review 2.6\u2605 (all sellers: 4.1\u2605); 27% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "PR"
+    },
+    {
+      "id": "88460e8ebdecbfecb5f9601833981930",
+      "risk_level": "High",
+      "risk_score": 2.44,
+      "orders": 248,
+      "late_rate": 0.1951,
+      "review": 3.42,
+      "flagged": 9,
+      "reason": "Late on 20% of 246 delivered orders (all sellers: 8%); average review 3.4\u2605 (all sellers: 4.1\u2605)",
+      "state": "PR"
+    },
+    {
+      "id": "cb41bfbcbda0aea354a834ab222f9a59",
+      "risk_level": "High",
+      "risk_score": 2.39,
+      "orders": 12,
+      "late_rate": 0.3636,
+      "review": 3.33,
+      "flagged": 2,
+      "reason": "Late on 36% of 11 delivered orders (all sellers: 8%); average review 3.3\u2605 (all sellers: 4.1\u2605); 17% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "02d35243ea2e497335cd0f076b45675d",
+      "risk_level": "High",
+      "risk_score": 2.23,
+      "orders": 14,
+      "late_rate": 0.3571,
+      "review": 2.64,
+      "flagged": 0,
+      "reason": "Late on 36% of 14 delivered orders (all sellers: 8%); average review 2.6\u2605 (all sellers: 4.1\u2605)",
+      "state": "RN"
+    },
+    {
+      "id": "5058e8c1e82653974541e83690655b4a",
+      "risk_level": "Medium",
+      "risk_score": 2.23,
+      "orders": 63,
+      "late_rate": 0.129,
+      "review": 3.24,
+      "flagged": 7,
+      "reason": "Late on 13% of 62 delivered orders (all sellers: 8%); average review 3.2\u2605 (all sellers: 4.1\u2605); 11% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "5f67c6082caacb26e431a7b17940cece",
+      "risk_level": "High",
+      "risk_score": 2.13,
+      "orders": 13,
+      "late_rate": 0.3077,
+      "review": 3.54,
+      "flagged": 2,
+      "reason": "Late on 31% of 13 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605); 15% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "PR"
+    },
+    {
+      "id": "06a2c3af7b3aee5d69171b0e14f0ee87",
+      "risk_level": "High",
+      "risk_score": 2.09,
+      "orders": 392,
+      "late_rate": 0.2314,
+      "review": 3.99,
+      "flagged": 10,
+      "reason": "Late on 23% of 389 delivered orders (all sellers: 8%)",
+      "state": "MA"
+    },
+    {
+      "id": "602044f2c16190c2c6e45eb35c2e21cb",
+      "risk_level": "High",
+      "risk_score": 2.07,
+      "orders": 50,
+      "late_rate": 0.1875,
+      "review": 3.18,
+      "flagged": 2,
+      "reason": "Late on 19% of 48 delivered orders (all sellers: 8%); average review 3.2\u2605 (all sellers: 4.1\u2605); 4% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "4e5725ba188db8252977a4f0227bd462",
+      "risk_level": "High",
+      "risk_score": 2.05,
+      "orders": 22,
+      "late_rate": 0.2857,
+      "review": 3.41,
+      "flagged": 1,
+      "reason": "Late on 29% of 21 delivered orders (all sellers: 8%); average review 3.4\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "ef990a83bbea832f36ebe81376335aa8",
+      "risk_level": "High",
+      "risk_score": 2.05,
+      "orders": 43,
+      "late_rate": 0.2558,
+      "review": 3.63,
+      "flagged": 1,
+      "reason": "Late on 26% of 43 delivered orders (all sellers: 8%); average review 3.6\u2605 (all sellers: 4.1\u2605)",
+      "state": "SC"
+    },
+    {
+      "id": "dd55f1bb788714a40e7954c3be6df745",
+      "risk_level": "High",
+      "risk_score": 2.03,
+      "orders": 35,
+      "late_rate": 0.1714,
+      "review": 3.74,
+      "flagged": 5,
+      "reason": "Late on 17% of 35 delivered orders (all sellers: 8%); 14% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "beadbee30901a7f61d031b6b686095ad",
+      "risk_level": "High",
+      "risk_score": 2.0,
+      "orders": 64,
+      "late_rate": 0.25,
+      "review": 3.91,
+      "flagged": 2,
+      "reason": "Late on 25% of 64 delivered orders (all sellers: 8%)",
+      "state": "SP"
+    },
+    {
+      "id": "0725b8c0f3f906e58f70cbe76b7c748c",
+      "risk_level": "High",
+      "risk_score": 1.99,
+      "orders": 17,
+      "late_rate": 0.375,
+      "review": 3.5,
+      "flagged": 0,
+      "reason": "Late on 38% of 16 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "ea566164622c6b439516ab18062c42cd",
+      "risk_level": "Medium",
+      "risk_score": 1.98,
+      "orders": 50,
+      "late_rate": 0.22,
+      "review": 3.78,
+      "flagged": 3,
+      "reason": "Late on 22% of 50 delivered orders (all sellers: 8%); 6% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "6039e27294dc75811c0d8a39069f52c0",
+      "risk_level": "Medium",
+      "risk_score": 1.96,
+      "orders": 64,
+      "late_rate": 0.2222,
+      "review": 3.69,
+      "flagged": 2,
+      "reason": "Late on 22% of 63 delivered orders (all sellers: 8%); average review 3.7\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "5bc55dbe2f12b6af6d83ed46023e0dc8",
+      "risk_level": "Medium",
+      "risk_score": 1.91,
+      "orders": 17,
+      "late_rate": 0.2353,
+      "review": 2.41,
+      "flagged": 0,
+      "reason": "Late on 24% of 17 delivered orders (all sellers: 8%); average review 2.4\u2605 (all sellers: 4.1\u2605)",
+      "state": "MG"
+    },
+    {
+      "id": "91f0eec23d4a61d7d7caeefa3f0ad1ca",
+      "risk_level": "Medium",
+      "risk_score": 1.88,
+      "orders": 11,
+      "late_rate": 0.2727,
+      "review": 3.55,
+      "flagged": 2,
+      "reason": "Late on 27% of 11 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605); 18% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SC"
+    },
+    {
+      "id": "f08c008c8a8d31417763738a1788a2a8",
+      "risk_level": "Medium",
+      "risk_score": 1.85,
+      "orders": 22,
+      "late_rate": 0.15,
+      "review": 3.19,
+      "flagged": 3,
+      "reason": "Late on 15% of 20 delivered orders (all sellers: 8%); average review 3.2\u2605 (all sellers: 4.1\u2605); 14% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "PR"
+    },
+    {
+      "id": "c60b801f2d52c7f7f91de00870882a75",
+      "risk_level": "Medium",
+      "risk_score": 1.85,
+      "orders": 41,
+      "late_rate": 0.2051,
+      "review": 3.32,
+      "flagged": 1,
+      "reason": "Late on 21% of 39 delivered orders (all sellers: 8%); average review 3.3\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "e5a3438891c0bfdb9394643f95273d8e",
+      "risk_level": "Medium",
+      "risk_score": 1.85,
+      "orders": 224,
+      "late_rate": 0.1852,
+      "review": 3.93,
+      "flagged": 12,
+      "reason": "Late on 19% of 216 delivered orders (all sellers: 8%); 5% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "71039d19d4303bf9054d69e9a9236699",
+      "risk_level": "Medium",
+      "risk_score": 1.8,
+      "orders": 35,
+      "late_rate": 0.2286,
+      "review": 3.8,
+      "flagged": 2,
+      "reason": "Late on 23% of 35 delivered orders (all sellers: 8%); 6% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "bbad7e518d7af88a0897397ffdca1979",
+      "risk_level": "Medium",
+      "risk_score": 1.79,
+      "orders": 69,
+      "late_rate": 0.1618,
+      "review": 3.16,
+      "flagged": 1,
+      "reason": "Late on 16% of 68 delivered orders (all sellers: 8%); average review 3.2\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "ec4608a1f76453166bb312b2968aeaf4",
+      "risk_level": "Medium",
+      "risk_score": 1.76,
+      "orders": 18,
+      "late_rate": 0.2353,
+      "review": 3.17,
+      "flagged": 1,
+      "reason": "Late on 24% of 17 delivered orders (all sellers: 8%); average review 3.2\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "822bad9bc42b51213ba522fe87b7ab5d",
+      "risk_level": "Medium",
+      "risk_score": 1.75,
+      "orders": 18,
+      "late_rate": 0.2778,
+      "review": 4.11,
+      "flagged": 2,
+      "reason": "Late on 28% of 18 delivered orders (all sellers: 8%); 11% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SC"
+    },
+    {
+      "id": "891071be6ba827b591264c90c2ae8a63",
+      "risk_level": "Medium",
+      "risk_score": 1.74,
+      "orders": 92,
+      "late_rate": 0.1765,
+      "review": 3.77,
+      "flagged": 5,
+      "reason": "Late on 18% of 85 delivered orders (all sellers: 8%); 5% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "86bb7c4b535e49a541baf3266b1c95b1",
+      "risk_level": "Medium",
+      "risk_score": 1.74,
+      "orders": 16,
+      "late_rate": 0.1875,
+      "review": 3.2,
+      "flagged": 2,
+      "reason": "Late on 19% of 16 delivered orders (all sellers: 8%); average review 3.2\u2605 (all sellers: 4.1\u2605); 12% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "d20b021d3efdf267a402c402a48ea64b",
+      "risk_level": "Medium",
+      "risk_score": 1.72,
+      "orders": 90,
+      "late_rate": 0.1744,
+      "review": 3.69,
+      "flagged": 4,
+      "reason": "Late on 17% of 86 delivered orders (all sellers: 8%); average review 3.7\u2605 (all sellers: 4.1\u2605); 4% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "e64d65bc8dbec2accda90c58de5d1246",
+      "risk_level": "Medium",
+      "risk_score": 1.69,
+      "orders": 12,
+      "late_rate": 0.3333,
+      "review": 3.08,
+      "flagged": 0,
+      "reason": "Late on 33% of 12 delivered orders (all sellers: 8%); average review 3.1\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "d93919c944be9cff128f6c9cb899eacb",
+      "risk_level": "Medium",
+      "risk_score": 1.69,
+      "orders": 33,
+      "late_rate": 0.1818,
+      "review": 4.0,
+      "flagged": 4,
+      "reason": "Late on 18% of 33 delivered orders (all sellers: 8%); 12% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "e0878efa0e0b7e5313ac0b43bc04c081",
+      "risk_level": "Medium",
+      "risk_score": 1.68,
+      "orders": 27,
+      "late_rate": 0.1923,
+      "review": 3.52,
+      "flagged": 2,
+      "reason": "Late on 19% of 26 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605); 7% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "PR"
+    },
+    {
+      "id": "972d0f9cf61b499a4812cf0bfa3ad3c4",
+      "risk_level": "Medium",
+      "risk_score": 1.68,
+      "orders": 83,
+      "late_rate": 0.1111,
+      "review": 3.03,
+      "flagged": 3,
+      "reason": "Average review 3.0\u2605 (all sellers: 4.1\u2605)",
+      "state": "SC"
+    },
+    {
+      "id": "8e6d7754bc7e0f22c96d255ebda59eba",
+      "risk_level": "Medium",
+      "risk_score": 1.67,
+      "orders": 85,
+      "late_rate": 0.1667,
+      "review": 3.57,
+      "flagged": 3,
+      "reason": "Late on 17% of 84 delivered orders (all sellers: 8%); average review 3.6\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "b17b679f4f5ce2e03ce6968c62648246",
+      "risk_level": "Medium",
+      "risk_score": 1.65,
+      "orders": 55,
+      "late_rate": 0.18,
+      "review": 3.71,
+      "flagged": 3,
+      "reason": "Late on 18% of 50 delivered orders (all sellers: 8%); 5% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "ff69aa92bb6b1bf9b8b7a51c2ed9cf8b",
+      "risk_level": "Medium",
+      "risk_score": 1.62,
+      "orders": 20,
+      "late_rate": 0.25,
+      "review": 3.65,
+      "flagged": 1,
+      "reason": "Late on 25% of 20 delivered orders (all sellers: 8%); average review 3.6\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "c4d51195486dc781531876a7d00453d8",
+      "risk_level": "Medium",
+      "risk_score": 1.62,
+      "orders": 17,
+      "late_rate": 0.2941,
+      "review": 3.94,
+      "flagged": 1,
+      "reason": "Late on 29% of 17 delivered orders (all sellers: 8%)",
+      "state": "SP"
+    },
+    {
+      "id": "cb5df0dcb9e280b1780e9d589889f2c7",
+      "risk_level": "Medium",
+      "risk_score": 1.61,
+      "orders": 16,
+      "late_rate": 0.1818,
+      "review": 2.6,
+      "flagged": 1,
+      "reason": "Late on 18% of 11 delivered orders (all sellers: 8%); average review 2.6\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "02dcd3e8e25bee036e32512bcf175493",
+      "risk_level": "Medium",
+      "risk_score": 1.58,
+      "orders": 14,
+      "late_rate": 0.3077,
+      "review": 3.86,
+      "flagged": 1,
+      "reason": "Late on 31% of 13 delivered orders (all sellers: 8%)",
+      "state": "MG"
+    },
+    {
+      "id": "0417b067eeab773d2f7061a726dc477f",
+      "risk_level": "Medium",
+      "risk_score": 1.56,
+      "orders": 13,
+      "late_rate": 0.3077,
+      "review": 3.92,
+      "flagged": 1,
+      "reason": "Late on 31% of 13 delivered orders (all sellers: 8%)",
+      "state": "SC"
+    },
+    {
+      "id": "431af27f296bc6519d890aa5a05fdb11",
+      "risk_level": "Medium",
+      "risk_score": 1.55,
+      "orders": 117,
+      "late_rate": 0.1552,
+      "review": 3.78,
+      "flagged": 6,
+      "reason": "Late on 16% of 116 delivered orders (all sellers: 8%); 5% of its orders were flagged as anomalies (all sellers: 2%)",
+      "state": "SP"
+    },
+    {
+      "id": "d9e7e7778b32987280a6f2cb9a39c57d",
+      "risk_level": "Medium",
+      "risk_score": 1.52,
+      "orders": 11,
+      "late_rate": 0.3636,
+      "review": 3.55,
+      "flagged": 0,
+      "reason": "Late on 36% of 11 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605)",
+      "state": "SP"
+    },
+    {
+      "id": "5b581417df4480f632484ba681e53944",
+      "risk_level": "Medium",
+      "risk_score": 1.51,
+      "orders": 12,
+      "late_rate": 0.2727,
+      "review": 3.5,
+      "flagged": 1,
+      "reason": "Late on 27% of 11 delivered orders (all sellers: 8%); average review 3.5\u2605 (all sellers: 4.1\u2605)",
+      "state": "SC"
+    },
+    {
+      "id": "2a261b5b644fa05f4f2700eb93544f2c",
+      "risk_level": "Medium",
+      "risk_score": 1.5,
+      "orders": 51,
+      "late_rate": 0.1961,
+      "review": 3.86,
+      "flagged": 2,
+      "reason": "Late on 20% of 51 delivered orders (all sellers: 8%)",
+      "state": "SP"
+    }
+  ],
+  "risk_counts": {
+    "Not enough orders": 1858,
+    "Low": 1108,
+    "Medium": 100,
+    "High": 29
+  },
+  "concentration": {
+    "top_1pct_sellers_revenue_share": 0.2522482930098072,
+    "top_10pct_products_sales_share": 0.5377896138482023
+  }
+}

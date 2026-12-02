@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "dataset_name": "olist__olist_sellers_dataset",
+        "row_count": 3095,
+        "column_count": 4,
+        "columns": [
+            "seller_id",
+            "seller_zip_code_prefix",
+            "seller_city",
+            "seller_state"
+        ],
+        "data_types": {
+            "seller_id": "str",
+            "seller_zip_code_prefix": "int64",
+            "seller_city": "str",
+            "seller_state": "str"
+        },
+        "missing_values": {
+            "seller_id": 0,
+            "seller_zip_code_prefix": 0,
+            "seller_city": 0,
+            "seller_state": 0
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 235872
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "CLEAN",
+        "errors": [],
+        "warnings": [],
+        "info": [
+            "Dataset contains 3095 rows and 4 columns.",
+            "Total missing values: 0"
+        ]
+    }
+}

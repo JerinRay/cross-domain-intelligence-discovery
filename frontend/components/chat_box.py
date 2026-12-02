@@ -1,28 +1,35 @@
 """Floating chat box (bottom-right on every page).
 
-* Without an API key it answers common questions straight from the live project
-  data (anomalies, graph, pipeline, health, discoveries, datasets, versions).
-* With a Gemini API key (entered in the chat's "Gemini (optional)" section) questions go to Gemini.
+* Answers come from the project assistant (src/assistant): it searches the pipeline
+  reports, anomalies, knowledge graph, discoveries, every dataset, uploads and their
+  links, the link model and the evaluation, and shows the sources under each answer.
+* Order / customer IDs are looked up in the knowledge-graph index; values such as
+  SP, boleto or canceled are counted in the datasets.
+* Runs fully offline: no API key, nothing leaves your computer.
 * Quick-question buttons stay visible, so you can keep asking without clearing the chat.
 
 `facts` is a plain dict built by app.py, so this module never touches app globals.
 """
 import json
 import re
-import urllib.request
 from datetime import datetime
 from html import escape
+from pathlib import Path
 
 import streamlit as st
+
+ROOT = Path(__file__).resolve().parents[2]
+BOT_NAME = "Aurora"                       # the assistant's name: change it here
+BOT_TAGLINE = "Your data intelligence assistant"
 
 # (button label, question it asks) - shown under the chat at all times
 SHORTCUTS = [
     ("⚠ Anomalies", "How many anomalies were found?"),
     ("✓ Health", "Is the system healthy?"),
-    ("⌕ Discoveries", "What did discovery find?"),
-    ("✣ Graph", "Summarise the knowledge graph"),
-    ("▷ Pipeline", "When did the pipeline last run?"),
-    ("⟲ Versions", "What is the graph version?"),
+    ("⌕ Discoveries", "What did the cross-domain discovery find?"),
+    ("✣ Graph", "How many entities and relationships are in the knowledge graph?"),
+    ("◎ Reasons", "Why were orders flagged?"),
+    ("★ Top sellers", "Who are the most influential sellers?"),
 ]
 
 
@@ -75,43 +82,56 @@ def local_answer(question, f):
     if has("hello", "hi", "hey", "help", "what can"):
         return ("Hi! I can answer questions about this project's results, for example: anomalies, "
                 "system health, the pipeline, cross-domain discoveries, the knowledge graph, datasets "
-                "and graph versions. Add a Gemini API key in the **⚙ Gemini (optional)** section of this chat for open-ended questions.")
+                "and graph versions.")
     return ("I can answer from the project data about **anomalies, health, the pipeline, discoveries, "
-            "the knowledge graph, datasets and graph versions**. Try one of those, or add a Gemini API key "
-            "in the **⚙ Gemini (optional)** section of this chat for open-ended questions.")
+            "the knowledge graph, datasets and graph versions**. Try one of those.")
 
 
-# ----------------------------------------------------------------- Gemini
-def gemini_answer(messages, f):
-    key = st.session_state.get("chat_api_key", "").strip()
-    model = st.session_state.get("chat_model", "gemini-2.0-flash")
-    context = (
-        "You are the assistant inside the Cross-Domain Intelligence Platform. Answer briefly, "
-        "using these live facts when relevant:\n" + json.dumps(f, default=str)
-    )
-    contents = [{"role": "user", "parts": [{"text": f"[CONTEXT]\n{context}"}]},
-                {"role": "model", "parts": [{"text": "Understood."}]}]
-    contents += [{"role": "user" if m["role"] == "user" else "model", "parts": [{"text": m["content"]}]}
-                 for m in messages[-12:]]
-    req = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
-        data=json.dumps({"contents": contents,
-                         "generationConfig": {"temperature": 0.5, "maxOutputTokens": 600}}).encode(),
-        headers={"Content-Type": "application/json"}, method="POST")
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = json.loads(resp.read().decode())
-    return data.get("candidates", [{}])[0].get("content", {}).get("parts", [{}])[0].get("text", "No response.")
+# ----------------------------------------------------------------- project assistant
+def _data_signature():
+    """Changes whenever the pipeline, an upload or a decision changes the files the assistant reads."""
+    parts = []
+    for pattern in ("datasets/processed/**/*.parquet", "knowledge_base/*.json", "logs/*.json", "logs/*.sqlite",
+                    "logs/graph_intelligence/*.json",
+                    "logs/pipeline/*", "logs/evaluation/*", "logs/discovery/*"):
+        for path in ROOT.glob(pattern):
+            try:
+                parts.append(f"{path.name}:{path.stat().st_mtime_ns}")
+            except OSError:
+                pass
+    return "|".join(sorted(parts))
+
+
+@st.cache_resource(show_spinner="Indexing project data for the assistant…", max_entries=2)
+def _indexes(signature):
+    from src.assistant.knowledge_base import EntityLookup, ValueIndex
+    return ValueIndex(ROOT), EntityLookup(ROOT)
+
+
+@st.cache_resource(show_spinner=False, max_entries=4)
+def _assistant(signature, live_json):
+    from src.assistant.assistant import ProjectAssistant
+    values, entities = _indexes(signature)
+    try:
+        from components.graph_intel import load_graph
+        graph = load_graph(ROOT)
+    except Exception:
+        graph = None
+    return ProjectAssistant(ROOT, live_facts=json.loads(live_json), values=values, entities=entities, graph=graph)
+
+
+def get_assistant(f):
+    live = {k: f.get(k) for k in ("health_text", "health", "datasets", "records", "last_run", "duration")}
+    return _assistant(_data_signature(), json.dumps(live, default=str))
 
 
 def _reply(question, f):
-    messages = st.session_state.chat_messages
-    if st.session_state.get("chat_api_key", "").strip():
-        try:
-            return gemini_answer(messages, f), "Gemini"
-        except Exception as exc:  # fall back to project data if Gemini fails
-            return (local_answer(question, f) + f"\n\n_(Gemini unavailable: {type(exc).__name__}; "
-                    "answered from project data.)_"), "project data"
-    return local_answer(question, f), "project data"
+    """Returns (answer markdown, list of source titles)."""
+    try:
+        res = get_assistant(f).ask(question)
+        return res["answer"], [x["title"] for x in res.get("sources", [])][:4]
+    except Exception as exc:                 # index unavailable: keep the simple keyword answers working
+        return local_answer(question, f) + f"\n\n_(search index unavailable: {type(exc).__name__})_", []
 
 
 def _ask(question, f):
@@ -120,8 +140,9 @@ def _ask(question, f):
         return
     now = datetime.now().strftime("%H:%M")
     st.session_state.chat_messages.append({"role": "user", "content": question, "time": now})
-    answer, source = _reply(question, f)
-    st.session_state.chat_messages.append({"role": "assistant", "content": answer, "time": now, "source": source})
+    answer, sources = _reply(question, f)
+    st.session_state.chat_messages.append({"role": "assistant", "content": answer, "time": now,
+                                           "sources": sources})
 
 
 # ----------------------------------------------------------------- UI
@@ -145,10 +166,14 @@ CSS = """
 .cb-log::-webkit-scrollbar{width:6px}.cb-log::-webkit-scrollbar-thumb{background:rgba(233,183,101,.35);border-radius:3px}
 [data-testid="stPopoverBody"]:has(.cb-head) [data-testid="stFormSubmitButton"] button{min-width:72px;white-space:nowrap}
 [data-testid="stPopoverBody"]:has(.cb-head) [data-testid="stFormSubmitButton"] button p{white-space:nowrap}
-.cb-msg{max-width:86%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.5;color:#f1ede4}
+.cb-msg{max-width:92%;overflow-wrap:anywhere;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.5;color:#f1ede4}
 .cb-msg.user{align-self:flex-end;background:linear-gradient(135deg,#e7b866,#b98538);color:#1d1406;border-bottom-right-radius:4px}
 .cb-msg.ai{align-self:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-bottom-left-radius:4px}
 .cb-msg small{display:block;font-size:10.5px;opacity:.65;margin-top:4px}
+.cb-src{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.cb-src span{font-size:10.5px;padding:1px 7px;border-radius:999px;color:#f3e2c0;
+  background:rgba(233,183,101,.10);border:1px solid rgba(233,183,101,.28);white-space:nowrap}
+.cb-msg code{font-size:11.5px;word-break:break-all;background:rgba(0,0,0,.25);padding:0 3px;border-radius:4px}
 .cb-empty{font-size:13.5px;color:#cfcabd;padding:8px 2px}
 [data-testid="stPopoverBody"]:has(.cb-head) [data-testid="InputInstructions"]{display:none!important}
 [data-testid="stPopoverBody"]:has(.cb-head) [data-testid="stTextInput"] input{background:rgba(255,255,255,.05)!important;
@@ -178,6 +203,15 @@ CSS = """
 """
 
 
+def _bubble(m):
+    if m["role"] == "user":
+        return f'<div class="cb-msg user">{_md_to_html(m["content"])}<small>{escape(m.get("time", ""))}</small></div>'
+    chips = "".join(f"<span>{escape(t)}</span>" for t in m.get("sources", []))
+    meta = escape(" · ".join(x for x in (m.get("time", ""), BOT_NAME) if x))
+    return (f'<div class="cb-msg ai">{_md_to_html(m["content"])}'
+            + (f'<div class="cb-src">{chips}</div>' if chips else "") + f"<small>{meta}</small></div>")
+
+
 def _md_to_html(text):
     """Tiny markdown subset for bubbles: **bold**, *italic*, `code`, line breaks, '- ' lists."""
     out = escape(text)
@@ -189,40 +223,25 @@ def _md_to_html(text):
     return out.replace("\n", "<br>")
 
 
-GEMINI_MODELS = ["gemini-2.0-flash", "gemini-1.5-flash", "gemini-1.5-pro"]
-
-
-def _sync_key():
-    st.session_state.chat_api_key = st.session_state.get("cb_key", "")
-
-
-def _sync_model():
-    st.session_state.chat_model = st.session_state.get("cb_model", GEMINI_MODELS[0])
-
-
 def render_chat_box(facts):
-    """Floating ✦ Ask AI button; the chat opens in a popover."""
-    import os
+    """Floating ✦ Ask <BOT_NAME> button; the chat opens in a popover."""
     st.session_state.setdefault("chat_messages", [])
-    st.session_state.setdefault("chat_api_key", os.environ.get("GEMINI_API_KEY", ""))
-    st.session_state.setdefault("chat_model", GEMINI_MODELS[0])
     st.markdown(CSS, unsafe_allow_html=True)
     try:
         holder = st.container(key="chat_fab")
     except TypeError:
         holder = st.container()
     with holder:
-        with st.popover("✦  Ask AI"):
+        with st.popover(f"✦  Ask {BOT_NAME}"):
             pending = st.session_state.pop("chat_fab_pending", None)
             if pending:
                 _ask(pending, facts)
-            using_gemini = bool(st.session_state.get("chat_api_key", "").strip())
 
             # ---- header: title + Clear ----
             h1, h2 = st.columns([4, 1.2], vertical_alignment="center")
             h1.markdown(
-                '<div class="cb-head"><div class="cb-av">✦</div><div><div class="cb-title">Project Assistant</div>'
-                f'<div class="cb-sub"><i></i>{"Gemini" if using_gemini else "Answers from your project data"}'
+                f'<div class="cb-head"><div class="cb-av">✦</div><div><div class="cb-title">{escape(BOT_NAME)}</div>'
+                f'<div class="cb-sub"><i></i>{escape(BOT_TAGLINE)}'
                 '</div></div></div>', unsafe_allow_html=True)
             if st.session_state.chat_messages:
                 try:
@@ -236,12 +255,11 @@ def render_chat_box(facts):
             # ---- conversation ----
             msgs = st.session_state.chat_messages[-10:]
             if msgs:
-                bubbles = "".join(
-                    f'<div class="cb-msg {"user" if m["role"] == "user" else "ai"}">{_md_to_html(m["content"])}'
-                    f'<small>{escape(m.get("time", ""))}</small></div>' for m in reversed(msgs))
+                bubbles = "".join(_bubble(m) for m in reversed(msgs))
                 st.markdown(f'<div class="cb-log">{bubbles}</div>', unsafe_allow_html=True)
             else:
-                st.markdown('<div class="cb-empty">Tap a topic below or type your own question.</div>',
+                st.markdown('<div class="cb-empty">Ask anything about your project: anomalies, datasets and '
+                            'columns, uploads and their links, or paste an order / customer ID.</div>',
                             unsafe_allow_html=True)
 
             # ---- shortcuts: always visible, so you never have to clear to ask again ----
@@ -256,20 +274,8 @@ def render_chat_box(facts):
             # ---- typing box ----
             with st.form("cb_form", clear_on_submit=True, border=False):
                 c1, c2 = st.columns([3.6, 1.4], vertical_alignment="center")
-                text = c1.text_input("Message", placeholder="Type a question…", label_visibility="collapsed")
+                text = c1.text_input("Message", placeholder="Ask, or paste an order ID…", label_visibility="collapsed")
                 sent = c2.form_submit_button("Send", type="primary", width="stretch")
             if sent and text.strip():
                 st.session_state.chat_fab_pending = text
                 st.rerun()
-
-            # ---- optional Gemini (used to live on the AI Assistant page) ----
-            with st.expander("⚙  Gemini (optional)"):
-                st.text_input("Gemini API key", value=st.session_state.chat_api_key, type="password",
-                              placeholder="AIza…", key="cb_key", on_change=_sync_key,
-                              help="Get a key at https://aistudio.google.com. Kept in this session only.")
-                model = st.session_state.chat_model
-                st.selectbox("Model", GEMINI_MODELS,
-                              index=GEMINI_MODELS.index(model) if model in GEMINI_MODELS else 0,
-                              key="cb_model", on_change=_sync_model)
-                st.caption("Without a key, answers come from your project data. With a key, Gemini answers "
-                           "any question using the same live numbers.")

@@ -1,0 +1,46 @@
+{
+    "metadata": {
+        "dataset_name": "olist__olist_order_items_dataset",
+        "row_count": 112650,
+        "column_count": 7,
+        "columns": [
+            "order_id",
+            "order_item_id",
+            "product_id",
+            "seller_id",
+            "shipping_limit_date",
+            "price",
+            "freight_value"
+        ],
+        "data_types": {
+            "order_id": "str",
+            "order_item_id": "int64",
+            "product_id": "str",
+            "seller_id": "str",
+            "shipping_limit_date": "str",
+            "price": "float64",
+            "freight_value": "float64"
+        },
+        "missing_values": {
+            "order_id": 0,
+            "order_item_id": 0,
+            "product_id": 0,
+            "seller_id": 0,
+            "shipping_limit_date": 0,
+            "price": 0,
+            "freight_value": 0
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 19263282
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "CLEAN",
+        "errors": [],
+        "warnings": [],
+        "info": [
+            "Dataset contains 112650 rows and 7 columns.",
+            "Total missing values: 0"
+        ]
+    }
+}

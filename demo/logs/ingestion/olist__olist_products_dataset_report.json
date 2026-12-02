@@ -1,0 +1,61 @@
+{
+    "metadata": {
+        "dataset_name": "olist__olist_products_dataset",
+        "row_count": 32951,
+        "column_count": 9,
+        "columns": [
+            "product_id",
+            "product_category_name",
+            "product_name_lenght",
+            "product_description_lenght",
+            "product_photos_qty",
+            "product_weight_g",
+            "product_length_cm",
+            "product_height_cm",
+            "product_width_cm"
+        ],
+        "data_types": {
+            "product_id": "str",
+            "product_category_name": "str",
+            "product_name_lenght": "float64",
+            "product_description_lenght": "float64",
+            "product_photos_qty": "float64",
+            "product_weight_g": "float64",
+            "product_length_cm": "float64",
+            "product_height_cm": "float64",
+            "product_width_cm": "float64"
+        },
+        "missing_values": {
+            "product_id": 0,
+            "product_category_name": 610,
+            "product_name_lenght": 610,
+            "product_description_lenght": 610,
+            "product_photos_qty": 610,
+            "product_weight_g": 2,
+            "product_length_cm": 2,
+            "product_height_cm": 2,
+            "product_width_cm": 2
+        },
+        "duplicate_rows": 0,
+        "memory_usage_bytes": 3914933
+    },
+    "validation": {
+        "is_valid": true,
+        "quality_status": "WARNING",
+        "errors": [],
+        "warnings": [
+            "product_category_name contains 610 missing values.",
+            "product_name_lenght contains 610 missing values.",
+            "product_description_lenght contains 610 missing values.",
+            "product_photos_qty contains 610 missing values.",
+            "product_weight_g contains 2 missing values.",
+            "product_length_cm contains 2 missing values.",
+            "product_height_cm contains 2 missing values.",
+            "product_width_cm contains 2 missing values."
+        ],
+        "info": [
+            "Dataset contains 32951 rows and 9 columns.",
+            "Total missing values: 2448"
+        ]
+    }
+}

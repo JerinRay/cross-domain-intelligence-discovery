@@ -1,0 +1,23 @@
+# docker compose up                     -> dashboard on http://localhost:8501 using your data folders
+# docker compose run --rm pipeline      -> run the full pipeline (raw Olist CSVs in datasets/raw/olist/)
+services:
+  dashboard:
+    build: .
+    image: cross-domain-intelligence
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./datasets:/app/datasets
+      - ./logs:/app/logs
+      - ./knowledge_base:/app/knowledge_base
+    restart: unless-stopped
+
+  pipeline:
+    image: cross-domain-intelligence
+    build: .
+    command: python -m src.pipeline.run
+    volumes:
+      - ./datasets:/app/datasets
+      - ./logs:/app/logs
+      - ./knowledge_base:/app/knowledge_base
+    profiles: ["pipeline"]
